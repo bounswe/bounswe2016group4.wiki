@@ -3,6 +3,8 @@
   
 
 * **Meeting Notes**  
+
+       The first meeting was held on 12th February 2016 Friday.
   
 * **Group Members**  
     
