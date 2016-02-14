@@ -8,7 +8,7 @@ Label names are changed as:**bug**, **need help**, **need info**, **priority-hig
 
 ###Git versioning system
 Git is an open-source code management tool. Git allows you to work on your code with the peace of mind that everything you do is reversible. It makes it easy to experiment with new ideas in a project and not worry about breaking anything. Thanks to its versioning system, you can code your project in seperate branches and merge them whenever you want. If you realize, this also makes life easier for developers to work collaboratively.
-If you want to hear the benefits of this versioning system, check {this](https://www.youtube.com/watch?v=OqmSzXDrJBk) out.
+If you want to hear the benefits of this versioning system, check [this](https://www.youtube.com/watch?v=OqmSzXDrJBk) out.
 
 ##Developers
 [A. Seleme Topuz](https://github.com/slmtpz)  
