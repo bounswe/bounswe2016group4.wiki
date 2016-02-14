@@ -1,3 +1,3 @@
-I'm a 3rd year undergraduate student at [Boğaziçi University](http://boun.edu.tr/), [Computer Engineering Department](https://www.cmpe.boun.edu.tr/).  
+![](https://www.facebook.com/photo.php?fbid=10153691865719566&set=pb.598764565.-2207520000.1455484240.&type=3&theater)    I'm a 3rd year undergraduate student at [Boğaziçi University](http://boun.edu.tr/), [Computer Engineering Department](https://www.cmpe.boun.edu.tr/).  
 
 I had worked for one month in Information Technology Department at Anel Group. Between February 2015 and May 2015, I have worked in Whispto which is a new social media platform, while continuing my sophomore year. In 2015 summer, I interned at Koçsistem. The first half of my internship was in R&D and Software Development Department and the second half of it was in System Management Software Department. In the present, I keep working part time for Vodafone.
