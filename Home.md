@@ -1,12 +1,12 @@
-#Welcome
+#**Boğaziçi University SWE Group 4, 2016**
 This repository will be used for a [course](https://www.cmpe.boun.edu.tr/courses/cmpe352) project of a group of students who study computer engineering in Boğaziçi University.
 
 
-###Customization of labels for issues
+###Customization of Labels for Issues
 Label names are changed as:**bug**, **need help**, **need info**, **priority-high**, **priority-middle**, **priority-low**, **question**, **test** and **wiki**. Also, their colors have been assigned in terms of their meanings. To see more: [labels for issues](https://github.com/bounswe/bounswe2016group4/labels)
 
 
-###Git versioning system
+###Git Versioning System
 Git is an open-source code management tool. Git allows you to work on your code with the peace of mind that everything you do is reversible. It makes it easy to experiment with new ideas in a project and not worry about breaking anything. Thanks to its versioning system, you can code your project in seperate branches and merge them whenever you want. If you realize, this also makes life easier for developers to work collaboratively.    
 
 If you want to hear the benefits of this versioning system, check [this](https://www.youtube.com/watch?v=OqmSzXDrJBk) out.
