@@ -5,7 +5,7 @@
 **Participants:**
 * Doruk Demirci
 * Alptekin Orbay
-* A. Seleme Topuz
+* Seleme Topuz
 * Çağla Aksoy
 * Güney Dündar
 * Gökberk Erüst
