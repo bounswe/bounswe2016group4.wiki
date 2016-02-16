@@ -1,5 +1,3 @@
-###Meeting #1
-
 **Date / Time:** 12.02.2016, Friday / 10:00 - 10:45
 
 **Location:** Coffee Land
