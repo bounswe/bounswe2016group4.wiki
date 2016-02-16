@@ -2,9 +2,9 @@
 * **Project Documentation**  
   
 
-* **Meeting Notes**  
+* **Meetings**  
 
-       The first meeting was held on 12th February 2016 Friday.
+       [Meeting #1](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%231)
   
 * **Group Members**  
     
