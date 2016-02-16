@@ -13,4 +13,5 @@
        [Çağla Aksoy](https://github.com/bounswe/bounswe2016group4/wiki/%C3%87a%C4%9Fla-Aksoy)       
        [Doruk Demirci](https://github.com/bounswe/bounswe2016group4/wiki/Doruk-Demirci)  
        [Kutay Candan](https://github.com/bounswe/bounswe2016group4/wiki/Kutay-Candan)
+[Kutay Candan](https://github.com/bounswe/bounswe2016group4/wiki/Kutay-Candan)
 
