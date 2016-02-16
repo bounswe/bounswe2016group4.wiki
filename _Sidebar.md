@@ -4,7 +4,7 @@
 
 * **Meetings**  
 
-       [Meeting #1](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%231)
+       [Meeting #1, 12.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%231)
   
 * **Group Members**  
     
