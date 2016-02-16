@@ -3,7 +3,7 @@
 **Location:** BM, Teras
 
 **Participants:**
-* A. Seleme Topuz
+* Seleme Topuz
 * Kutay Candan
 * Güney Dündar
 * Muhammed Nursoy
