@@ -14,4 +14,5 @@
        [Doruk Demirci](https://github.com/bounswe/bounswe2016group4/wiki/Doruk-Demirci)  
        [Kutay Candan](https://github.com/bounswe/bounswe2016group4/wiki/Kutay-Candan)  
        [Muhammed Nursoy](https://github.com/bounswe/bounswe2016group4/wiki/Muhammed-Nursoy)
+       [Gökberk Erüst](https://github.com/bounswe/bounswe2016group4/wiki/G%C3%B6kberk-Er%C3%BCst)
 
