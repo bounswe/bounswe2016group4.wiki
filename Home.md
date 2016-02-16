@@ -13,13 +13,13 @@ If you want to hear the benefits of this versioning system, check [this](https:/
 
 ##Developers
 [Seleme Topuz](Seleme Topuz)  
-[Alptekin Orbay](https://github.com/bounswe/bounswe2016group4/wiki/Alptekin-Orbay)   
-[Çağla Aksoy](https://github.com/caksoy26)    
-[Doruk Demirci](https://github.com/ddemirci)   
-[Kutay Candan](https://github.com/bounswe/bounswe2016group4/wiki/Kutay-Candan)  
-[Gökberk Erüst](https://github.com/bounswe/bounswe2016group4/wiki/G%C3%B6kberk-Er%C3%BCst)  
-[Muhammed Nursoy](https://github.com/bounswe/bounswe2016group4/wiki/Muhammed-Nursoy)  
-[Güney Dündar](https://github.com/bounswe/bounswe2016group4/wiki/Guney-Dundar) 
+[Alptekin Orbay](Alptekin Orbay)   
+[Çağla Aksoy](Çağla Aksoy)    
+[Doruk Demirci](Doruk Demirci)   
+[Kutay Candan](Kutay Candan)  
+[Gökberk Erüst](Gökberk Erüst)  
+[Muhammed Nursoy](Muhammed Nursoy)  
+[Güney Dündar](Güney Dündar) 
 
 [Seleme Topuz]: https://github.com/bounswe/bounswe2016group4/wiki/Seleme-Topuz
 [Alptekin Orbay]: https://github.com/bounswe/bounswe2016group4/wiki/Alptekin-Orbay 
