@@ -5,3 +5,6 @@ I'm a junior student majoring Computer Engineering  at [Boğaziçi University](h
 Wanna learn more about my skills and experiences ?  
 
 [Come and take a visit to my LinkedIn account :)](https://www.linkedin.com/in/seleme-topuz-25026281)
+
+Also you can contact me through my e-mail:
+seleme94@hotmail.com
