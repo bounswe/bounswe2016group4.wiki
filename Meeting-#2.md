@@ -13,5 +13,5 @@
 
 **Outcomes**
 * Got acquainted with the rest of the group.
-* Overviewed HW1, and discussed and distributed remaining tasks among members. (ie. everyone has to open/close issues and update wiki with their personal information.)
+* Overviewed HW1, discussed and distributed remaining tasks among members. (ie. everyone has to open/close issues and update wiki with their personal information.)
 * Decided regular meeting day/time as Thursdays, 18:30.
