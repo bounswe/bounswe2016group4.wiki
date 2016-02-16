@@ -17,4 +17,6 @@ If you want to hear the benefits of this versioning system, check [this](https:/
 [Çağla Aksoy](https://github.com/caksoy26)    
 [Doruk Demirci](https://github.com/ddemirci)   
 [Kutay Candan](https://github.com/kutaycandan)  
-[Gökberk Erüst](https://github.com/kutaycandan) 
+[Gökberk Erüst](https://github.com/kutaycandan)  
+[Muhammed Nursoy](https://github.com/bounswe/bounswe2016group4/wiki/Muhammed-Nursoy)  
+ 
