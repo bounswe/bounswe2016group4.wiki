@@ -15,6 +15,7 @@ If you want to hear the benefits of this versioning system, check [this](https:/
 [A. Seleme Topuz](https://github.com/slmtpz)  
 [Alptekin Orbay](https://github.com/claudiusalp)  
 [Çağla Aksoy](https://github.com/caksoy26)    
-[Doruk Demirci](https://github.com/ddemirci) 
+[Doruk Demirci](https://github.com/ddemirci)   
 [Kutay Candan](https://github.com/kutaycandan)   
+
 
