@@ -12,7 +12,7 @@ Git is an open-source code management tool. Git allows you to work on your code 
 If you want to hear the benefits of this versioning system, check [this](https://www.youtube.com/watch?v=OqmSzXDrJBk) out.
 
 ##Developers
-[Seleme Topuz](https://github.com/bounswe/bounswe2016group4/wiki/Seleme-Topuz)  
+[Seleme Topuz](Seleme Topuz)  
 [Alptekin Orbay](https://github.com/bounswe/bounswe2016group4/wiki/Alptekin-Orbay)   
 [Çağla Aksoy](https://github.com/caksoy26)    
 [Doruk Demirci](https://github.com/ddemirci)   
@@ -20,3 +20,5 @@ If you want to hear the benefits of this versioning system, check [this](https:/
 [Gökberk Erüst](https://github.com/bounswe/bounswe2016group4/wiki/G%C3%B6kberk-Er%C3%BCst)  
 [Muhammed Nursoy](https://github.com/bounswe/bounswe2016group4/wiki/Muhammed-Nursoy)  
 [Güney Dündar](https://github.com/bounswe/bounswe2016group4/wiki/Guney-Dundar) 
+
+[Seleme Topuz]: https://github.com/bounswe/bounswe2016group4/wiki/Seleme-Topuz
