@@ -6,5 +6,5 @@ As personel qualifications, I have an advanced command of organization skills an
 
 
 ### Contact Information
-E-mail : cagla.aksoy@boun.edu.tr
+E-mail : cagla.aksoy@boun.edu.tr  
 [Linkedin](https://tr.linkedin.com/in/çağla-aksoy-94567788)
