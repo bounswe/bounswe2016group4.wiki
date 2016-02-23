@@ -37,10 +37,14 @@ Collaborative solutions | Informal | White boards, sticky notes, and electronic 
 
 Sources:
 
-[Source1](http://www.dummies.com/how-to/content/agile-management-communication-methods.html)
-[Source2](https://en.wikipedia.org/wiki/Communication)
-[Image1](http://www.business2community.com/communications/communications-skills-training-digital-age-01390967#5SAZ1xKZVWxJZr1z.97)
-[Image2](http://www.agilemodeling.com/essays/communication.htm)
+[Source1](http://www.dummies.com/how-to/content/agile-management-communication-methods.html)  
+
+[Source2](https://en.wikipedia.org/wiki/Communication)  
+
+[Image1](http://www.business2community.com/communications/communications-skills-training-digital-age-01390967#5SAZ1xKZVWxJZr1z.97)  
+
+[Image2](http://www.agilemodeling.com/essays/communication.htm)  
+
 
 
 
