@@ -40,6 +40,10 @@
 ## Daily Scrums
   * A stand up meeting where each member list the tasks they completed and problems they encountered since the last meeting.  
 
-
+__Important Note :__  
+[Image1](https://blogs.perficient.com/multi-shoring/blog/2010/08/26/the-real-life-of-a-perficient-scrum-team/) from blogs.perficient.com  
+[Image2](http://scrumhub.com/scrum-guide/burndowns/) from scrumhub.com
+<!---
 Image 1 from [https://blogs.perficient.com/multi-shoring/blog/2010/08/26/the-real-life-of-a-perficient-scrum-team/](https://blogs.perficient.com/multi-shoring/blog/2010/08/26/the-real-life-of-a-perficient-scrum-team/)  
 Image 2 from [http://www.scrumhub.com/scrum-guide/burndowns/](http://www.scrumhub.com/scrum-guide/burndowns/)
+--->
