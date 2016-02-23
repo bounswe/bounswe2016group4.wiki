@@ -4,6 +4,8 @@
 
 * Communication is the purposeful activity of information exchange between two or more participants in order to convey or receive the intended meanings through a shared system of signs and semiotic rules.
 
+![](http://cdn2.business2community.com/wp-content/uploads/2015/12/DP-Communication-Heads-300x182.jpg.jpg)
+
 ## Communication in Agile projects
 
 * To manage communication on agile projects, you need to understand how different agile communication methods work and how to use them together. You also need to know why status on an agile project is different and how to report project progress to stakeholders.
@@ -32,7 +34,6 @@ Collaborative solutions | Informal | White boards, sticky notes, and electronic 
 #### Also there is chart related to communication in agile projects.
 
 ![](http://agilemodeling.com/images/communicationModesImplications.jpg)
-
 
 
 
