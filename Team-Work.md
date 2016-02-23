@@ -1,7 +1,12 @@
 # Team Work  
+![](https://media.licdn.com/mpr/mpr/p/4/005/081/235/10bb177.jpg)  
+  
+
+![](http://i68.tinypic.com/2u59gdf.jpg)  
+
 ## Benefits of Team Work
 ### Increased Efficiency  
-Team members can easily share their responsibilities in a project. Which causes to the work done by team become faster.
+Team members can easily share their responsibilities in a project. Which causes to the work done by team become faster.  
 ### Idea Generation  
 Team discussions may create more than one solutions for a problem. A single person may be stuck at one solution of a problem;however, members of a team may easily handle the problem in different ways.  
 ### A Learning Experience  
@@ -20,4 +25,3 @@ http://aib.edu.au/blog/teamwork-is-important-in-the-workplace/
 http://www.forbes.com/sites/quora/2013/01/23/why-and-where-is-teamwork-important/#90e3a4632d95
 
   
-
