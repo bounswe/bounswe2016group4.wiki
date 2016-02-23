@@ -87,3 +87,6 @@ Best practices are a set of empirically proven approaches to software developmen
 * Change requests are prioritized
 * Impact of the change request is assessed
 * Plan put in place to introduce change in a particular iteration
+
+## References
+https://www.cs.utexas.edu/~mitra/csSummer2014/cs312/lectures/bestPractices.html
