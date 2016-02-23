@@ -1,1 +1,1 @@
- For another inspiring talk [The Power of Vulnerability](https://www.youtube.com/watch?v=iCvmsMzlF7o)
+  
