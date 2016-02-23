@@ -1,6 +1,6 @@
 ### [HOME](https://github.com/bounswe/bounswe2016group4/wiki)  
 * **Project Documentation**  
-  [Scrum](https://github.com/bounswe/bounswe2016group4/wiki/Scrum:-An-Agile-Methodology-Practice)  
+  
 
 -
 * **Meetings**  
@@ -23,6 +23,7 @@
 
 -
 * **Documentation**  
+    [Scrum](https://github.com/bounswe/bounswe2016group4/wiki/Scrum:-An-Agile-Methodology-Practice)  
     [Five Dysfunctions Of a Team](https://github.com/bounswe/bounswe2016group4/wiki/FiveDysfunctionsofaTeam)
 
 
