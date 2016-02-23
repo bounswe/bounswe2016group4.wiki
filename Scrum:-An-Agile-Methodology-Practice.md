@@ -10,6 +10,10 @@
   * Testers
   * Costumers and executives
 
+
+![](http://3.1m.yt/spFjH0n.jpg)
+
+
 ## Sprint
   * A sprint is a short duration milestone that allow the team to tackle a manageable amount of the part of the project
   * Sprint is in ship ready state when completed.
@@ -37,4 +41,5 @@
   * A stand up meeting where each member list the tasks they completed and problems they encountered since the last meeting.  
 
 
-Image from [http://www.scrumhub.com/scrum-guide/burndowns/](http://www.scrumhub.com/scrum-guide/burndowns/)
+Image 1 from [https://blogs.perficient.com/multi-shoring/blog/2010/08/26/the-real-life-of-a-perficient-scrum-team/](https://blogs.perficient.com/multi-shoring/blog/2010/08/26/the-real-life-of-a-perficient-scrum-team/)  
+Image 2 from [http://www.scrumhub.com/scrum-guide/burndowns/](http://www.scrumhub.com/scrum-guide/burndowns/)
