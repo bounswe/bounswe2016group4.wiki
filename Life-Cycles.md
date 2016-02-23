@@ -21,8 +21,7 @@ The main objective of **incremental development** is to build the system increme
 ## Comments
 I want to comment on some points of life-cycles before finishing this section. We know that you need to choose one of these model to develop the software. But what if you chose the wrong one for your project ? Well, most projects fail because of that issue even before they are completed. A wrong chosen life-cycle technique may drive the team and project into crucial problems. Let's take Waterfall model, if the clients did not exactly know what the requirements really are before they see the implemented and working software, you need to change requirements which will cause you to restart according to waterfall model and increase the cost of your project. To overcome the probabilty of the customer arising with a new idea (i.e. a new requirement), you should have chosen maybe the incremental development process because of its ability for accommodating new requirements or changes. However, if you want your project accommodated to fast-paced evolution of the Internet or delivered fast, you may choose Agile software development technique.
 
---
-### References
+## References
 [Software Development Life Cycle in Wikipedia](https://en.wikipedia.org/wiki/Systems_development_life_cycle)  
 
 [Which Life Cycle is best for your project ?](https://www.projectsmart.co.uk/which-life-cycle-is-best-for-your-project.php)
