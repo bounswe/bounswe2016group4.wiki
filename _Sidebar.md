@@ -27,7 +27,8 @@
     [Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group4/wiki/Five-Dysfunctions-of-a-Team)
     [Life-Cycles](https://github.com/bounswe/bounswe2016group4/wiki/Life-Cycles)    
     [Good & Bad Practices] (https://github.com/bounswe/bounswe2016group4/wiki/How-to-improve-the-quality-of-software-development-process-with-good-&-bad-practices-%3F)
-    [Communication](https://github.com/bounswe/bounswe2016group4/wiki/Communication)
+    [Communication](https://github.com/bounswe/bounswe2016group4/wiki/Communication)  
+    [Team Work](https://github.com/bounswe/bounswe2016group4/wiki/Team-Work)
 
 
 
