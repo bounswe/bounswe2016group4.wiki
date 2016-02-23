@@ -12,7 +12,7 @@
 
 ## About the Speech
  
- It is absolutely worth watching since the speech-maker uses gestures and prefers a entertaining language.Also, it is a short one mostly about role of a leader. It is emphasized that leaders shall be trust-able so they must be not more than being human and real.  
+  It is absolutely worth watching since the speech-maker uses gestures and prefers a entertaining language.Also, it is a short one mostly about role of a leader. It is emphasized that leaders shall be trust-able so they must be not more than being human and real.  
  
 
    
