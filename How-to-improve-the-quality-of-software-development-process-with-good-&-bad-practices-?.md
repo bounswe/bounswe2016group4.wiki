@@ -20,7 +20,7 @@ First **all the requirements are defined**, then **the design is completed**, an
 
 ## What are the root causes of poor software development?
 
-* Ambiguous communication
+* Ambiguous communication (to see more about the importance of communication visit [Communication](https://github.com/bounswe/bounswe2016group4/wiki/Communication) page)    
 * Overwhelming complexity
 * Insufficient testing
 * Insufficient requirements management
