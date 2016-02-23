@@ -2,7 +2,7 @@
 
 ## Communication
 
-## Lifecycles
+## Life Cycle
 
 ## Good Practices
 
