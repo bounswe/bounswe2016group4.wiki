@@ -8,7 +8,7 @@ Team discussions may create more than one solutions for a problem. A single pers
 People who come from different backgrounds and levels of experiences band together and become a team. During projects these members exchange their knowledge to reach to goal. Anyone in the team easily learn from other members during those exchanges.
 ### Enhanced Communication
 Working with a team requires lots of communications. During a project team members may give feedback to others, which prevents waste of time on a wrong path.
-### Share the workload  
+### Share The Workload  
 The work should be shared and distributed according to the members strengths. However, a member can help others if he finished his work before the others.
 ### Support Network  
 During a project there will be challenging times. In those times members support each other and make each of them stronger against the problem.
