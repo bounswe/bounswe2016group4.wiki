@@ -1,11 +1,11 @@
 ## What are the symptoms of software development problems?
 
-*Poor software quality
-*Unacceptable software performance
-*Software that is hard to maintain or extend
-*Inaccurate understanding of end user needs
-*Inability to deal with changing requirements
-*Late discovery of serious project flaws
+* Poor software quality
+* Unacceptable software performance
+* Software that is hard to maintain or extend
+* Inaccurate understanding of end user needs
+* Inability to deal with changing requirements
+* Late discovery of serious project flaws
 
 ##What has been the traditional approach to software development?
 
