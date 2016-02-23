@@ -1,7 +1,7 @@
 ## User Stories
   * User stories are **feature requests** from costumers, executives and team members.  
   * They are written in perspective of the end user.
-  * Collection of all user stories is called **product backlog**
+  * Collection of all user stories is called **product backlog**.
 
 ## Team Members
   * Product owner: makes sure right features are put in the product backlog, represents users and costumers of the product.  
@@ -15,6 +15,8 @@
   * Sprint is in ship ready state when completed.
   * During sprint user stories from **sprint backlog** are implemented.
 
+![](http://1.1m.yt/dblQjm2.jpg)  
+
 ## Burndown Chart
   * Burndown chart provides a day by day measure of the amount of work remaining in a sprint or release cycle.
   * Data? As team members make progress on user stories they update amount of time remaining for each of their own items.
@@ -26,7 +28,13 @@
   * Collection of these user stories are called **release backlog**. 
   * User stories in the release backlog are then priotized and completion time for each story is estimated in hours.
   * Sum of these estimated completion times gives us total **estimated work**.
-  * After release backlog is decided and estimated work is calculated, release backlog is divided into several **sprint backlogs**
+  * After release backlog is decided and estimated work is calculated, release backlog is divided into several **sprint backlogs**.
   * Then the team starts working on first **sprint**. 
-  * By use of **burndown charts** the team can monitor their progress and estimate a completion day using **burndown velocity**
+  * By use of **burndown charts** the team can monitor their progress and estimate a completion day using **burndown velocity**.
   * if a late completion day is projected, proper adjustments can be made.
+
+## Daily Scrums
+  * A stand up meeting where each member list the tasks they completed and problems they encountered since the last meeting.  
+
+
+Image from [http://www.scrumhub.com/scrum-guide/burndowns/](http://www.scrumhub.com/scrum-guide/burndowns/)
