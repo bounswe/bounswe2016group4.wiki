@@ -1,8 +1,5 @@
 # Team Work  
-![](https://media.licdn.com/mpr/mpr/p/4/005/081/235/10bb177.jpg)  
-  
-
-![](http://i68.tinypic.com/2u59gdf.jpg)  
+![](https://media.licdn.com/mpr/mpr/p/4/005/081/235/10bb177.jpg) 
 
 ## Benefits of Team Work
 ### Increased Efficiency  
