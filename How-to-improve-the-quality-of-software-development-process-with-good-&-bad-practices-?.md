@@ -48,8 +48,8 @@ Best practices are a set of empirically proven approaches to software developmen
 * Testing and integration are continuous
 * Objective milestones provide short term focus
 
-**2.Manage Requirements**
-
+**2.Manage Requirements**  
+![](https://i.imgsafe.org/05c2a16.png).  
 * Requirements are dynamic - expect them to change during software development
 * User's own understanding of the requirements evolves over time
 * Gain agreement with user on what the system should do and not how
