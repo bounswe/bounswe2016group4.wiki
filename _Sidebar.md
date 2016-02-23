@@ -24,7 +24,7 @@
 -
 * **Documentation**  
     [Scrum](https://github.com/bounswe/bounswe2016group4/wiki/Scrum:-An-Agile-Methodology-Practice)  
-    [Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group4/wiki/FiveDysfunctionsofaTeam)
+    [Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group4/wiki/Five-Dysfunctions-of-a-Team)
 
 
 
