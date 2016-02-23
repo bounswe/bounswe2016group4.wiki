@@ -1,5 +1,5 @@
 ## What are the symptoms of software development problems?
-
+![](https://i.imgsafe.org/75199ed.jpg).
 * Poor software quality
 * Unacceptable software performance
 * Software that is hard to maintain or extend
