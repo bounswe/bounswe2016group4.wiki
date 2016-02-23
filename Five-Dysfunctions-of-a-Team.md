@@ -16,4 +16,5 @@
 
   In addition to that, as a leader would do, every team member shall be __vulnerable__ for the sake of __solidarity__. This means if necessary, we must say __"I am sorry"__, __"You are better than me at this"__. Pretending to be best at everything and perfect never help your team to reach the goal or be successful. However, the main struggle is more than saying "I admire you". You must be __real__ and __talk by your heart__. Sometimes, it was very difficult and painful to admit of being wrong, but the pain is the way to the success. Hence, __never fake it__. 
 
+ [For Power of Vulnerability](https://www.youtube.com/watch?v=iCvmsMzlF7o)
    
