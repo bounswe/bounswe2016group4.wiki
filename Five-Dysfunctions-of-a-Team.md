@@ -13,7 +13,6 @@
 ## About the Speech
  
   It is absolutely worth watching since the speech-maker uses gestures and prefers a entertaining language. Also, it is a short one mostly about role of a leader. It is emphasized that leaders shall be trust-able so they must be not more than being human and real.  
- In addition to that, as a leader would do, every team member shall be vulnerable
- 
+ In addition to that, as a leader would do, every team member shall be vulnerable for the sake of solidarity. This means if necessary, we must say "I am sorry","You are better than me at this". Pretending to be best at everything and perfect never help your team to reach the goal or be successful. However, the main struggle is more than saying "I admire you". You must be real and talk by your hearth. Sometimes, it was very difficult and painful to admit of being wrong, but the pain is the way to the success. Hence,never "FAKE IT". 
 
    
