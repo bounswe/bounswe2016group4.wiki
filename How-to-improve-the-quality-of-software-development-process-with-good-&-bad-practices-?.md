@@ -74,10 +74,10 @@ Best practices are a set of empirically proven approaches to software developmen
 * What is quality?  
 - The characteristic of producing a product which meets or exceeds agreed upon requirements by some agreed upon objective measures.
 * Software problems are 100 to 1000 times more costly to find and repair after deployment
-* Develop test suites for each iteration and test for 
-        ** Functionality
-        ** Reliability
-        ** Performance
+* Develop test suites for each iteration and test for         
+        ** Functionality          
+        ** Reliability          
+        ** Performance         
 
 **6.Control Changes to Software**
 
