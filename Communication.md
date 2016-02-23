@@ -29,6 +29,10 @@ Meeting notes | Informal | These are an optional, informal communication method.
 Collaborative solutions | Informal | White boards, sticky notes, and electronic collaboration tools all help the scrum team communicate. Ensure that these tools augment, rather than replace, face-to-face conversations.
 
 
+*Also there is chart related to communication in agile projects.
+
+![](http://agilemodeling.com/images/communicationModesImplications.jpg)
+
 
 
 
