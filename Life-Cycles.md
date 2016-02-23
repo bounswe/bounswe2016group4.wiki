@@ -6,6 +6,8 @@ The **systems development life cycle (SDLC)** is a term used in software enginee
 Due to its complexity obstructing to find a well-utilized and easy way to develop complicated systems, some models and methodologies have been created such as "waterfall", "spiral", "Agile software development", "rapid prototyping", "incremental" and "synchronize and stabilize" in order to handle and manage difficulties of development process. One actually should choose one of these philosophies before starting to develop the software.  
 
 ## What are the models ?
+Some of the models can be summarized as:  
+
 **Waterfall model** is defined as a sequential development model with clearly defined deliverables for every phase.  
 
 ![](https://cdn.projectsmart.co.uk/img/waterfall-development-method.png)  
