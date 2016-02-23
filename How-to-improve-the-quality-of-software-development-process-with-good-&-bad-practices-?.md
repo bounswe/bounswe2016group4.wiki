@@ -5,11 +5,11 @@
 * Software that is hard to maintain or extend
 * Inaccurate understanding of end user needs
 * Inability to deal with changing requirements
-* Late discovery of serious project flaws
+* Late discovery of serious project defect
 
 ## What has been the traditional approach to software development?
 
-* The traditional approach is sometimes called the "waterfall development".
+* The traditional approach is sometimes called the ["waterfall development"] (https://github.com/bounswe/bounswe2016group4/wiki/Life-Cycles#what-are-the-models-).    
 * Requirements Analysis
 * Design
 * Code
