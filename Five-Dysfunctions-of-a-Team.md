@@ -1,5 +1,3 @@
-# FIVE DYSFUNCTIONS OF A TEAM
-
 [Speech](https://www.youtube.com/watch?v=6sqvWEI1CVg&spfreload=10) by [Patrick Lencioni]         (https://en.wikipedia.org/wiki/Patrick_Lencioni) who is the author of this [book](https://en.wikipedia.org/wiki/The_Five_Dysfunctions_of_a_Team)
 
 ![](https://i.imgsafe.org/08ce3e7.jpg)
