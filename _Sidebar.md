@@ -1,6 +1,7 @@
 ### [HOME](https://github.com/bounswe/bounswe2016group4/wiki)  
 * **Project Documentation**  
-  
+  [Scrum](https://github.com/bounswe/bounswe2016group4/wiki/Scrum:-An-Agile-Methodology-Practice)  
+
 -
 * **Meetings**  
 
