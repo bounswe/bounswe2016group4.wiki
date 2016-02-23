@@ -37,7 +37,7 @@ Collaborative solutions | Informal | White boards, sticky notes, and electronic 
 
 Sources:
 
-Source1(http://www.dummies.com/how-to/content/agile-management-communication-methods.html)
+Source1 (http://www.dummies.com/how-to/content/agile-management-communication-methods.html)
 
 
 
