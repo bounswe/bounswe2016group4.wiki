@@ -11,6 +11,17 @@ Git is an open-source code management tool. Git allows you to work on your code 
 
 If you want to hear the benefits of this versioning system, check [this](https://www.youtube.com/watch?v=OqmSzXDrJBk) out.
 
+###Themes and related User Stories
+
+1)"As a user", I want to have a sophisticated login and membership system.
+
+* As a user, I want the system to recognize me.
+* As a user, I want to create a profile and write down my choices of food.
+* As a user, I want to make new friends and learn that what they like eating.
+* As a user, I want to arrange meeting with another users and go to restaurants together.
+
+
+
 ##Developers
 [Seleme Topuz](Seleme Topuz)  
 [Alptekin Orbay](Alptekin Orbay)   
