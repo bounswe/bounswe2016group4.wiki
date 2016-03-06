@@ -25,3 +25,5 @@
 * As a regular user, I would like to rate about the restaurants.
 * As a regular user, I would like to see the average rating of a restaurant.
 * As a regular user, I would like to comment about the restaurants.
+* As a regular user, I would like to learn the calories of foods so that I can follow my diet.
+* As a regular user, I would like to know which foods are allowed in terms of my religion.
