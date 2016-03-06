@@ -10,7 +10,8 @@
 
 * As a food server, I want to be able to show the ingredients of the food in menu.
 * As a food server, I want the customers to be able to rate our restaurant and service.
-
+* As a food server, I would like to offer some promotions via application.
+* As a food server, I would like to communicate with the customers who rate or comment about my restaurant via application. 
 
 3) "As a regular user", I want to explore the servers,the food that they served and information about the food.
 
