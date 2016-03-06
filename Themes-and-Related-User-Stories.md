@@ -16,3 +16,5 @@
 
 * As a regular user, I want to be able to see the menu with prices.
 * As a regular user, I want to learn about the ingredients of food to be able to avoid eating allergic meals.
+* As a regular user, I want to see the calories of the food.
+* As a regular user, after I eat somewhere something I want to see smilar restaurants, and foods nearby so that I can try those ones next time.
