@@ -4,6 +4,7 @@
 * As a user, I want to create a profile and write down my choices of food.
 * As a user, I want to make new friends and learn that what they like eating.
 * As a user, I want to arrange meeting with another users and go to restaurants together.
+* As a user, I want to complete my registration via e-mail activation,so that I will be sure the data is not corrupted and trustable.
 
 2)"As a food server", I want to inform customers about the food that I served.
 
