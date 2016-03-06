@@ -12,6 +12,7 @@
 * As a food server, I want the customers to be able to rate our restaurant and service.
 * As a food server, I would like to offer some promotions via application.
 * As a food server, I would like to communicate with the customers who rate or comment about my restaurant via application. 
+* As a food server, I want to show on my restaurant page what are my top rated products.
 
 3) "As a regular user", I want to explore the servers,the food that they served and information about the food.
 
@@ -19,3 +20,8 @@
 * As a regular user, I want to learn about the ingredients of food to be able to avoid eating allergic meals.
 * As a regular user, I want to see the calories of the food.
 * As a regular user, after I eat somewhere something I want to see smilar restaurants, and foods nearby so that I can try those ones next time.
+* As a regular user, I would like to rate about the products that I consume.
+* As a regular user, I would like to comment about the products that I consume.
+* As a regular user, I would like to rate about the restaurants.
+* As a regular user, I would like to see the average rating of a restaurant.
+* As a regular user, I would like to comment about the restaurants.
