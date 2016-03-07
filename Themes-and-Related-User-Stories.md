@@ -49,8 +49,9 @@ menu.
   
 * As a user, I would like to see the average rating of a restaurant so that I can decide which restaurants are more popular.  
 * As a user, after I eat somewhere something I want to see similar restaurants, and foods nearby so that I can try those ones next time.  
-* As a user, I would like to comment about the products that I consume so that other users can take advantage of my experiences.  
+* As a user, I would like to comment about the products that I consume so that other users can take advantage of my experiences.   
 * As a user, I would like to rate about the restaurants so that other users can be informed about its quality.  
+  
 --  
 
 6)"As a user", I would like to be able to share my food experience.
@@ -63,10 +64,11 @@ menu.
 
 --  
 
-7) "As a user", The system should provide my consumption history.
+7) "As a user", The system should keep my consumption history.
 * As a regular user, I would like to track my weekly food consumption so that I could measure my consumption of calories.
  - You should give permission to collect data about you.
 * As a user, I would like to see  which types of food I consumed recently so that I would try new types.  
 * As a user, I would like to measure how much carbohydrate I consumed so that I could compensate my diet with protein.
-* As a user, I would like to see my average spending to foods so that I could balance my budget.
-* As a user, I would like to be informed about my favorite foods  and drinks so that I could combine a wonderful menu for me.  
+* As a user, I would like to see my average spending for foods so that I could balance my budget.
+* As a user, I would like to be informed about my favorite foods and drinks so that I could combine a wonderful menu for me.
+ - You should usually consume the food to make it your favorite or tick it as favorite. 
