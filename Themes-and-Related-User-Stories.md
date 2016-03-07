@@ -17,15 +17,15 @@
 
 3) "As a regular user", I want to explore the servers,the food that they served and information about the food.
 
-* As a regular user, I want to be able to see the menu with prices.
-* As a regular user, I want to learn about the ingredients of food to be able to avoid eating allergic meals.
+* As a regular user, I want to be able to see the menu with prices so that I can choose meals according to my budget.
+* As a regular user, I want to learn about the ingredients of food to be able to avoid eating allergic meals so that I can be careful about meals that can be dangerous for me.
 * As a regular user, I want to see the calories of the food so that I can follow my diet.
 * As a regular user, after I eat somewhere something I want to see similar restaurants, and foods nearby so that I can try those ones next time.
-* As a regular user, I would like to rate about the products that I consume.
-* As a regular user, I would like to comment about the products that I consume.
-* As a regular user, I would like to rate about the restaurants.
-* As a regular user, I would like to see the average rating of a restaurant.
-* As a regular user, I would like to comment about the restaurants.
-* As a regular user, I would like to know which foods are allowed in terms of my religion.
+* As a regular user, I would like to rate about the products that I consume so that other users can be informed about its quality.
+* As a regular user, I would like to comment about the products that I consume so that other users can take advantage of my experiences.
+* As a regular user, I would like to rate about the restaurants so that other users can be informed about its quality.
+* As a regular user, I would like to see the average rating of a restaurant so that I can decide which restaurants are more popular.
+* As a regular user, I would like to comment about the restaurants so that I can remark at some points which are important for me.
+* As a regular user, I would like to know which foods are allowed in terms of my religion so that I can choose proper meals.
 * As a regular user, I would like to see any recommended drink for selected food so that I could have nutritious
 menu.
