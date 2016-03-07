@@ -1,8 +1,7 @@
-1) "As a user", I want to have a sophisticated login and membership system.
+1) "As a user", I want to have a sophisticated login and membership system so that I will be known to the system and get provided with my personal needs.
 
 * As a user, I want the system to recognize me so that I can login easily later.
 * As a user, I want to complete my registration via e-mail activation,so that I will be sure the data is not corrupted and trustable.
-* As a user, I want to create a profile and write down my choices of food so that I can find meals according to my precedences.
 * As a user, I want to make new friends and learn that what they like eating so that I can easily track what people do.
 * As a user, I want to be notified by an e-mail when someone follows me so that I can track my account without being logged in. 
 * As a user, I want to arrange meeting with another users and go to restaurants together so that I can find people who have similar taste.
@@ -29,3 +28,21 @@
 * As a regular user, I would like to know which foods are allowed in terms of my religion so that I can choose proper meals.
 * As a regular user, I would like to see any recommended drink for selected food so that I could have nutritious
 menu.
+
+
+--
+eating preferences  
+
+* As a user, I want to modify my profile and write down my choices of food so that I can find meals according to my precedences.
+
+--  
+  
+users - tag, comment, rate food
+  
+--  
+
+sharing   
+
+--  
+
+history of consumption
