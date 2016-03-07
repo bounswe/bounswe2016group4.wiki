@@ -1,4 +1,5 @@
 |Persona 1|
+|---------|
 |Picture and Name|
 |![](http://www.formsante.com.tr/images/stories/roportaj/ebru-salli_tan.jpg) Ebru Şanslı|
 |Details|
