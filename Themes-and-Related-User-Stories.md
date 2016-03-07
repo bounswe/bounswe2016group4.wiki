@@ -1,16 +1,19 @@
 1) "As a user", I want to have a sophisticated login and membership system so that I will be known to the system and get provided with my personal needs.
 
-* As a user, I want to register/sign up to the software so that a profile will be created for me.
-* As a user, I want to complete my registration via e-mail activation,so that I will be sure the data is not corrupted and trustable.
+* As a user, I want to register/sign up to the software so that a profile will be created for me.  
+* As a user, I want to be asked specific questions about my preferences of food and my location so that I don't have to modify my profile in order to start to use the software.
+* As a user, I want to complete my registration via e-mail activation so that fake and scammer accounts will be harder to create.
 * As a user, I want the system to recognize me so that I can login easily later.
    - The user should already be signed up.
-* As a user, I want to make new friends and learn that what they like eating so that I can easily track what people do.
-* As a user, I want to be notified by an e-mail when someone follows me so that I can track my account without being logged in. 
-* As a user, I want to arrange meeting with another users and go to restaurants together so that I can find people who have similar taste.
 
 2) "As a user", I want to modify my profile so that I will have a better quality of service according to my profile settings.
 
-* As a user, I want to modify my profile and write down my choices of food so that I can find meals according to my precedences.
+* As a user, I want to modify my profile and personal information about location so that the system will show me the food servers to which I am close by distance.  
+* As a user, I want to modify my profile and personal information about what I like best to eat so that I can find the meals in which I am most interested.  
+* As a user, I want to modify my profile and personal information about what I don't like to eat by ingredients like pork so that the system will sort the meals which does not contain any of them.
+* As a user, I want to set my eating preferences on my profile so that if I am vegan, vegetarian, allergic or I have a calorie restriction, I will be shown food appropriate for my settings.
+* As a user, I want to follow other users and learn that what they like eating so that I can easily track what people do.
+* As a user, I want to be notified by an e-mail when someone follows me so that I can track my account without being logged in. 
 
 3) "As a food server", I want to inform customers about the food that I served.
 
