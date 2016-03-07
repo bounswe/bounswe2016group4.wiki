@@ -17,11 +17,10 @@
 
 3) "As a food server", I want to inform customers about the food that I served.
 
-* As a food server, I want to be able to show the ingredients of the food in menu so that my customer can choose the meals according to their preferences.
-* As a food server, I want the customers to be able to rate our restaurant and service so that I can get a real feedback and do something to improve myself.
+* As a developer, I want food server profiles to be created manually from the developers from a page only visible to developers on the application so that fake or scammer food servers will be dealt with.
+* As a food server, I want to add meals to my profile indicating their features like pictures or ingredients so that I can show my products to the consumers.
 * As a food server, I would like to offer some promotions via application so that I can advertise my restaurant.
-* As a food server, I would like to communicate with the customers who rate or comment about my restaurant via application so that I can solve problems by taking proper actions. 
-* As a food server, I want to show on my restaurant page what are my top rated products so that my customer can see which meals are much demand.
+* As a food server, I want to show on my restaurant page what are my top rated products so that my customer can see which meals are much demanded.
 
 4) "As a regular user", I want to explore the servers,the food that they served and information about the food.
 
