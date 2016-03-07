@@ -1,4 +1,4 @@
-1)"As a user", I want to have a sophisticated login and membership system.
+1) "As a user", I want to have a sophisticated login and membership system.
 
 * As a user, I want the system to recognize me so that I can login easily later.
 * As a user, I want to complete my registration via e-mail activation,so that I will be sure the data is not corrupted and trustable.
@@ -7,7 +7,7 @@
 * As a user, I want to be notified by an e-mail when someone follows me so that I can track my account without being logged in. 
 * As a user, I want to arrange meeting with another users and go to restaurants together so that I can find people who have similar taste.
 
-2)"As a food server", I want to inform customers about the food that I served.
+2) "As a food server", I want to inform customers about the food that I served.
 
 * As a food server, I want to be able to show the ingredients of the food in menu so that my customer can choose the meals according to their preferences.
 * As a food server, I want the customers to be able to rate our restaurant and service so that I can get a real feedback and do something to improve myself.
