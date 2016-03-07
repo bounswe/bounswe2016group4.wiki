@@ -60,3 +60,12 @@
 |Is 42 years old. Spends almost every time for creating fusion cuisine. Has a great fusion restaurant.|
 |**Goals**|
 |Wants to change normal peoples thought about fusion cuisine. Wants to share his foods ingredient for catching people's attentions.|
+
+|**Persona 8**|
+|---------|
+|**Picture and Name**|
+|![](http://www.aljazeera.com.tr/sites/default/files/styles/aljazeera_article_main_image/public/2014/02/18/cuneytyukselmain.jpg?itok=76342kiz) Onur Görkemli|
+|**Details**|
+|Is 54 years old. Is athleticism trainer. Trains national team athlete. When his athletes eat outside he is worried what they eat|
+|**Goals**|
+|Take his athletes' diets in control with using this application.|
