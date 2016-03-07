@@ -52,3 +52,11 @@
 |**Goals**|
 |Can benefit application with food preference. Application can choose restaurant and food every single day instead of him.|
 
+|**Persona 7**|
+|---------|
+|**Picture and Name**|
+|![](http://www.timeoutistanbul.com/yemeicme/makale/2214/Images/foto_s1/Gianfranco_Chiarini_roportaji_1.jpg) Tahsin Güderi|
+|**Details**|
+|Is 42 years old. Spends almost every time for creating fusion cuisine. Has a great fusion restaurant.|
+|**Goals**|
+|Wants to change normal peoples thought about fusion cuisine. Wants to share his foods ingredient for catching people's attentions.|
