@@ -6,6 +6,8 @@
  * As a user, I want the system to recognize me so that I can login easily later.
     - The user should already be signed up.
 
+--
+
 2) "As a user", I want to modify my profile so that I will have a better quality of service according to my profile settings.
 
  * As a user, I want to modify my profile and personal information about location so that the system will show me the food servers to which I am close by distance.  
@@ -15,11 +17,15 @@
  * As a user, I want to follow other users and learn that what they like eating so that I can easily track what people do.
  * As a user, I want to be notified by an e-mail when someone follows me so that I can track my account without being logged in. 
 
+--
+
 3) "As a food server", I want to inform customers about the food that I served.
 
  * As a developer, I want food server profiles to be created manually from the developers from a page only visible to developers on the application so that fake or scammer food servers will be dealt with.
  * As a food server, I want to add meals to my profile indicating their features like pictures or ingredients so that I can show my products to the consumers.
  * As a food server, I want to show on my restaurant page what are my top rated products so that my customer can see which meals are much demanded.
+ 
+--
 
 4) "As a regular user", I want to explore the servers,the food that they served and information about the food.
 
