@@ -3,6 +3,8 @@
  * As a user, I want to register/sign up to the software so that a profile will be created for me.  
  * As a user, I want to be asked specific questions about my preferences of food and my location so that I don't have to modify my profile in order to start to use the software.
  * As a user, I want to complete my registration via e-mail activation so that fake and scammer accounts will be harder to create.
+ * As a user, I want the system to recognize me so that I can login easily later.
+    - The user should already be signed up.
 
 2) "As a user", I want to modify my profile so that I will have a better quality of service according to my profile settings.
 
