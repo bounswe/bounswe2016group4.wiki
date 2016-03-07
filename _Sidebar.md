@@ -10,6 +10,7 @@
        [Meeting #1, 12.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%231)  
        [Meeting #2, 16.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%232)  
        [Meeting #3, 18.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%233)
+       [Meeting #4, 03.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%234)
        
 -
 * **Group Members**  
