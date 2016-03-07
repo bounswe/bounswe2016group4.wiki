@@ -2,7 +2,7 @@
 * **Project Documentation**     
   
        [Project Description](https://github.com/bounswe/bounswe2016group4/wiki/Project-Description)  
-       [User Stories and Themes](https://github.com/bounswe/bounswe2016group4/wiki/Themes-and-Related-User-Stories)
+       [Themes and User Stories](https://github.com/bounswe/bounswe2016group4/wiki/Themes-and-Related-User-Stories)
 
 -
 * **Meetings**  
