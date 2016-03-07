@@ -1,12 +1,18 @@
 1) "As a user", I want to have a sophisticated login and membership system so that I will be known to the system and get provided with my personal needs.
 
-* As a user, I want the system to recognize me so that I can login easily later.
+* As a user, I want to register/sign up to the software so that a profile will be created for me.
 * As a user, I want to complete my registration via e-mail activation,so that I will be sure the data is not corrupted and trustable.
+* As a user, I want the system to recognize me so that I can login easily later.
+   - The user should already be signed up.
 * As a user, I want to make new friends and learn that what they like eating so that I can easily track what people do.
 * As a user, I want to be notified by an e-mail when someone follows me so that I can track my account without being logged in. 
 * As a user, I want to arrange meeting with another users and go to restaurants together so that I can find people who have similar taste.
 
-2) "As a food server", I want to inform customers about the food that I served.
+2) "As a user", I want to modify my profile so that I will have a better quality of service according to my profile settings.
+
+* As a user, I want to modify my profile and write down my choices of food so that I can find meals according to my precedences.
+
+3) "As a food server", I want to inform customers about the food that I served.
 
 * As a food server, I want to be able to show the ingredients of the food in menu so that my customer can choose the meals according to their preferences.
 * As a food server, I want the customers to be able to rate our restaurant and service so that I can get a real feedback and do something to improve myself.
@@ -14,7 +20,7 @@
 * As a food server, I would like to communicate with the customers who rate or comment about my restaurant via application so that I can solve problems by taking proper actions. 
 * As a food server, I want to show on my restaurant page what are my top rated products so that my customer can see which meals are much demand.
 
-3) "As a regular user", I want to explore the servers,the food that they served and information about the food.
+4) "As a regular user", I want to explore the servers,the food that they served and information about the food.
 
 * As a regular user, I want to be able to see the menu with prices so that I can choose meals according to my budget.
 * As a regular user, I want to learn about the ingredients of food to be able to avoid eating allergic meals so that I can be careful about meals that can be dangerous for me.
@@ -29,11 +35,6 @@
 * As a regular user, I would like to see any recommended drink for selected food so that I could have nutritious
 menu.
 
-
---
-eating preferences  
-
-* As a user, I want to modify my profile and write down my choices of food so that I can find meals according to my precedences.
 
 
 --  
