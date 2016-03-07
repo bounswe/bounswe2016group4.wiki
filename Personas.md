@@ -43,3 +43,12 @@
 |**Goals**|
 |Wants to know food whether contains animal origin. Because of several place do that she wants to save this restaurant. Also wants comments about vegetarian foods.|
 
+|**Persona 6**|
+|---------|
+|**Picture and Name**|
+|![](https://i.ytimg.com/vi/LksSB7QJEJo/mqdefault.jpg) Ali Gudik|
+|**Details**|
+|Is 23 years old.Goes university. Hates and is bad at cooking. Is irresolute person. Almost every day has to eat outside.|
+|**Goals**|
+|Can benefit application with food preference. Application can choose restaurant and food every single day instead of him.|
+
