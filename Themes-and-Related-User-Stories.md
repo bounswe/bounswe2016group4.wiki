@@ -11,6 +11,7 @@
 2) "As a user", I want to modify my profile so that I will have a better quality of service according to my profile settings.
 
  * As a user, I want to modify my profile and personal information about location so that the system will show me the food servers to which I am close by distance.  
+   - Location of the user should be valid and recognizable by the system.
  * As a user, I want to modify my profile and personal information about what I like best to eat so that I can find the meals in which I am most interested.  
  * As a user, I want to modify my profile and personal information about what I don't like to eat by ingredients like pork so that the system will sort the meals which does not contain any of them.
  * As a user, I want to set my eating preferences on my profile so that if I am vegan, vegetarian, allergic or I have a calorie restriction, I will be shown food appropriate for my settings.
