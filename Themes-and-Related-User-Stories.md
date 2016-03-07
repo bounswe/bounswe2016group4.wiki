@@ -40,29 +40,29 @@ menu.
 
 
 --  
-3) As a regular user, I would like to take part a active role in estimating the foods.  
+5) As a user, I would like to take part a active role in estimating the foods.  
   
-* As a regular user, I would like to see the average rating of a restaurant so that I can decide which restaurants are more popular.  
-* As a regular user, after I eat somewhere something I want to see similar restaurants, and foods nearby so that I can try those ones next time.  
-* As a regular user, I would like to comment about the products that I consume so that other users can take advantage of my experiences.  
-* As a regular user, I would like to rate about the restaurants so that other users can be informed about its quality.  
-* As a regular user, I would like to rate about the restaurants so that other users can be informed about its quality.
+* As a user, I would like to see the average rating of a restaurant so that I can decide which restaurants are more popular.  
+* As a user, after I eat somewhere something I want to see similar restaurants, and foods nearby so that I can try those ones next time.  
+* As a user, I would like to comment about the products that I consume so that other users can take advantage of my experiences.  
+* As a user, I would like to rate about the restaurants so that other users can be informed about its quality.  
+* As a user, I would like to rate about the restaurants so that other users can be informed about its quality.
 
 --  
 
-4) As a regular user, I would like to be able to share my food experience.
-* As a regular user, I would like to share my best food so that I could encourage my friends to try new ones.
-* As a regular user, I would like my friends to be able to suggest me food so that I could hear about new foods.
-* As a regular user, I would like to inform my friends directly so that I could warn them about bad foods.
-* As a regular user, I would like to share my food interest so that I could go to the restaurants  with my friends.
+6) As a user, I would like to be able to share my food experience.
+* As a user, I would like to share my best food so that I could encourage my friends to try new ones.
+* As a user, I would like my friends to be able to suggest me food so that I could hear about new foods.
+* As a user, I would like to inform my friends directly so that I could warn them about bad foods.
+* As a user, I would like to share my food interest so that I could go to the restaurants  with my friends.
 * As a food server , I would like my costumers to be able to share their satisfactions so that new costumers can be informed about my foods.
-* As a regular user, My friends and I would prepare a menu list for each of use so that I would enhance our food quality.
+* As a user, My friends and I would prepare a menu list for each of use so that I would enhance our food quality.
 
 --  
 
-5) As a regular user, The system should provide my consumption history.
+7) As a user, The system should provide my consumption history.
 * As a regular user, I would like to track my weekly food consumption so that I could measure my consumption of calories.
-* As a regular user, I would like to see  which types of food I consumed recently so that I would try new types.  
-* As a regular user, I would like to measure how much carbohydrate I consumed so that I could compensate my diet with protein.
-* As a regular user, I would like to see my average spending to foods so that I could balance my budget.
-* As a regular user, I would like to be informed about my favorite foods  and drinks so that I could combine a wonderful menu for me.  
+* As a user, I would like to see  which types of food I consumed recently so that I would try new types.  
+* As a user, I would like to measure how much carbohydrate I consumed so that I could compensate my diet with protein.
+* As a user, I would like to see my average spending to foods so that I could balance my budget.
+* As a user, I would like to be informed about my favorite foods  and drinks so that I could combine a wonderful menu for me.  
