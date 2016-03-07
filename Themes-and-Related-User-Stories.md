@@ -2,6 +2,7 @@
 
  * As a user, I want to register/sign up to the software so that a profile will be created for me.  
  * As a user, I want to be asked specific questions about my preferences of food and my location so that I don't have to modify my profile in order to start to use the software.
+ * As a user, I want to be asked if I can get e-mailed from the software or not so that I will/won't have notifications from the software.
  * As a user, I want to complete my registration via e-mail activation so that fake and scammer accounts will be harder to create.
  * As a user, I want the system to recognize me so that I can login easily later.
     - The user should already be signed up.
@@ -15,8 +16,11 @@
  * As a user, I want to modify my profile and personal information about what I like best to eat so that I can find the meals in which I am most interested.  
  * As a user, I want to modify my profile and personal information about what I don't like to eat by ingredients like pork so that the system will sort the meals which does not contain any of them.
  * As a user, I want to set my eating preferences on my profile so that if I am vegan, vegetarian, allergic or I have a calorie restriction, I will be shown food appropriate for my settings.
+ * As a user, I want to set my privacy settings such as being visible to the followers or public so that I can encapsulate my profile for privacy issues.
  * As a user, I want to follow other users and learn that what they like eating so that I can easily track what people do.
+   - Privacy settings for the following user should be visible to followers.
  * As a user, I want to be notified by an e-mail when someone follows me so that I can track my account without being logged in. 
+   - The user should activate e-mail notification from the software.
 
 --
 
