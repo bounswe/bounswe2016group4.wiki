@@ -35,6 +35,7 @@ eating preferences
 
 * As a user, I want to modify my profile and write down my choices of food so that I can find meals according to my precedences.
 
+
 --  
   
 users - tag, comment, rate food
