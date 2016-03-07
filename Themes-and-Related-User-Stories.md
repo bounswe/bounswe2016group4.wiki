@@ -1,10 +1,11 @@
 1)"As a user", I want to have a sophisticated login and membership system.
 
-* As a user, I want the system to recognize me.
-* As a user, I want to create a profile and write down my choices of food.
-* As a user, I want to make new friends and learn that what they like eating.
-* As a user, I want to arrange meeting with another users and go to restaurants together.
+* As a user, I want the system to recognize me so that I can login easily later.
 * As a user, I want to complete my registration via e-mail activation,so that I will be sure the data is not corrupted and trustable.
+* As a user, I want to create a profile and write down my choices of food so that I can find meals according to my precedences.
+* As a user, I want to make new friends and learn that what they like eating so that I can easily track what people do.
+* As a user, I want to be notified by an e-mail when someone follows me so that I can track my account without being logged in. 
+* As a user, I want to arrange meeting with another users and go to restaurants together so that I can find people who have similar taste.
 
 2)"As a food server", I want to inform customers about the food that I served.
 
