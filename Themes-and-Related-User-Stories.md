@@ -39,7 +39,7 @@
 * As a user, I want to see the calories of the food so that I can follow my diet.  
 * As a user, I would like to comment about the restaurants so that I can remark at some points which are important for me.
 * As a user, I would like to know which foods are allowed in terms of my religion so that I can choose proper meals
- - You should already tick the allowed foods. 
+ - The user should already tick the allowed foods. 
 * As a user, I would like to see any recommended drink for selected food so that I could have nutritious
 menu.
 
@@ -72,4 +72,4 @@ menu.
 * As a user, I would like to measure how much carbohydrate I consumed so that I could compensate my diet with protein.
 * As a user, I would like to see my average spending for foods so that I could balance my budget.
 * As a user, I would like to be informed about my favorite foods and drinks so that I could combine a wonderful menu for me.
- - You should usually consume the food to make it your favorite or tick it as favorite. 
+ - The user should usually consume the food to make it your favorite or tick it as favorite. 
