@@ -38,7 +38,8 @@
 * As a user, I want to learn about the ingredients of food to be able to avoid eating allergic meals so that I can be careful about meals that can be dangerous for me.
 * As a user, I want to see the calories of the food so that I can follow my diet.  
 * As a user, I would like to comment about the restaurants so that I can remark at some points which are important for me.
-* As a user, I would like to know which foods are allowed in terms of my religion so that I can choose proper meals.
+* As a user, I would like to know which foods are allowed in terms of my religion so that I can choose proper meals
+ - You should already tick the allowed foods. 
 * As a user, I would like to see any recommended drink for selected food so that I could have nutritious
 menu.
 
