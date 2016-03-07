@@ -1,12 +1,14 @@
 ### [HOME](https://github.com/bounswe/bounswe2016group4/wiki)  
-* **Project Documentation**  
+* **Project Documentation**     
   
+       [Project Description](https://github.com/bounswe/bounswe2016group4/wiki/Project-Description)  
+       [User Stories and Themes](https://github.com/bounswe/bounswe2016group4/wiki/Themes-and-Related-User-Stories)
 
 -
 * **Meetings**  
 
-       [Meeting #1, 12.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%231)
-       [Meeting #2, 16.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%232)
+       [Meeting #1, 12.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%231)  
+       [Meeting #2, 16.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%232)  
        [Meeting #3, 18.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%233)
        
 -
@@ -29,8 +31,4 @@
     [Good & Bad Practices] (https://github.com/bounswe/bounswe2016group4/wiki/How-to-improve-the-quality-of-software-development-process-with-good-&-bad-practices-%3F)
     [Communication](https://github.com/bounswe/bounswe2016group4/wiki/Communication)  
     [Team Work](https://github.com/bounswe/bounswe2016group4/wiki/Team-Work)
-
-
-* **Project**       
-    [User Stories and Themes](https://github.com/bounswe/bounswe2016group4/wiki/Themes-and-Related-User-Stories)
 
