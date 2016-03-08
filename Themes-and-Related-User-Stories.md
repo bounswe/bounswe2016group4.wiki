@@ -67,7 +67,7 @@ menu.
 
 7) "As a user", The system should keep my consumption history.
 * As a regular user, I would like to track my weekly food consumption so that I could measure my consumption of calories.
- - You should give permission to collect data about you.
+ - The user should give permission to collect data about you.
 * As a user, I would like to see  which types of food I consumed recently so that I would try new types.  
 * As a user, I would like to measure how much carbohydrate I consumed so that I could compensate my diet with protein.
 * As a user, I would like to see my average spending for foods so that I could balance my budget.
