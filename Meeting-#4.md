@@ -1,4 +1,4 @@
-**Date / Time:** 12.02.2016, Friday / 18:00 - 19.04
+**Date / Time:** 03.03.2016, Thursday / 18:00 - 19.04
 
 **Location:** Eta Roof
 
