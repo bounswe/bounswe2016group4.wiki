@@ -1,4 +1,4 @@
-**Date / Time:** 12.02.2016, Friday / 18:00 - 18:50
+**Date / Time:** 18.02.2016, Thursday / 18:00 - 18:50
 
 **Location:** Coffee Land
 
