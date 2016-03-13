@@ -4,7 +4,7 @@
       * 1.1.2 Guest users shall be able to search foods and food servers.
          * 1.1.2.1 Guest users shall use semantic tags.
          * 1.1.2.2 Guest users shall utilize advanced search by ingredients and meal names.
-   * 1.2 Registered Users
+  * 1.2 Registered Users
       * 1.2.1 Registered users shall create own profiles and be able to update it.
          * 1.2.1.1 Registered users shall do pre-elimination about the food type and ingredients which is determined by already by the user.
        * 1.2.2 Registered users shall have search facilities as guest users do mentioned in 1.1.2
