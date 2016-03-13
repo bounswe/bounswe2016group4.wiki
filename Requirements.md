@@ -20,7 +20,7 @@
            * 1.2.4.3 Registered users shall track his consumption history.
  
    
-**2.System Requirements
+**2.System Requirements**
    * 2.1 Functional Requirements
       * 2.1.1 Registration process
          * 2.1.1.1 The system shall offer options for specific food preferences and location of user during registration aside from normal registration process.
