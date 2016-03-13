@@ -20,3 +20,24 @@
            * 1.2.4.3 Registered users shall track his consumption history.
  
    
+**2.System Requirements
+   * 2.1 Functional Requirements
+      * 2.1.1 Registration process
+         * 2.1.1.1 The system shall offer options for specific food preferences and location of user during registration aside from normal registration process.
+         * 2.1.1.2 The system shall return the user with a confirmation e-mail after successful registration.
+         * 2.1.1.3 The system shall not send any e-mails to the user if the user enables 'not want to get e-mails' option.
+         * 2.1.1.4 The system shall allow only the developers to create a food server account.
+      * 2.1.2 Account Management
+         * 2.1.2.1 The system shall be able to set a profile visible/invisible according to the settings of a profile.
+         * 2.1.2.2 The system shall be able to activate/deactivate a profile according to user's choice.
+         * 2.1.2.3 The system shall allow a user to see consumption history of another followed user.
+         * 2.1.2.4 The system shall return a user with an e-mail if some other user follows he/she.
+      * 2.1.3 Sorting
+         * 2.1.3.1 The system shall be able to sort top rated / most eaten foods of a food server.
+         * 2.1.3.2 The system shall be able to sort foods according to their price, ingredients, calories.
+         * 2.1.3.3 The system shall remember eating preferences of a user and sort the foods according to it.
+         * 2.1.3.4 The system shall be able to sort food servers according to their average ratings.
+
+   * 2.2 Non-Functional Requirements
+- restrictions about photo of a food (size, type)
+- only viable locations can be entered
