@@ -39,12 +39,12 @@ Know what you eat is a web platform where its users can explore micro and macro 
            * 1.2.4.2 Registered users shall follow another user.
               * 1.2.4.1.1 Registered user shall be able to decide own visibility 
            * 1.2.4.3 Registered users shall track his consumption history.
-  * 1.3 Food Servers
-       *1.3.1 Food servers shall present their food.  
-           *1.3.1.1 Food servers shall show the pictures of meals and their ingredients.
-       *1.3.2 The profile page of food servers shall be created by the developers
-       *1.3.3 Food servers shall give information about the choices of their customers.
-           *1.3.3.2 Top rated, much demanded foods shall be shown on their restaurant pages.    
+  * 1.3 Food Servers        
+       * 1.3.1 Food servers shall present their food.                   
+           * 1.3.1.1 Food servers shall show the pictures of meals and their ingredients.       
+       * 1.3.2 The profile page of food servers shall be created by the developers       
+       * 1.3.3 Food servers shall give information about the choices of their customers.        
+           * 1.3.3.2 Top rated, much demanded foods shall be shown on their restaurant pages.              
 **2.System Requirements**
    * 2.1 Functional Requirements
       * 2.1.1 Registration process
