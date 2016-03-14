@@ -25,10 +25,11 @@ Know what you eat is a web platform where its users can explore micro and macro 
       * 1.1.2 Guest users shall be able to search foods and food servers.
          * 1.1.2.1 Guest users shall be able to use semantic tags.
          * 1.1.2.2 Guest users shall be able to utilize advanced search by ingredients and meal names.
-      * 1.1.2 Guest users shall not be able to evaluate the foods.
+      * 1.1.3 Guest users shall not be able to evaluate the foods.
   * 1.2 Registered Users
       * 1.2.1 Registered users shall able to update the profile.
-          * 1.2.1.1 Registered users shall be able to select the food type and ingredients which are harmful for the users habit for pre-elimination. 
+          * 1.2.1.1 Registered users shall be able to select the food type and ingredients which are harmful for the users habit for pre-elimination.
+          *1.2.1.2 Registered users shall be able to choose preference foods which are likely to be eaten by them.
       * 1.2.2 Registered users shall have search facilities as guest users do mentioned in 1.1.2
       * 1.2.3 Registered users shall be able to  evaluate the foods.
           * 1.2.3.1 Registered users shall be able to comment about the satisfactory or complaints.
@@ -39,12 +40,16 @@ Know what you eat is a web platform where its users can explore micro and macro 
               * 1.2.4.2.1 Registered user shall be able to decide own visibility 
           * 1.2.4.3 Registered users shall be able to track his consumption history.
       * 1.2.5 Registered users shall be able to share foods and food servers on social media.
+          *1.2.5.1 Registered users shall be able to link their food choices to Facebook and Twitter.
+          *1.2.5.2 Registered users shall be able to upload photos to Instagram and label this application's official accounts.
   * 1.3 Food Servers         
-     * 1.3.1 Food servers shall present their food.                   
-           * 1.3.1.1 Food servers shall show the pictures of meals and their ingredients.       
-       * 1.3.2 The profile page of food servers shall be created by the developers       
-       * 1.3.3 Food servers shall give information about the choices of their customers.        
-           * 1.3.3.2 Top rated, much demanded foods shall be shown on their restaurant pages.       
+     * 1.3.1 Food servers shall be able to present their food.                   
+           * 1.3.1.1 Food servers shall be able to show the pictures of meals and their ingredients.       
+       * 1.3.2 The profile page of food servers shall be able to be created by the developers       
+       * 1.3.3 Food servers shall be able to give information about the choices of their customers.        
+           * 1.3.3.2 Top rated, much demanded foods shall be able to be shown on their restaurant pages.   
+       * 1.3.4 Food servers shall be able to give their location to be finded their restaurant easily.
+           * 1.3.4.1 Food servers shall be able to give Google Maps link or upload a map photos.
             
 **2.System Requirements**
    * 2.1 Functional Requirements
