@@ -43,13 +43,13 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 1.2.5.1 Registered users shall be able to link their food choices to Facebook and Twitter.  
           * 1.2.5.2 Registered users shall be able to upload photos to Instagram and label this application's official accounts.  
   * 1.3 Food Servers         
-     * 1.3.1 Food servers shall be able to present their food.                   
-           * 1.3.1.1 Food servers shall be able to show the pictures of meals and their ingredients.       
-       * 1.3.2 The profile page of food servers shall be able to be created by the developers       
-       * 1.3.3 Food servers shall be able to give information about the choices of their customers.        
-           * 1.3.3.1 Top rated, much demanded foods shall be able to be shown on their restaurant pages.   
-       * 1.3.4 Food servers shall be able to give their location to be finded their restaurant easily.  
-           * 1.3.4.1 Food servers shall be able to give Google Maps link or upload a map photos.  
+      * 1.3.1 Food servers shall be able to present their food.                   
+          * 1.3.1.1 Food servers shall be able to show the pictures of meals and their ingredients.       
+      * 1.3.2 The profile page of food servers shall be able to be created by the developers       
+      * 1.3.3 Food servers shall be able to give information about the choices of their customers.        
+          * 1.3.3.1 Top rated, much demanded foods shall be able to be shown on their restaurant pages.   
+      * 1.3.4 Food servers shall be able to give their location to be finded their restaurant easily.  
+          * 1.3.4.1 Food servers shall be able to give Google Maps link or upload a map photos.  
             
 **2.System Requirements**
    * 2.1 Functional Requirements
