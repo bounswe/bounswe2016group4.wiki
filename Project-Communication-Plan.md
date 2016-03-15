@@ -1,5 +1,5 @@
-|Meeting Type| Purpose       | Audience      | Place | Delivery Frequency | 
-|------------| ------------- |:-------------:| -----:| -------------      |
-| Homework   |       | right-aligned | $1600 | col 3 is           | 
-| Project    | col 2 is      | centered      |   $12 | col 3 is           | 
-|Customer    | 
+|Meeting Type| Purpose                        | Audience      | Place   | Delivery Frequency | 
+|------------| -------------                  |:-------------:| -----:  | -------------      |
+| Homework   | To do homework                 | Everybody     | Hangout | When needed        | 
+| Project    | To talk about projects details | Everybody     | Hangout | Weekly             | 
+| Customer   | To talk with the customer      | Everybody     | ?????   | When required      |
