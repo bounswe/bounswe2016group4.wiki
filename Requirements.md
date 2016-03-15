@@ -96,11 +96,11 @@ Know what you eat is a web platform where its users can explore micro and macro 
       * 2.2.4 Design
          * 2.2.4.1 
       * 2.2.5 Language
-         * 2.2.5 Language should be English to be global. 
-      * 2.2.5 Failure Management
-         * 2.2.5.1 The system shall give appropriate messages for possible errors.
-      * 2.2.6 Security
-         * 2.2.6.1 
+         * 2.2.5.1 Language should be English to be global. 
+      * 2.2.6 Failure Management
+         * 2.2.6.1 The system shall give appropriate messages for possible errors.
+      * 2.2.7 Security
+         * 2.2.7.1 
 
 - restrictions about photo of a food (size, type)
 - only viable locations can be entered
