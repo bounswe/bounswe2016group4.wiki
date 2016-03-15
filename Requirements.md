@@ -101,6 +101,6 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 2.2.6.1 The system shall give appropriate messages for possible errors.
        * 2.2.7 Security
           * 2.2.7.1 The system shall ensure the privacy of users from all attacks that are violating security. 
-
-- restrictions about photo of a food (size, type)
-- only viable locations can be entered
+       * 2.2.8 General Restrictions
+          * 2.2.8.1 The system shall only allows images with size of maximum of 2 mb.
+          * 2.2.8.1 The system shall only allows users to enter viable locations and data to the system.
