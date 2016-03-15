@@ -53,7 +53,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
             
 **2.System Requirements**
    * 2.1 Functional Requirements
-      * 2.1.1 Registration process
+      * 2.1.1 Registration 
          * 2.1.1.1 The system shall offer options for specific food preferences and location of user during registration aside from normal registration process.
          * 2.1.1.2 The system shall return the user with a confirmation e-mail after successful registration.
          * 2.1.1.3 The system shall not send any e-mails to the user if the user enables 'not want to get e-mails' option.
@@ -100,7 +100,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
       * 2.2.6 Failure Management
          * 2.2.6.1 The system shall give appropriate messages for possible errors.
       * 2.2.7 Security
-         * 2.2.7.1 
+         * 2.2.7.1 The system shall ensure the privacy of users from all attacks that are violating security. 
 
 - restrictions about photo of a food (size, type)
 - only viable locations can be entered
