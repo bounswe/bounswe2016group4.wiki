@@ -23,5 +23,5 @@
 
 **Outcomes**
 * We got familiar with ProjectLibre
-* Homework task finished and wiki updated.
+* All of the homework is finished and wiki page is updated.
 
