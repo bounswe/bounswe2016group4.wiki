@@ -76,7 +76,19 @@ Know what you eat is a web platform where its users can explore micro and macro 
          * 2.1.5.1 The system shall enable users to rate foods and food servers.
       * 2.1.6 Comment
          * 2.1.6.1 The system shall enable users to comment on foods and food servers.
-         
+      * 2.1.7 Sharing
+         * 2.1.7.1 The system shall enable users to share foods with the users' followers.
+      * 2.1.8 Consumption History
+         * 2.1.8.1 The system shall collect data if the user gives permission to see weekly food consumption.
+         * 2.1.8.2 The system shall calculate the average spending for foods.
+         * 2.1.8.3 The system shall provide foods according to the user's consumption history.
+
    * 2.2 Non-Functional Requirements
+       * 2.2.1 Portability
+          * 2.2.1.1 The system shall have both Mobile and Web versions.
+          * 2.2.1.2 The Web version shall work on Google Chrome, Mozilla Firefox, Internet Explorer and Safari.
+          * 2.2.1.3 The mobile version shall be Android.
+
+
 - restrictions about photo of a food (size, type)
 - only viable locations can be entered
