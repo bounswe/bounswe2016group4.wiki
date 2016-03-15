@@ -5,10 +5,12 @@
        [Themes and User Stories](https://github.com/bounswe/bounswe2016group4/wiki/Themes-and-Related-User-Stories)  
        [Personas](https://github.com/bounswe/bounswe2016group4/wiki/Personas)  
        [Domain Analysis](https://github.com/bounswe/bounswe2016group4/wiki/Domain-Analysis)  
-       [Requirements](https://github.com/bounswe/bounswe2016group4/wiki/Requirements)
-        [Project Communication Plan](https://github.com/bounswe/bounswe2016group4/wiki/ProjectCommunicationPlan)
+       [Requirements](https://github.com/bounswe/bounswe2016group4/wiki/Requirements)   
+  [Project Communication Plan](https://github.com/bounswe/bounswe2016group4/wiki/ProjectCommunicationPlan)
 
--
+  
+
+      
 * **Meetings**  
 
        [Meeting #1, 12.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%231)  
@@ -37,4 +39,3 @@
     [Good & Bad Practices] (https://github.com/bounswe/bounswe2016group4/wiki/How-to-improve-the-quality-of-software-development-process-with-good-&-bad-practices-%3F)
     [Communication](https://github.com/bounswe/bounswe2016group4/wiki/Communication)  
     [Team Work](https://github.com/bounswe/bounswe2016group4/wiki/Team-Work)
-
