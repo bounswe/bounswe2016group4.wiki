@@ -27,7 +27,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
          * 1.1.2.2 Guest users shall be able to utilize advanced search by ingredients and meal names.
       * 1.1.3 Guest users shall not be able to evaluate the foods.
   * 1.2 Registered Users
-      * 1.2.1 Registered users shall able to update the profile.
+      * 1.2.1 Registered users shall be able to update the profile.
           * 1.2.1.1 Registered users shall be able to select the food type and ingredients which are harmful for the users habit for pre-elimination.  
           * 1.2.1.2 Registered users shall be able to choose preference foods which are likely to be eaten by them.  
       * 1.2.2 Registered users shall have search facilities as guest users do mentioned in 1.1.2
