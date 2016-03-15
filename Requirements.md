@@ -2,8 +2,11 @@
 Know what you eat is a web platform where its users can explore micro and macro nutrients in the food they are eating at the university mess hall, canteens and various restaurants. This platform will enable users to list the food on the system depending on their own personal preferences like vegan/vegetarian food or calorie restrictions etc. Users of this platform will also be able to give feedback about the food they ate by commenting about the food and food servers. Food servers will benefit from their customers’ feedback and they can learn about users' preferences to give better service to customers.
 
 ##Glossary
+* **System**: The software project that we are developing, "Know What You Eat" platform.  
+
 * **Guest User**: An unregistered user, only able to display and search food and food servers.  
 
+ 
 * **Registered User**: A user who has registered to the system and created a user profile and is able to rate and comment foods and food servers.  
 
 * **User profile**: Profile of a registered user where its owner could set his/her food preferences and add/update personal information.  
