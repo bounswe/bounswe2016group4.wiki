@@ -14,6 +14,7 @@
 
 **Meeting Objectives**  
 * To complete the homework second step
+(to see and download homework, [click](https://piazza.com/class_profile/get_resource/ikd0zgznxw63jx/ilkpyowtcj54sl))
 
 **Meeting Actions**
 * Division of Work and completing RAM
