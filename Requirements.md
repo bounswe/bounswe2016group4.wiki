@@ -75,7 +75,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
       * 2.1.5 Rating
          * 2.1.5.1 The system shall permit users to rate a food and a food servers once.
       * 2.1.6 Comment
-         * 2.1.6.2 The system shall disable food servers to remove comments which consist of unsatisfied remarks. 
+         * 2.1.6.1 The system shall disable food servers to remove comments which consist of unsatisfied remarks about their foods. 
       * 2.1.7 Sharing
          * 2.1.7.1 The system shall enable users to share foods with the users' followers.
       * 2.1.8 History
