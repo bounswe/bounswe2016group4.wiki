@@ -77,7 +77,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
       * 2.1.6 Comment
          * 2.1.6.1 The system shall disable food servers to remove comments which consist of unsatisfied remarks about their foods. 
       * 2.1.7 Sharing
-         * 2.1.7.1 The system shall enable users to share foods with the users' followers.
+         * 2.1.7.1 The system shall transfer the users to selected social media accounts while the users want to share on social media.
       * 2.1.8 History
          * 2.1.8.1 The system shall collect data if the user gives permission to see weekly food consumption.
          * 2.1.8.2 The system shall calculate the average spending for foods.
