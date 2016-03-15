@@ -6,7 +6,8 @@
        [Personas](https://github.com/bounswe/bounswe2016group4/wiki/Personas)  
        [Domain Analysis](https://github.com/bounswe/bounswe2016group4/wiki/Domain-Analysis)  
        [Requirements](https://github.com/bounswe/bounswe2016group4/wiki/Requirements)   
-  [Project Communication Plan](https://github.com/bounswe/bounswe2016group4/wiki/Project Communication Plan)
+  [Project Communication Plan](https://github.com/bounswe/bounswe2016group4/wiki/Project Communication Plan)  
+       [RAM](https://github.com/bounswe/bounswe2016group4/wiki/RAM)
 
   
 
