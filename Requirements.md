@@ -89,18 +89,18 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 2.2.1.1 The system shall have both Mobile and Web versions.
           * 2.2.1.2 The Web version shall run on Google Chrome, Mozilla Firefox, Internet Explorer and Safari.
           * 2.2.1.3 The mobile version shall be Android.
-      * 2.2.2 Performance
-         * 2.2.2.1 The system shall respond to users at most 5 seconds.
-      * 2.2.3 Usability
-         * 2.2.3.1 The system shall be used easily by users who are new at this platform.
-      * 2.2.4 Design
-         * 2.2.4.1 
-      * 2.2.5 Language
-         * 2.2.5.1 Language should be English to be global. 
-      * 2.2.6 Failure Management
-         * 2.2.6.1 The system shall give appropriate messages for possible errors.
-      * 2.2.7 Security
-         * 2.2.7.1 The system shall ensure the privacy of users from all attacks that are violating security. 
+       * 2.2.2 Performance
+          * 2.2.2.1 The system shall respond to users at most 5 seconds.
+       * 2.2.3 Usability
+          * 2.2.3.1 The system shall be used easily by users who are new at this platform.
+       * 2.2.4 Design
+          * 2.2.4.1 
+       * 2.2.5 Language
+          * 2.2.5.1 Language should be English to be global. 
+       * 2.2.6 Failure Management
+          * 2.2.6.1 The system shall give appropriate messages for possible errors.
+       * 2.2.7 Security
+          * 2.2.7.1 The system shall ensure the privacy of users from all attacks that are violating security. 
 
 - restrictions about photo of a food (size, type)
 - only viable locations can be entered
