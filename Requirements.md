@@ -73,10 +73,9 @@ Know what you eat is a web platform where its users can explore micro and macro 
          * 2.1.4.3 The system shall remember eating preferences of a user and sort the foods according to it.
          * 2.1.4.4 The system shall be able to sort food servers according to their average ratings.
       * 2.1.5 Rating
-         * 2.1.5.1 The system shall enable users to rate foods and food servers.
-         * 2.1.5.2 The system shall permit users to rate a food and a food servers once.
+         * 2.1.5.1 The system shall permit users to rate a food and a food servers once.
       * 2.1.6 Comment
-         * 2.1.6.1 The system shall enable users to comment on foods and food servers.
+         * 2.1.6.2 The system shall disable food servers to remove comments which consist of unsatisfied remarks. 
       * 2.1.7 Sharing
          * 2.1.7.1 The system shall enable users to share foods with the users' followers.
       * 2.1.8 History
