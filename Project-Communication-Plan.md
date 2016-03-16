@@ -4,4 +4,4 @@
 | Project    | To talk about projects details | Developers                     | BM Roof | Weekly             | 
 | Customer   | To talk with the customer      | Developers + Client Team       | Boğaziçi| When required      |
 
-Communicator: Seleme Topuz, Çağla Aksoy
+Lead / Secondary Communicator: Seleme Topuz / Çağla Aksoy
