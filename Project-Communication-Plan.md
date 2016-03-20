@@ -10,7 +10,7 @@ Lead / Secondary Communicator: Seleme Topuz / Çağla Aksoy
 **Glossary**  
 - Whatsapp  
  -Group name:CMPE SWE - Group 4    
- - Members:All Developers
+ -Members:All Developers
 - Hangout  
  -Google Hangout " https://hangouts.google.com/ "  
 - Customers  
