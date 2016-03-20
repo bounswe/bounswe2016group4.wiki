@@ -6,3 +6,11 @@
 | Whatsapp   | To talk about general details,meeting time & place   | Developers  | Whatsapp| All the time    |
 
 Lead / Secondary Communicator: Seleme Topuz / Çağla Aksoy
+
+Glossary types
+Whatsapp
+-Group name:CMPE SWE - Group 4
+Hangout
+-Google Hangout " https://hangouts.google.com/ "
+Customers
+-Suzan ÜSKÜDARLI
