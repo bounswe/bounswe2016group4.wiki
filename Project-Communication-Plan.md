@@ -7,10 +7,10 @@
 
 Lead / Secondary Communicator: Seleme Topuz / Çağla Aksoy
 
-Glossary types
-Whatsapp
--Group name:CMPE SWE - Group 4
-Hangout
--Google Hangout " https://hangouts.google.com/ "
-Customers
+Glossary types  
+Whatsapp  
+-Group name:CMPE SWE - Group 4  
+Hangout  
+-Google Hangout " https://hangouts.google.com/ "  
+Customers  
 -Suzan ÜSKÜDARLI
