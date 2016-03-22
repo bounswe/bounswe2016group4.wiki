@@ -4,7 +4,7 @@
 | Project    | To talk about projects details | Developers                     | BM Roof | Weekly             | 
 | Customer   | To talk with the customer      | Developers + Client Team       | Boğaziçi| When required      |
 | Whatsapp   | To talk about general details,meeting time & place   | Developers  | Whatsapp| All the time    |
-| Piazza     | To get information about assignments PS hours and communicate with Instructor and TA's | Students+Instructor+TA| Piazza | Check as much as possible|
+| Piazza     | To get information about assignments PS hours and communicate with Instructor and TA's | Students+Instructor+TA|Piazza |Check as much as possible|
 
 Lead / Secondary Communicator: Seleme Topuz / Çağla Aksoy
 
