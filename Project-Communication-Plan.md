@@ -2,13 +2,15 @@
 |------------| -------------                  |:-------------:                 | -----:  | -------------      |
 | Homework   | To talk about homework         | Developers                     | Hangout | When needed        | 
 | Project    | To talk about projects details | Developers                     | BM Roof | Weekly             | 
-| Customer   | To talk with the customer      | Developers + Client Team       | Boğaziçi| When required      |
+| Customer   | To talk with the customers face to face or via Piazza or via email  | Developers + Client Team       | Boğaziçi or Online| When required      |
 | Whatsapp   | To talk about general details,meeting time & place   | Developers  | Whatsapp| All the time    |
 | Piazza     | To get information about assignments PS hours and communicate with Instructor and TA's | Students+Instructor+TA|Piazza |Check as much as possible|
 
 Lead / Secondary Communicator: Seleme Topuz / Çağla Aksoy
 
 **Glossary**  
+-Piazza
+ -https://piazza.com/class/ikd0zgznxw63jx
 - Whatsapp  
  -Group name:CMPE SWE - Group 4    
  -Members:All Developers
