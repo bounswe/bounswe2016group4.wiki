@@ -126,3 +126,4 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 2.2.6.1 The system shall only allows images with size of maximum of 2 mb.
           * 2.2.6.2 The system shall only allows users to enter viable locations and data to the system.
           * 2.2.6.3 The system shall not permit registered users without e-mail verification to use functionalities of registered users.
+          * 2.2.6.4 Web annotation model [https://www.w3.org/TR/annotation-model/](https://www.w3.org/TR/annotation-model/) must to be used for annotation for tagging.
