@@ -1,6 +1,6 @@
 |Meeting Type| Purpose                        | Audience                       | Place   | Delivery Frequency |
 |------------| -------------                  |:-------------:                 | -----:  | -------------      |
-| Homework   | To talk about homework         | Developers                     | Hangout | When needed        | 
+| Task   | To talk about the project tasks        | Developers                     | Hangout | When needed        | 
 | Project    | To talk about projects details | Developers                     | BM Roof | Weekly             | 
 | Customer   | To talk with the customers face to face or via Piazza or via email  | Developers + Customers       | Boğaziçi or Online| When required      |
 | Whatsapp   | To talk about general details,meeting time & place   | Developers  | Whatsapp| All the time    |
