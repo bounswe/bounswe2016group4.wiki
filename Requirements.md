@@ -26,27 +26,27 @@ Know what you eat is a web platform where its users can explore micro and macro 
 
 **1.User Requirements**  
   * 1.1 Guest Users  
-      * 1.1.1 Guest users shall be able to register to the system by unique e-mail and username.  
-         * 1.1.1.1 Guest users shall verify their e-mail confirmation sent by the system.  
+      * 1.1.1 Guest users shall be able to register to the system.  
+         * 1.1.1.1 Guest users shall provide a unique username and e-mail.
+         * 1.1.1.2 Guest users shall verify their e-mail confirmation sent by the system.  
       * 1.1.2 Guest users shall be able to search foods and food servers.
-         * 1.1.2.1 Guest users shall be able to use limited semantic tags.
-         * 1.1.2.2 Guest users shall be able to utilize search by ingredients and meal names.  
-         * 1.1.2.3 Guest users shall be able to search food servers which are listed as a voting rate.  
-         * 1.1.2.4 Guest users shall be able to search food servers which are listed as a number of votes.
-         * 1.1.2.5 Guest users shall be able to search food servers which are listed as a area.  
-      * 1.1.3 Guest users shall not be able to vote the foods.  
-      * 1.1.4 Guest users shall not be able to vote the food servers.  
+         * 1.1.2.1 Guest users shall be able to use limited semantic tags. (*)
+         * 1.1.2.2 Guest users shall be able to do advanced search by setting filters (ingredients, nutritional values, eating preferences, rate etc.).
+         * 1.1.2.3 Guest users shall be able to search food servers according to their voting rates, number of votes, or locations.
+      * 1.1.3 Guest users shall not be able to rate the foods.  
+      * 1.1.4 Guest users shall not be able to rate the food servers.  
   * 1.2 Registered Users
       * 1.2.1 Registered users shall be able to update the profile.
-          * 1.2.1.1 Registered users shall be able to select the food type and ingredients which are harmful for the users habit for pre-elimination.  
-          * 1.2.1.2 Registered users shall be able to choose preference foods which are likely to be eaten by them.  
+          * 1.2.1.1 Registered users shall update their eating preferences from their profile.
+             * 1.2.1.1.1 Registered users shall be able to select the food type and ingredients which are harmful for the users habit for pre-elimination.  
+             * 1.2.1.1.2 Registered users shall be able to choose preferred foods which are likely to be eaten by them.
+          * 1.2.1.2 Registered users shall update their profile picture.
+          * 1.2.1.3 Registered users shall change their password.
       * 1.2.2 Registered users shall be able to search foods and food servers.
-          * 1.2.2.1 Registered users shall be able to use semantic tags.  
-          * 1.2.2.2 Registered users shall be able to utilize advanced search by ingredients and food names.  
-          * 1.2.2.3 Registered users shall be able to search food servers which are listed as a voting rate.  
-          * 1.2.2.4 Registered users shall be able to search food servers which are listed as a number of votes.  
-          * 1.2.2.5 Registered users shall be able to search food servers which are listed as a area.
-          * 1.2.2.6 Registered users shall be able to search registered users' best place sequentially.  
+          * 1.2.2.1 Registered users shall be able to use semantic tags.  (*)
+          * 1.2.2.2 Registered users shall be able to do advanced search by setting filters (ingredients, nutritional values, eating preferences, etc.). 
+          * 1.2.2.3 Registered users shall be able to search food servers according to their voting rates, number of votes, or locations.
+          * 1.2.2.4 Registered users shall be able to search registered users' best place sequentially.  (*)
       * 1.2.3 Registered users shall be able to  evaluate the foods and food servers.  
           * 1.2.3.1 Registered users shall be able to mark a food as 'eaten'.  
           * 1.2.3.2 Registered users shall be able to comment about the satisfactory or complaints.  
