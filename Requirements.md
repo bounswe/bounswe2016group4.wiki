@@ -59,6 +59,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
       * 1.2.6 Registered users shall be able to follow other registered users.  
           * 1.2.6.1 Registered users shall be able to show others list.
           * 1.2.6.2 Registered users shall be able to write a message to others which are followed.  
+      * 1.2.7 Registered users shall be able to recommend foods or food servers to the other registered users.
   * 1.3 Food Servers         
       * 1.3.1 Food servers shall be able to present their food.                   
           * 1.3.1.1 Food servers shall be able to show the pictures of foods.  
