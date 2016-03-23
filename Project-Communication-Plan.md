@@ -11,7 +11,7 @@ Lead / Secondary Communicator: Seleme Topuz / Çağla Aksoy
 
 **Glossary**  
 -Piazza
- -https://piazza.com/class/ikd0zgznxw63jx
+ -https://piazza.com/class/ikd0zgznxw63jx  
 -Github
  -https://github.com/bounswe/bounswe2016group4
 - Whatsapp  
