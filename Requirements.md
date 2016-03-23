@@ -19,7 +19,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
 
 * **Food**: Other than being nutrient substance that people eat, for our platform food is a consumable that users could see its calorie values, indicate that they have eaten it and add comments about it. 
  
-* **Comment**: Opinions of users about food or food servers.  
+* **Comment**: Opinions of users about food or food servers. Comments shall include text and emojis.
 
 * **Rate**: Indication of satisfaction level of costumers about the food they ate or service they get from food servers. It ranges from one to five. One being least satisfactory, five being most satisfactory.
 
@@ -47,14 +47,12 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 1.2.2.1 Registered users shall be able to use semantic tags.  (*)
           * 1.2.2.2 Registered users shall be able to search foods by advanced search by setting filters (ingredients, nutritional values, eating preferences, etc.). 
           * 1.2.2.3 Registered users shall be able to search food servers according to their voting rates, number of votes, or locations.
-      * 1.2.3 Registered users shall be able to  evaluate the foods and food servers.  
+      * 1.2.3 Registered users shall be able to evaluate the foods and food servers.  
           * 1.2.3.1 Registered users shall be able to mark a food as 'eaten'.  
           * 1.2.3.2 Registered users shall be able to comment about the satisfactory or complaints.  
           * 1.2.3.3 Registered users shall be able to rate the food servers or the foods served by them.  
-      * 1.2.4 Registered users shall be able to store the experiences.  
-          * 1.2.4.1 Registered users shall be able to create a list of foods and food servers.  
-              * 1.2.4.2.1 Registered user shall be able to decide own visibility 
-          * 1.2.4.3 Registered users shall be able to track his consumption history.
+      * 1.2.4 Registered users shall be able to see their consumption history.
+      * 1.2.5 Registered users shall be able to create a list of foods and food servers.
       * 1.2.5 Registered users shall be able to share foods and food servers on social media.  
           * 1.2.5.1 Registered users shall be able to link their food choices to Facebook and Twitter.  
           * 1.2.5.2 Registered users shall be able to upload photos to Instagram and label this application's official accounts.  
@@ -82,7 +80,6 @@ Know what you eat is a web platform where its users can explore micro and macro 
          * 2.1.1.1 The system shall offer options for specific food preferences and location of user during registration aside from normal registration process.
          * 2.1.1.2 The system shall return the user with a confirmation e-mail after successful registration.
          * 2.1.1.3 The system shall not send any e-mails to the user if the user enables 'not want to get e-mails' option.
-         * 2.1.1.4 The system shall control and approve a food server account by developers.
       * 2.1.2 Account Management
          * 2.1.2.1 The system shall be able to set a profile visible/invisible according to the settings of a profile.
          * 2.1.2.2 The system shall be able to activate/deactivate a profile according to user's choice.
@@ -110,22 +107,17 @@ Know what you eat is a web platform where its users can explore micro and macro 
 
    * 2.2 Non-Functional Requirements
        * 2.2.1 Portability
-          * 2.2.1.1 The system shall have both Mobile and Web versions.
+          * 2.2.1.1 The system shall have both Android application and Web version.
           * 2.2.1.2 The Web version shall run on Google Chrome, Mozilla Firefox, Internet Explorer and Safari.
-          * 2.2.1.3 The mobile version shall be Android.
        * 2.2.2 Performance
           * 2.2.2.1 The system shall respond to users at most 5 seconds.
-       * 2.2.3 Usability
-          * 2.2.3.1 The system shall be used easily by users who are new at this platform.
-       * 2.2.4 Design
-          * 2.2.4.1 
-       * 2.2.5 Language
-          * 2.2.5.1 Language should be English to be global. 
-       * 2.2.6 Failure Management
-          * 2.2.6.1 The system shall give appropriate messages for possible errors.
-       * 2.2.7 Security
-          * 2.2.7.1 The system shall ensure the privacy of users from all attacks that are violating security. 
-       * 2.2.8 General Restrictions
-          * 2.2.8.1 The system shall only allows images with size of maximum of 2 mb.
-          * 2.2.8.2 The system shall only allows users to enter viable locations and data to the system.
-          * 2.2.8.3 The system shall not permit registered users without e-mail verification to use functionalities of registered users.
+       * 2.2.3 Language
+          * 2.2.5.2 Language shall be Turkish. 
+       * 2.2.4 Failure Management
+          * 2.2.4.1 The system shall give appropriate messages for possible errors.
+       * 2.2.5. Security
+          * 2.2.5.1. The system shall assure the safety of the credentials of the users by using a hashing algorithm.
+       * 2.2.6 General Restrictions
+          * 2.2.6.1 The system shall only allows images with size of maximum of 2 mb.
+          * 2.2.6.2 The system shall only allows users to enter viable locations and data to the system.
+          * 2.2.6.3 The system shall not permit registered users without e-mail verification to use functionalities of registered users.
