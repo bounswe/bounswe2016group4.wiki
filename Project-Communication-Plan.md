@@ -18,6 +18,6 @@ Lead / Secondary Communicator: Seleme Topuz / Çağla Aksoy
  -Group name:CMPE SWE - Group 4    
  -Members:All Developers
 - Hangout  
- -Google Hangout " https://hangouts.google.com/ "  
+ -Google Hangout  https://hangouts.google.com 
 - Customers  
  -Suzan ÜSKÜDARLI
