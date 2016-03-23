@@ -53,8 +53,8 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 1.2.3.3 Registered users shall be able to rate the food servers or the foods served by them.  
           * 1.2.3.4 Registered users shall be able to select only one best place.  
       * 1.2.4 Registered users shall be able to store the experiences.  
-          * 1.2.4.1 Registered users shall be able to create a favorite list of foods and food servers.
-            * 1.2.4.1.1 Registered users shall be able to benefit from the list to share on social media.  
+          * 1.2.4.1 Registered users shall be able to create a list of foods and food servers.  
+              * 1.2.4.2.1 Registered user shall be able to decide own visibility 
           * 1.2.4.3 Registered users shall be able to track his consumption history.
       * 1.2.5 Registered users shall be able to share foods and food servers on social media.  
           * 1.2.5.1 Registered users shall be able to link their food choices to Facebook and Twitter.  
