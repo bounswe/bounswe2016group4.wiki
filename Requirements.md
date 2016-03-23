@@ -33,8 +33,8 @@ Know what you eat is a web platform where its users can explore micro and macro 
          * 1.1.2.1 Guest users shall be able to use limited semantic tags. (*)
          * 1.1.2.2 Guest users shall be able to search foods by advanced search by setting filters (ingredients, nutritional values, eating preferences, rate etc.).
          * 1.1.2.3 Guest users shall be able to search food servers according to their voting rates, number of votes, or locations.
-      * 1.1.3 Guest users shall not be able to rate the foods.  
-      * 1.1.4 Guest users shall not be able to rate the food servers.  
+      * 1.1.3 Guest users shall be able to change the language of the system.
+      * 1.1.4 Guest users shall not be able to rate the foods or the food servers.  
   * 1.2 Registered Users
       * 1.2.1 Registered users shall be able to update the profile.
           * 1.2.1.1 Registered users shall update their eating preferences from their profile.
@@ -60,6 +60,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 1.2.6.1 Registered users shall be able to show others list.
           * 1.2.6.2 Registered users shall be able to write a message to others which are followed.  
       * 1.2.7 Registered users shall be able to recommend foods or food servers to the other registered users.
+      * 1.2.8 Registered users shall be able to change the language of the system.
   * 1.3 Food Servers         
       * 1.3.1 Food servers shall be able to present their food.                   
           * 1.3.1.1 Food servers shall be able to show the pictures of foods.  
@@ -113,7 +114,10 @@ Know what you eat is a web platform where its users can explore micro and macro 
        * 2.2.2 Performance
           * 2.2.2.1 The system shall respond to users at most 5 seconds.
        * 2.2.3 Language
-          * 2.2.5.2 Language shall be Turkish. 
+          * 2.2.5.3.1 Language shall depend on the location of user by default.
+            * 2.2.5.3.1.1 Language shall be Turkish by default if the user is in Turkey.
+            * 2.2.5.3.1.2 Language shall be English by default if the user is out of Turkey.
+          * 2.2.5.3.2 Language shall be changable by user.
        * 2.2.4 Failure Management
           * 2.2.4.1 The system shall give appropriate messages for possible errors.
        * 2.2.5. Security
