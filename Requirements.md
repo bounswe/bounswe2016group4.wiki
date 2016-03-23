@@ -31,7 +31,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
          * 1.1.1.2 Guest users shall verify their e-mail confirmation sent by the system.  
       * 1.1.2 Guest users shall be able to search foods and food servers.
          * 1.1.2.1 Guest users shall be able to use limited semantic tags. (*)
-         * 1.1.2.2 Guest users shall be able to do advanced search by setting filters (ingredients, nutritional values, eating preferences, rate etc.).
+         * 1.1.2.2 Guest users shall be able to search foods by advanced search by setting filters (ingredients, nutritional values, eating preferences, rate etc.).
          * 1.1.2.3 Guest users shall be able to search food servers according to their voting rates, number of votes, or locations.
       * 1.1.3 Guest users shall not be able to rate the foods.  
       * 1.1.4 Guest users shall not be able to rate the food servers.  
@@ -45,14 +45,12 @@ Know what you eat is a web platform where its users can explore micro and macro 
              * 1.2.1.3.1 Registered users shall confirm their password change by e-mail.
       * 1.2.2 Registered users shall be able to search foods and food servers.
           * 1.2.2.1 Registered users shall be able to use semantic tags.  (*)
-          * 1.2.2.2 Registered users shall be able to do advanced search by setting filters (ingredients, nutritional values, eating preferences, etc.). 
+          * 1.2.2.2 Registered users shall be able to search foods by advanced search by setting filters (ingredients, nutritional values, eating preferences, etc.). 
           * 1.2.2.3 Registered users shall be able to search food servers according to their voting rates, number of votes, or locations.
-          * 1.2.2.4 Registered users shall be able to search registered users' best place sequentially.  (*)
       * 1.2.3 Registered users shall be able to  evaluate the foods and food servers.  
           * 1.2.3.1 Registered users shall be able to mark a food as 'eaten'.  
           * 1.2.3.2 Registered users shall be able to comment about the satisfactory or complaints.  
           * 1.2.3.3 Registered users shall be able to rate the food servers or the foods served by them.  
-          * 1.2.3.4 Registered users shall be able to select only one best place.  
       * 1.2.4 Registered users shall be able to store the experiences.  
           * 1.2.4.1 Registered users shall be able to create a list of foods and food servers.  
               * 1.2.4.2.1 Registered user shall be able to decide own visibility 
