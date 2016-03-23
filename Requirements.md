@@ -27,7 +27,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
 **1.User Requirements**  
   * 1.1 Guest Users  
       * 1.1.1 Guest users shall be able to registered to the system by unique e-mail and username.  
-         * 1.1.1 Guest users shall be able to verify their e-mail to avoid some bad situations.  
+         * 1.1.1.1 Guest users shall be able to verify their e-mail to avoid some bad situations.  
       * 1.1.2 Guest users shall be able to search foods and food servers.
          * 1.1.2.1 Guest users shall be able to use limited semantic tags.
          * 1.1.2.2 Guest users shall be able to utilize search by ingredients and meal names.  
