@@ -21,6 +21,6 @@ Lead / Secondary Communicator: Seleme Topuz / Çağla Aksoy
  -https://hangouts.google.com 
 - Customers  
  -Suzan ÜSKÜDARLI  
- -Ahmet Cihat Baktır  
+ -Ahmet Cihat BAKTIR  
  -Alp KINDIROĞLU  
  -Can TUNCA
