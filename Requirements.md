@@ -19,7 +19,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
 
 * **Food**: Other than being nutrient substance that people eat, for our platform food is a consumable that users could see its calorie values, indicate that they have eaten it and add comments about it. 
  
-* **Comment**: Opinions of users about food or food servers. Comments shall include text and emojis.
+* **Comment**: Opinions of users about food or food servers. Comments shall only be able to include text and emojis.
 
 * **Rate**: Indication of satisfaction level of costumers about the food they ate or service they get from food servers. It ranges from one to five. One being least satisfactory, five being most satisfactory.
 
@@ -54,19 +54,21 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 1.2.3.3 Registered users shall be able to rate the food servers or the foods served by them.  
       * 1.2.4 Registered users shall be able to see their consumption history.
       * 1.2.5 Registered users shall be able to create a list of foods and food servers.
-         * 1.2.5.1 The list shall be used to keep the favorite foods.
-         * 1.2.5.2 The list shall be used to keep the favorite restaurant beside foods.
-         * 1.2.5.3 The list shall be utilized to recommend other users.
-         * 1.2.5.4 The list shall be visible to whom the user give permission or allowed followers.
-         * 1.2.5.5 The list shall also be viewed publicly under the permission of the user.
+         * 1.2.5.1 The user shall be able to add a specific food to the list.
+         * 1.2.5.2 The user shall be able to add a specific food server to the list.
+         * 1.2.5.3 The user shall be able to recommend the list to other users.
+         * 1.2.5.4 The user shall be able to change visibility options of the list to other users.
       * 1.2.5 Registered users shall be able to share foods and food servers on social media.  
           * 1.2.5.1 Registered users shall be able to link their food choices to Facebook and Twitter.  
           * 1.2.5.2 Registered users shall be able to upload photos to Instagram and label this application's official accounts.  
       * 1.2.6 Registered users shall be able to follow other registered users.  
           * 1.2.6.1 Registered users shall be able to show others list.
           * 1.2.6.2 Registered users shall be able to write a message to others which are followed.  
-      * 1.2.7 Registered users shall be able to recommend foods or food servers to the other registered users.
+      * 1.2.7 Registered users shall be able to recommend foods or food servers to other registered users.
+          * 1.2.7.1 The user shall be able to recommend the food or food server on his/her profile.
+          * 1.2.7.2 The user shall be able to recommend the food or food server to a specific or multiple user followed by him/her.
       * 1.2.8 Registered users shall be able to change the language of the system.
+          * 1.2.8.1 The option to change the language shall be available from everywhere (all pages).
   * 1.3 Food Servers         
       * 1.3.1 Food servers shall be able to present their food.                   
           * 1.3.1.1 Food servers shall be able to show the pictures of foods.  
@@ -102,16 +104,20 @@ Know what you eat is a web platform where its users can explore micro and macro 
          * 2.1.4.2 The system shall be able to sort foods according to their price, ingredients, calories.
          * 2.1.4.3 The system shall remember eating preferences of a user and sort the foods according to it.
          * 2.1.4.4 The system shall be able to sort food servers according to their average ratings.
+         * 2.1.4.5 The system shall provide 'popular' section of sorting to users, using a mixed algorithm of view count and rate popularity.
       * 2.1.5 Rating
          * 2.1.5.1 The system shall permit users to rate a food and a food servers once.
       * 2.1.6 Comment
          * 2.1.6.1 The system shall disable food servers to remove comments which consist of unsatisfied remarks about their foods. 
+         * 2.1.6.2 Comments shall be visible to everyone.
       * 2.1.7 Sharing
          * 2.1.7.1 The system shall transfer the users to selected social media accounts while the users want to share on social media.
       * 2.1.8 History
          * 2.1.8.1 The system shall collect data if the user gives permission to see weekly food consumption.
          * 2.1.8.2 The system shall calculate the average spending for foods.
          * 2.1.8.3 The system shall provide foods according to the user's consumption history.
+      * 2.1.9 Recommendation
+         * 2.1.9.1 The system shall allow users to recommend foods or food servers to only the ones the user followed.
 
    * 2.2 Non-Functional Requirements
        * 2.2.1 Portability
