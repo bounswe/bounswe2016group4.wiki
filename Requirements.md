@@ -118,6 +118,9 @@ Know what you eat is a web platform where its users can explore micro and macro 
          * 2.1.8.3 The system shall provide foods according to the user's consumption history.
       * 2.1.9 Recommendation
          * 2.1.9.1 The system shall allow users to recommend foods or food servers to only the ones the user followed.
+      * 2.1.10 Analysis Report
+         * 2.1.10.1 The system shall provide and present an analysis of user feedback (overall rate of a food or food server, most rated comments to a food or food server) to the food servers.
+         * 2.1.10.2 The system shall allow the food servers to answer back to the analysis report.
 
    * 2.2 Non-Functional Requirements
        * 2.2.1 Portability
