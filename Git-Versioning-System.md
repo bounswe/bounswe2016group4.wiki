@@ -1,0 +1,3 @@
+Git is an open-source code management tool. Git allows you to work on your code with the peace of mind that everything you do is reversible. It makes it easy to experiment with new ideas in a project and not worry about breaking anything. Thanks to its versioning system, you can code your project in seperate branches and merge them whenever you want. If you realize, this also allows developers to work collaboratively without thinking what coworkers doing and knowing that you can always check the differences branches.    
+
+If you want to hear the benefits of this versioning system, check [this](https://www.youtube.com/watch?v=OqmSzXDrJBk) out.
