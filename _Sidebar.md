@@ -9,7 +9,7 @@
        * [Project Communication Plan](https://github.com/bounswe/bounswe2016group4/wiki/Project Communication Plan)  
        * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2016group4/wiki/RAM)  
        * [Project Plan](https://github.com/bounswe/bounswe2016group4/wiki/Project-Plan)
-  
+       * [Use Cases](https://github.com/bounswe/bounswe2016group4/wiki/Use-Cases)
 
       
 * **Meetings**  
