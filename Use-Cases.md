@@ -1,5 +1,6 @@
 ## # Use Case #1
-* Name: Guest Users and Food Server
+* Name: Sign Up
+* Actors: Guest Users and Food Server
 * Goal: To create an account
 * Preconditions:
    * A mail address that was not used before in this purpose is needed.
