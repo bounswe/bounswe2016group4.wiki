@@ -1,43 +1,43 @@
 ### [HOME](https://github.com/bounswe/bounswe2016group4/wiki)  
 * **Project Documentation**     
   
-       [Project Description](https://github.com/bounswe/bounswe2016group4/wiki/Project-Description)  
-       [Themes and User Stories](https://github.com/bounswe/bounswe2016group4/wiki/Themes-and-Related-User-Stories)  
-       [Personas](https://github.com/bounswe/bounswe2016group4/wiki/Personas)  
-       [Domain Analysis](https://github.com/bounswe/bounswe2016group4/wiki/Domain-Analysis)  
-       [Requirements](https://github.com/bounswe/bounswe2016group4/wiki/Requirements)   
-  [Project Communication Plan](https://github.com/bounswe/bounswe2016group4/wiki/Project Communication Plan)  
-       [RAM](https://github.com/bounswe/bounswe2016group4/wiki/RAM)  
-       [Project Plan](https://github.com/bounswe/bounswe2016group4/wiki/Project-Plan)
+       * [Project Description](https://github.com/bounswe/bounswe2016group4/wiki/Project-Description)  
+       * [Themes and User Stories](https://github.com/bounswe/bounswe2016group4/wiki/Themes-and-Related-User-Stories)  
+       * [Personas](https://github.com/bounswe/bounswe2016group4/wiki/Personas)  
+       * [Domain Analysis](https://github.com/bounswe/bounswe2016group4/wiki/Domain-Analysis)  
+       * [Requirements](https://github.com/bounswe/bounswe2016group4/wiki/Requirements)   
+       * [Project Communication Plan](https://github.com/bounswe/bounswe2016group4/wiki/Project Communication Plan)  
+       * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2016group4/wiki/RAM)  
+       * [Project Plan](https://github.com/bounswe/bounswe2016group4/wiki/Project-Plan)
   
 
       
 * **Meetings**  
 
-       [Meeting #1, 12.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%231)  
-       [Meeting #2, 16.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%232)  
-       [Meeting #3, 18.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%233)
-       [Meeting #4, 03.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%234)
-       [Meeting #5, 12.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%235)
-       [Meeting #6, 15.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%236)
+       * [Meeting #1, 12.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%231)  
+       * [Meeting #2, 16.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%232)  
+       * [Meeting #3, 18.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%233)
+       * [Meeting #4, 03.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%234)
+       * [Meeting #5, 12.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%235)
+       * [Meeting #6, 15.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%236)
        
 -
 * **Group Members**  
     
-       [Seleme Topuz](https://github.com/bounswe/bounswe2016group4/wiki/Seleme-Topuz)  
-       [Alptekin Orbay](https://github.com/bounswe/bounswe2016group4/wiki/Alptekin-Orbay)  
-       [Çağla Aksoy](https://github.com/bounswe/bounswe2016group4/wiki/%C3%87a%C4%9Fla-Aksoy)       
-       [Doruk Demirci](https://github.com/bounswe/bounswe2016group4/wiki/Doruk-Demirci)  
-       [Kutay Candan](https://github.com/bounswe/bounswe2016group4/wiki/Kutay-Candan)  
-       [Muhammed Nursoy](https://github.com/bounswe/bounswe2016group4/wiki/Muhammed-Nursoy)  
-       [Gökberk Erüst](https://github.com/bounswe/bounswe2016group4/wiki/G%C3%B6kberk-Er%C3%BCst)  
-       [Güney Dündar](https://github.com/bounswe/bounswe2016group4/wiki/Güney-Dündar)
+       * [Seleme Topuz](https://github.com/bounswe/bounswe2016group4/wiki/Seleme-Topuz)  
+       * [Alptekin Orbay](https://github.com/bounswe/bounswe2016group4/wiki/Alptekin-Orbay)  
+       * [Çağla Aksoy](https://github.com/bounswe/bounswe2016group4/wiki/%C3%87a%C4%9Fla-Aksoy)       
+       * [Doruk Demirci](https://github.com/bounswe/bounswe2016group4/wiki/Doruk-Demirci)  
+       * [Kutay Candan](https://github.com/bounswe/bounswe2016group4/wiki/Kutay-Candan)  
+       * [Muhammed Nursoy](https://github.com/bounswe/bounswe2016group4/wiki/Muhammed-Nursoy)  
+       * [Gökberk Erüst](https://github.com/bounswe/bounswe2016group4/wiki/G%C3%B6kberk-Er%C3%BCst)  
+       * [Güney Dündar](https://github.com/bounswe/bounswe2016group4/wiki/Güney-Dündar)
 
 -
 * **Documentation**  
-    [Scrum](https://github.com/bounswe/bounswe2016group4/wiki/Scrum:-An-Agile-Methodology-Practice)  
-    [Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group4/wiki/Five-Dysfunctions-of-a-Team)
-    [Life-Cycles](https://github.com/bounswe/bounswe2016group4/wiki/Life-Cycles)    
-    [Good & Bad Practices] (https://github.com/bounswe/bounswe2016group4/wiki/How-to-improve-the-quality-of-software-development-process-with-good-&-bad-practices-%3F)
-    [Communication](https://github.com/bounswe/bounswe2016group4/wiki/Communication)  
-    [Team Work](https://github.com/bounswe/bounswe2016group4/wiki/Team-Work)
+    * [Scrum](https://github.com/bounswe/bounswe2016group4/wiki/Scrum:-An-Agile-Methodology-Practice)  
+    *  [Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group4/wiki/Five-Dysfunctions-of-a-Team)
+    * [Life-Cycles](https://github.com/bounswe/bounswe2016group4/wiki/Life-Cycles)    
+    * [Good & Bad Practices] (https://github.com/bounswe/bounswe2016group4/wiki/How-to-improve-the-quality-of-software-development-process-with-good-&-bad-practices-%3F)
+    * [Communication](https://github.com/bounswe/bounswe2016group4/wiki/Communication)  
+    * [Team Work](https://github.com/bounswe/bounswe2016group4/wiki/Team-Work)
