@@ -1,1 +1,1 @@
-Our project plan is available in [pdf](https://drive.google.com/open?id=0B8lyK1KzfduuTWJ3V2o1Z3dIN28) and [pod](https://drive.google.com/open?id=0B8lyK1KzfduuXzBEWFJxemFHdjg) format.
+Our project plan is available in [pdf](https://drive.google.com/open?id=0Byg-mK37WzjUX1pjQ3dfUENmQk0) and [pod](https://drive.google.com/open?id=0Byg-mK37WzjUUEd0SXljaWlnYk0) format.
