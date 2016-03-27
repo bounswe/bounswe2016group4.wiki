@@ -48,6 +48,31 @@
       * If the e-mail is not valid, the system will return a error message and password forgot page will open again.
       * If the e-mail is sent, the user go to the link and regenerate her password.
   
+# Use Case #4
+
+  * Name: Add new food
+  * Actors: Food Servers
+  * Goal: Add a new food to the menu. 
+  * Preconditions:
+     * The food server must be logged in.
+  * Steps:
+     * Food server opens add new food page.
+     * Food server enters a name for the new food.
+     * Food server uploads a picture of the food.
+     * Food server adds ingridients of the food
+     * Food server adds nutritional values(calorie, fat, carbohydrate, prootein) of the food.
+     * Food server adds vegan tag if the food is vegan food.
+     * Food server adds vegetarian tag if the food vegetarian food
+     * Food server adds other food related tags.
+     * Food server clicks add this food button.
+  * Post conditions:
+     * New food must be visible to both guest and registered users.
+     * Food server shold be redirected to his restaurant page.
+
+   
+     
+  
    
 
+  
   
