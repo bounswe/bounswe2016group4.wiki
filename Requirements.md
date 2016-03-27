@@ -73,11 +73,18 @@ Know what you eat is a web platform where its users can explore micro and macro 
       * 1.2.8 Registered users shall be able to change the language of the system.
           * 1.2.8.1 The option to change the language shall be available from everywhere (all pages).
   * 1.3 Food Servers         
-      * 1.3.1 Food servers shall be able to present their food.                   
-          * 1.3.1.1 Food servers shall be able to show the pictures of foods.  
-          * 1.3.1.2 Food servers shall be able to show foods ingredients.  
-          * 1.3.1.3 Food servers shall be able to show nutritional value of their foods.    
-          * 1.3.1.2 Food servers shall be able to tag their foods with related food tag.
+      * 1.3.1 Food servers shall be able to add their food.
+          * 1.3.1.1 Food servers must add the all contents of the foods.             
+          * 1.3.1.2 Food servers shall be able to show the pictures of foods.  
+          * 1.3.1.3 Food servers shall be able to show foods ingredients.  
+          * 1.3.1.4 Food servers shall be able to show nutritional value of their foods.    
+          * 1.3.1.5 Food servers shall be able to tag their foods with related food tag.
+          * 1.3.1.6 Food servers shall be able to add suggestions about the food.
+             * 1.3.1.6.1 The suggestions should be related extra ingredients that make food much more delicious.
+             * 1.3.1.6.2 The suggestions should be related with matching drinks with foods.
+             * 1.3.1.6.3 The suggestions should be related with eating style of the food such as eating with hands or sticks.
+          * 1.3.1.7 Food servers shall be able to show protein,carbohydrate,fat and caloric values of the food.
+             * 1.3.1.7.1 The system shall calculate the those values by using the contents of the foods. 
       * 1.3.2 The profile page of food servers shall be able to be created by the food servers.  
           * 1.3.2.1  Food servers must be controlled and approved by developers to avoid fake food servers.  
       * 1.3.3 Food servers shall be able to give feedback about customers rates, comments and criticisms.  
