@@ -30,7 +30,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
          * 1.1.1.1 Guest users shall provide a unique username and e-mail.
          * 1.1.1.2 Guest users shall verify their e-mail confirmation sent by the system.  
       * 1.1.2 Guest users shall be able to search foods and food servers.
-         * 1.1.2.1 Guest users shall be able to use limited semantic tags. (*)
+         * 1.1.2.1 Guest users shall be able to use limited semantic search.
          * 1.1.2.2 Guest users shall be able to search foods by advanced search by setting filters (ingredients, nutritional values, eating preferences, rate etc.).
          * 1.1.2.3 Guest users shall be able to search food servers according to their voting rates, number of votes, or locations.
       * 1.1.3 Guest users shall be able to change the language of the system.
@@ -41,13 +41,13 @@ Know what you eat is a web platform where its users can explore micro and macro 
              * 1.2.1.1.1 Registered users shall be able to select nutritional value options.  (calorie, carbonhydrate, ..)
              * 1.2.1.1.2 Registered users shall be able to select eating preferences options. (vegan, vegetarian , ..)
              * 1.2.1.1.3 Registered users shall be able to select preferred food.
-          * 1.2.1.3 Registered users shall be able to change their password.
-             * 1.2.1.3.1 Registered users shall confirm their password change by e-mail.
+          * 1.2.1.2 Registered users shall be able to change their password.
+             * 1.2.1.2.1 Registered users shall confirm their password change by e-mail.
       * 1.2.2 Registered users shall be able to search foods and food servers.
           * 1.2.2.1 Found food and servers should be able to be listed in a sorted order in terms of rating and alphabetic.
-          * 1.2.2.2 Registered users shall be able to use semantic tags.  (*)
+          * 1.2.2.2 Registered users shall be able to use semantic search.
           * 1.2.2.3 Registered users shall be able to search foods by advanced search by setting filters (ingredients, nutritional values, eating preferences, etc.). 
-          * 1.2.2.3 Registered users shall be able to search food servers according to their voting rates, number of votes, or locations.
+          * 1.2.2.4 Registered users shall be able to search food servers according to their voting rates, number of votes, or locations.
       * 1.2.3 Registered users shall be able to evaluate the foods and food servers.  
           * 1.2.3.1 Registered users shall be able to mark a food as 'eaten'.  
           * 1.2.3.2 Registered users shall be able to comment about the satisfactory or complaints.  
@@ -60,24 +60,27 @@ Know what you eat is a web platform where its users can explore micro and macro 
          * 1.2.5.4 The user shall be able to recommend a list to other users.
          * 1.2.5.5 The user shall be able to change visibility options of the list to other users.
          * 1.2.5.6 The list shall be named by the user who created it.
-      * 1.2.5 Registered users shall be able to share foods and food servers on social media.  
-          * 1.2.5.1 Registered users shall be able to link their food choices to Facebook and Twitter.  
-          * 1.2.5.2 Registered users shall be able to upload photos to Instagram and label this application's official accounts.  
-      * 1.2.6 Registered users shall be able to follow other registered users.  
-          * 1.2.6.1 Registered users shall be able to show others list.
-          * 1.2.6.2 Registered users shall be able to write a message to others which are followed.  
-      * 1.2.7 Registered users shall be able to recommend foods or food servers to other registered users.
-          * 1.2.7.1 The user shall be able to recommend the food or food server on his/her profile.
-          * 1.2.7.2 The user shall be able to recommend the food or food server to a specific or multiple user followed by him/her.
-      * 1.2.8 Registered users shall be able to change the language of the system.
-          * 1.2.8.1 The option to change the language shall be available from everywhere (all pages).
+      * 1.2.6 Registered users shall be able to share foods and food servers on social media.  
+          * 1.2.6.1 Registered users shall be able to link their food choices to Facebook and Twitter.  
+          * 1.2.6.2 Registered users shall be able to upload photos to Instagram and label this application's official accounts.  
+      * 1.2.7 Registered users shall be able to follow other registered users.  
+          * 1.2.7.1 Registered users shall be able to show others list.
+          * 1.2.7.2 Registered users shall be able to write a message to others which are followed.  
+      * 1.2.8 Registered users shall be able to recommend foods or food servers to other registered users.
+          * 1.2.8.1 The user shall be able to recommend the food or food server on his/her profile.
+          * 1.2.8.2 The user shall be able to recommend the food or food server to a specific or multiple user followed by him/her.
+      * 1.2.9 Registered users shall be able to change the language of the system.
+          * 1.2.9.1 The option to change the language shall be available from everywhere (all pages).
   * 1.3 Food Servers         
       * 1.3.1 Food servers shall be able to add their food.
           * 1.3.1.1 Food servers must add the all contents of the foods.             
           * 1.3.1.2 Food servers shall be able to show the pictures of foods.  
           * 1.3.1.3 Food servers shall be able to show foods ingredients.  
           * 1.3.1.4 Food servers shall be able to show nutritional value of their foods.    
-          * 1.3.1.5 Food servers shall be able to tag their foods with related food tag.
+          * 1.3.1.5 Food servers shall be able to add semantic tags for food or restaurant.  
+             * 1.3.1.5.1 Semantic tags for food shall have ingredients information.  
+             * 1.3.1.5.2 Semantic tags for food shall have calorie information.  
+             * 1.3.1.5.3 Semantic tags for restaurants shall have cuisine information. 
           * 1.3.1.6 Food servers shall be able to add suggestions about the food.
              * 1.3.1.6.1 The suggestions should be related extra ingredients that make food much more delicious.
              * 1.3.1.6.2 The suggestions should be related with matching drinks with foods.
@@ -143,10 +146,10 @@ Know what you eat is a web platform where its users can explore micro and macro 
        * 2.2.2 Performance
           * 2.2.2.1 The system shall respond to users at most 5 seconds.
        * 2.2.3 Language
-          * 2.2.5.3.1 Language shall depend on the location of user by default.
-            * 2.2.5.3.1.1 Language shall be Turkish by default if the user is in Turkey.
-            * 2.2.5.3.1.2 Language shall be English by default if the user is out of Turkey.
-          * 2.2.5.3.2 Language shall be changable by user.
+          * 2.2.3.1 Language shall depend on the location of user by default.
+            * 2.2.3.1.1 Language shall be Turkish by default if the user is in Turkey.
+            * 2.2.3.1.2 Language shall be English by default if the user is out of Turkey.
+          * 2.2.3.2 Language shall be changable by user.
        * 2.2.4 Failure Management
           * 2.2.4.1 The system shall give appropriate messages for possible errors.
        * 2.2.5. Security
