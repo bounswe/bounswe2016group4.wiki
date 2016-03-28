@@ -53,14 +53,13 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 1.2.3.2 Registered users shall be able to comment about the satisfactory or complaints.  
           * 1.2.3.3 Registered users shall be able to rate the food servers or the foods served by them.  
       * 1.2.4 Registered users shall be able to see their consumption history.
-      * 1.2.5 Registered users shall be able to create a list of foods and food servers.
+      * 1.2.5 Registered users shall be able to create a list of foods, food servers and menus.
          * 1.2.5.1 The user shall be able to add a specific food to the list.
          * 1.2.5.2 The user shall be able to add a specific food server to the list.
-         * 1.2.5.3 The user shall be able to recommend the list to other users.
-         * 1.2.5.4 The user shall be able to change visibility options of the list to other users.
-         * 1.2.5.5 The list shall be named by the user who created it.
-         * 1.2.5.6 The list shall be rated or commented by other registered users.
-         * 1.2.5.7 Lists shall also be searchable, sortable and filterable from a page where every other user can see.
+         * 1.2.5.3 The user shall be able to add a specific menu to the list.
+         * 1.2.5.4 The user shall be able to recommend a list to other users.
+         * 1.2.5.5 The user shall be able to change visibility options of the list to other users.
+         * 1.2.5.6 The list shall be named by the user who created it.
       * 1.2.5 Registered users shall be able to share foods and food servers on social media.  
           * 1.2.5.1 Registered users shall be able to link their food choices to Facebook and Twitter.  
           * 1.2.5.2 Registered users shall be able to upload photos to Instagram and label this application's official accounts.  
@@ -93,14 +92,11 @@ Know what you eat is a web platform where its users can explore micro and macro 
       * 1.3.4 Food servers shall be able to update their location.
           * 1.3.4.1 Food servers shall present their location information on a map presented by Google Maps.
       * 1.3.5 Food servers shall be able to add relevant information (gsm, web-site, link to social media, etc.
-      * 1.3.6 Food servers shall be able to create a list of foods and food servers. (i.e. menus)
-         * 1.3.6.1 The server shall be able to add a specific food to the list.
-         * 1.3.6.2 The server shall be able to add a specific food server to the list.
-         * 1.3.6.3 The server shall be able to recommend the list to other users.
-         * 1.3.6.4 The server shall be able to change visibility options of the list to other users.
-         * 1.3.6.5 The list shall be named by the server who created it.
-         * 1.3.6.6 The list shall be rated or commented by other registered users.
-         * 1.3.6.7 Lists shall also be searchable, sortable and filterable from a page where every other user can see.
+      * 1.3.6 Food servers shall be able to create a menu of foods and food servers.
+         * 1.3.6.1 The server shall be able to add a specific food the server serves to the menu.
+         * 1.3.6.2 The server shall be able to change visibility options of the menu to other users.
+         * 1.3.6.3 The menu shall be named by the server who created it.
+         * 1.3.6.4 The menu shall be able to be rated or commented by registered users.
             
 **2.System Requirements**
    * 2.1 Functional Requirements
