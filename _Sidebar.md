@@ -25,8 +25,8 @@
        * [Meeting #5, 12.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%235)
        * [Meeting #6, 15.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%236)
        * [Meeting #7, 25.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%237)
-       * [Meeting #8, 28.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%238)    
-
+       * [Meeting #8, 28.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%238)  
+       * [Meeting #9, Customer Meeting 29.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%239-,-Customer-Meeting)  
 * **Group Members**  
     
        * [Seleme Topuz](https://github.com/bounswe/bounswe2016group4/wiki/Seleme-Topuz)  
