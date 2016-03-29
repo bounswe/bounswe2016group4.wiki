@@ -1,4 +1,4 @@
-Name: Search for a Recipe  
+Name: Search
 
 Actor: Guests Users and Registered Users  
 
@@ -6,16 +6,19 @@ Preconditions: If a registered user wants to search, he/she should be logged int
 
 Description:   
 Search functionality of the system can be done by any user. In addition , registered users have more features while searching such as the system remembers his/her eating preferences and filter the results according to them.  
-The advanced search can also be done by any user. All users can search for a recipe more specifically by selecting different filters in the advanced search panel.	  		 
+The advanced search can also be done by any user. All users can search for a food more specifically by selecting different filters in the advanced search panel.	  		 
 Steps:   
-All users should enter a keyword on the search box for the recipe he/she looks for.  
-All users should click search button or Enter key in order to see search results.    
-The users who searched a recipe will be redirected to the search page.  
-Only Registered Users should be able to see the filtered results according to his/her eating preferences that he/she arranged in the profile page.  
-Guests should see the filtered results according to the ratings of the recipes.  
-All users should click the advanced search button to open the advanced search filtering panel.  
-All users should specify price interval, location, nutritional levels ( protein, calorie, fat etc.) and other eating preferences to filter results.   
-
+- Users enter a keyword on the search box for what he/she looks for.  
+- Additionally, users can open the advanced search panel by clicking a button next to the search box.
+- Users click search button or Enter key in order to see search results.    
+- The users who clicked the search button will be redirected to the search page.  
+- Users can specify location, nutritional levels ( protein, calorie, fat etc.) and other eating preferences to filter results from the advanced search panel.  
+- If the search is done without opening and filtering the advanced search panel:
+  - Registered Users see the filtered results according to his/her eating preferences that he/she arranged in the profile page.  
+  - Guest users see the filtered results according to the ratings of the results.
+- If the search is done with opening and filtering the advanced search panel:
+  - Users see the filtered results according to the filtered settings on the advanced search panel.
+  - If a registered user, specified the filtering options as 'don't evaluate my eating preferences', then the filtered results will be shown according to the ratings of the results.
 
 Postconditions:  
 If a guest user did the search, system returns filtered results for the searched keyword.   
@@ -27,20 +30,20 @@ If a registered user did the search, system adds the searched keyword to the sea
 Name: Add A Food  
 Description: Food server adds food into their pages with ingredints info. Also, food servers should add suitable tags and clear photos.The system will calculate the nutrition values and add this with food info.  
 Actors: Food Server  
-Precondition: Food server must already have a account in the system and food must have unique name.  
-Steps: 1- Food server must login in the system.  
+Precondition: Food server must already have an account in the system and the food must have a unique name among other foods defined by the food server.  
+Steps: 1- Food server must login to the system.  
        2- Food server click the add a food button.  
-       3- Food server must enter the name.  
-       4- Food server must choose category if food server catagorized the foods.  
-       5- Otherwise, food server need to creeate new catagory.  
-       6- Food server must input all the ingridints of the recipt with quantities such as 100 gr Mushroom, 20 gr onion  
-       7- Food server must label the main contents of the food like mushroom,Kars Graver Chese.  
-       8- Food server should add suitable tags like Akdeniz Mutfagı,urfa mutfagı and So Hot(ACI).  
-       9- Food server should add a clear picture of the food.  
-      10- Food server should add a tips(hints)(üstüne kaşar koy,üzerine tereyag koyulur) about the foods.  
-      11- Food server shoud click the done button.   
+       3- Food server enters the name.  
+       4- Food server chooses category if food server catagorized the foods.  
+       5- Otherwise, food server needs to creeate new catagory.  
+       6- Food server inputs all the ingridients of the recipt with quantities such as 100 gr Mushroom, 20 gr onion  
+       7- Food server labels the main contents of the food like mushroom,Kars Graver Chese.  
+       8- Food server adds suitable tags like Akdeniz Mutfagı,urfa mutfagı and So Hot(ACI).  
+       9- Food server adds a clear picture of the food.  
+      10- Food server adds a tips(hints)(üstüne kaşar koy,üzerine tereyag koyulur) about the foods.  
+      11- Food server clicks the done button.   
 Postconditions:  
-      1- The system will calcualte the calories , protien, carbonhyrde and fats values of the food.  
+      1- The system will calculate the calories , protein, carbohydrate and fat values of the food.  
       2- The system will show the recipt on the food server page.  
 
 
