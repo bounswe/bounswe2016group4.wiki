@@ -1,4 +1,4 @@
 # USE DIAGRAM LAYOUT
 
 
-![](http://imgur.com/3gQtCSR)
+![](http://imgur.com/3gQtCSR).
