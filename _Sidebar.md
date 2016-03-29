@@ -25,7 +25,7 @@
        * [Meeting #5, 12.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%235)
        * [Meeting #6, 15.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%236)
        * [Meeting #7, 25.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%237)
-       
+       * [Meeting #8, 27.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%238)    
 -
 * **Group Members**  
     
