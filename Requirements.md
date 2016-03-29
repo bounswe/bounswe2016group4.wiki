@@ -57,19 +57,15 @@ Know what you eat is a web platform where its users can explore micro and macro 
          * 1.2.5.1 The user shall be able to add a specific food to the list.
          * 1.2.5.2 The user shall be able to add a specific food server to the list.
          * 1.2.5.3 The user shall be able to add a specific menu to the list.
-         * 1.2.5.4 The user shall be able to recommend a list to other users.
-         * 1.2.5.5 The user shall be able to change visibility options of the list to other users.
-         * 1.2.5.6 The list shall be named by the user who created it.
+         * 1.2.5.4 The user shall be able to change visibility options of the list to other users.
+         * 1.2.5.5 The list shall be named by the user who created it.
       * 1.2.6 Registered users shall be able to share foods and food servers on social media.  
           * 1.2.6.1 Registered users shall be able to link their food choices to Facebook and Twitter.  
           * 1.2.6.2 Registered users shall be able to upload photos to Instagram and label this application's official accounts.  
       * 1.2.7 Registered users shall be able to follow other registered users.  
           * 1.2.7.1 Registered users shall be able to show others list.
-          * 1.2.7.2 Registered users shall be able to write a message to others which are followed.  
-      * 1.2.8 Registered users shall be able to recommend foods or food servers to other registered users.
-          * 1.2.8.1 The user shall be able to recommend the food or food server on his/her profile.
-          * 1.2.8.2 The user shall be able to recommend the food or food server to a specific or multiple user followed by him/her.
-      * 1.2.9 Registered users shall be able to change the language of the system.
+          * 1.2.7.2 Registered users shall be able to write a message to others which are followed.
+      * 1.2.8 Registered users shall be able to change the language of the system.
           * 1.2.9.1 The option to change the language shall be available from everywhere (all pages).
   * 1.3 Food Servers         
       * 1.3.1 Food servers shall be able to add their food.
@@ -134,7 +130,10 @@ Know what you eat is a web platform where its users can explore micro and macro 
          * 2.1.8.2 The system shall calculate the average spending for foods.
          * 2.1.8.3 The system shall provide foods according to the user's consumption history.
       * 2.1.9 Recommendation
-         * 2.1.9.1 The system shall allow users to recommend foods or food servers to only the ones the user followed.
+         * 2.1.9.1 The system shall provide recommended foods to the registered users on their home page.
+         * 2.1.9.2 Recommended foods shall depend on the user's eating preferences.
+         * 2.1.9.3 Recommended foods shall depend on the user's location.
+         * 2.1.9.3 Recommended foods shall depend on overall ratings of the foods.
       * 2.1.10 Analysis Report
          * 2.1.10.1 The system shall provide and present an analysis of user feedback (overall rate of a food or food server, most rated comments to a food or food server) to the food servers.
          * 2.1.10.2 The system shall allow the food servers to answer back to the analysis report.
