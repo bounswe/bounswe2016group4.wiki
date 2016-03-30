@@ -23,6 +23,12 @@ Know what you eat is a web platform where its users can explore micro and macro 
 
 * **Rate**: Indication of satisfaction level of costumers about the food they ate or service they get from food servers. It ranges from one to five. One being least satisfactory, five being most satisfactory.
 
+* **Menu**: Menu consists of food and food servers and it is created by food servers. Users are able to rate and comment menus. 
+
+* **List**: Lists are created by registered users. Users can add food, menu or food servers to their lists.
+
+
+
 
 **1.User Requirements**  
   * 1.1 Guest Users  
