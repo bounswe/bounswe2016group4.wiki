@@ -17,9 +17,8 @@
        * [Use Case Diagram](https://github.com/bounswe/bounswe2016group4/wiki/Use-Case-Diagram)
        * [Activity Diagram](https://github.com/bounswe/bounswe2016group4/wiki/Activity-Diagram)
        * [Class Diagram](https://github.com/bounswe/bounswe2016group4/wiki/Class-Diagram)
+       * [Sequence Diagram](https://github.com/bounswe/bounswe2016group4/wiki/Sequence-Diagrams)
 
-
-      
 * **Meetings**  
 
        * [Meeting #1, 12.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%231)  
