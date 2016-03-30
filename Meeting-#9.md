@@ -6,7 +6,7 @@ Participants:
 
 Güney DÜNDAR  
 Doruk DEMİRCİ  
-Muhammed NURSOY
+Muhammed NURSOY  
 Meeting Objectives
 
 Drawing activity diagram  
