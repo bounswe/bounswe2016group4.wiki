@@ -15,6 +15,8 @@
 * **Project Design**
        * [Use Cases](https://github.com/bounswe/bounswe2016group4/wiki/Use-Cases)
        * [Use Case Diagram](https://github.com/bounswe/bounswe2016group4/wiki/Use-Case-Diagram)
+       * [Activity Diagram](https://github.com/bounswe/bounswe2016group4/wiki/Activity-Diagram)
+
 
       
 * **Meetings**  
