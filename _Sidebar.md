@@ -42,13 +42,16 @@
        * [Gökberk Erüst](https://github.com/bounswe/bounswe2016group4/wiki/G%C3%B6kberk-Er%C3%BCst)  
        * [Güney Dündar](https://github.com/bounswe/bounswe2016group4/wiki/Güney-Dündar)
 
--
+* **Reviews**
+
+    *[Design Reviews of Other Projects](https://github.com/bounswe/bounswe2016group4/wiki/Design-Reviews-of-Other-Projects)
+
 * **Documentation about software engineering**  
 
     * [Customization of Labels for Issues](https://github.com/bounswe/bounswe2016group4/wiki/Customization-of-Labels-for-Issues)
     * [Git Versioning System](https://github.com/bounswe/bounswe2016group4/wiki/Git-Versioning-System)
     * [Scrum](https://github.com/bounswe/bounswe2016group4/wiki/Scrum:-An-Agile-Methodology-Practice)  
-    *  [Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group4/wiki/Five-Dysfunctions-of-a-Team)
+    * [Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group4/wiki/Five-Dysfunctions-of-a-Team)
     * [Life-Cycles](https://github.com/bounswe/bounswe2016group4/wiki/Life-Cycles)    
     * [Good & Bad Practices] (https://github.com/bounswe/bounswe2016group4/wiki/How-to-improve-the-quality-of-software-development-process-with-good-&-bad-practices-%3F)
     * [Communication](https://github.com/bounswe/bounswe2016group4/wiki/Communication)  
