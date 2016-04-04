@@ -44,7 +44,7 @@
 
 * **Reviews**
 
-    *[Design Reviews of Other Projects](https://github.com/bounswe/bounswe2016group4/wiki/Design-Reviews-of-Other-Projects)
+    * [Design Reviews of Other Projects](https://github.com/bounswe/bounswe2016group4/wiki/Design-Reviews-of-Other-Projects)
 
 * **Documentation about software engineering**  
 
