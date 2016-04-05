@@ -3,3 +3,6 @@
 
 * Kutay Candan
     * https://github.com/bounswe/bounswe2016group4/issues/36
+
+* Çağla Aksoy
+    * https://github.com/bounswe/bounswe2016group4/issues/37
