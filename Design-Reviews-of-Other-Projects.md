@@ -5,4 +5,6 @@
     * https://github.com/bounswe/bounswe2016group4/issues/36
 
 * Çağla Aksoy
-    * https://github.com/bounswe/bounswe2016group4/issues/37
+    * https://github.com/bounswe/bounswe2016group4/issues/37  
+* Alptekin Orbay 
+    * https://github.com/bounswe/bounswe2016group4/issues/38
