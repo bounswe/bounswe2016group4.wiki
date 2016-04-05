@@ -6,5 +6,6 @@
 
 * Çağla Aksoy
     * https://github.com/bounswe/bounswe2016group4/issues/37  
-* Alptekin Orbay 
+  
+* Alptekin Orbay   
     * https://github.com/bounswe/bounswe2016group4/issues/38
