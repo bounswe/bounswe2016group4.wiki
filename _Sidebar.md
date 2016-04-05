@@ -18,7 +18,10 @@
        * [Activity Diagram](https://github.com/bounswe/bounswe2016group4/wiki/Activity-Diagram)
        * [Class Diagram](https://github.com/bounswe/bounswe2016group4/wiki/Class-Diagram)
        * [Sequence Diagram](https://github.com/bounswe/bounswe2016group4/wiki/Sequence-Diagrams)
+* **Mockups**
 
+       * [Web Mockups](https://github.com/bounswe/bounswe2016group4/wiki/Web-Mockups)
+       * [Mobile Mockups](https://github.com/bounswe/bounswe2016group4/wiki/Mobile-Mockups)
 * **Meetings**  
 
        * [Meeting #1, 12.02.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%231)  
