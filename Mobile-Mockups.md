@@ -1,19 +1,29 @@
-## 1. Home Page
+## 1. Login/Register  
+
+### a. Login  
+
+![](http://fs5.directupload.net/images/160406/472f84ay.png).  
+
+### b. Register  
+
+![](http://fs5.directupload.net/images/160406/zedliep7.png).  
+
+## 2. Home Page
 
 ### a. Home Page of a Registered User
 
 ![](https://i.imgsafe.org/65218be.png).
 
-### a. Home Page of a Food Server
+### b. Home Page of a Food Server
 
 ![](https://i.imgsafe.org/646e34b.png).  
 
-## 2. Add A Food
+## 3. Add A Food
 
 ![](https://i.imgsafe.org/6669d43.png).
 
 
-## 3. Search  
+## 4. Search  
 
 ### a. Search Results page  
 
