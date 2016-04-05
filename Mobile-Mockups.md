@@ -1,8 +1,4 @@
-## 1. Add A Food
-
-![](https://i.imgsafe.org/6669d43.png).
-
-## 2. Home Page
+## 1. Home Page
 
 ### a. Home Page of a Registered User
 
@@ -10,7 +6,12 @@
 
 ### a. Home Page of a Food Server
 
-![](https://i.imgsafe.org/646e34b.png).
+![](https://i.imgsafe.org/646e34b.png).  
+
+## 2. Add A Food
+
+![](https://i.imgsafe.org/6669d43.png).
+
 
 ## 3. Search  
 
