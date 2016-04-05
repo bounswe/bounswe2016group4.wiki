@@ -13,8 +13,8 @@
 ![](https://i.imgsafe.org/64d749a.png).
 
 ## 3. Search  
-### a. Search Results page  
+### a. Search Results Page  
 ![](https://i.imgsafe.org/21db214.png).    
 
-### b. Advance Search page
+### b. Advance Search Page
 ![] (https://i.imgsafe.org/aa98a4f.png).  
