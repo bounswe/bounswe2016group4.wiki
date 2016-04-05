@@ -56,6 +56,3 @@
     * [Good & Bad Practices] (https://github.com/bounswe/bounswe2016group4/wiki/How-to-improve-the-quality-of-software-development-process-with-good-&-bad-practices-%3F)
     * [Communication](https://github.com/bounswe/bounswe2016group4/wiki/Communication)  
     * [Team Work](https://github.com/bounswe/bounswe2016group4/wiki/Team-Work)
-
-* **Review Of Other Project Groups**  
-    * [Review of Group 6 Project](https://github.com/bounswe/bounswe2016group4/wiki/Review-of-Group-6-Project)
