@@ -11,3 +11,10 @@
 ### a. Home Page of a Food Server
 
 ![](https://i.imgsafe.org/64d749a.png).
+
+## 3. Search  
+### a. Search Results page  
+![](https://i.imgsafe.org/21db214.png).    
+
+### b. Advance Search page
+![] (https://i.imgsafe.org/aa98a4f.png).  
