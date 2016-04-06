@@ -35,14 +35,19 @@
 
 ## 5. Food Description   
 
-![](https://i.imgsafe.org/f0a4cd6.png).
+![](https://i.imgsafe.org/f0a4cd6.png).  
+## 6. Profile Pages  
+### a.Registered User  
+![](https://i.imgsafe.org/bc3ecc2.png)  
+### b.Food Server  
+![](https://i.imgsafe.org/bb75ec3.png)
 
-## 6.Update Profile
+## 7.Update Profile
 ### a.Registered User
 ![](http://s8.postimg.org/wmecuauhx/image.png)  
 ### b. Food Server
 ![](http://s27.postimg.org/63i5qgq37/image.png)
 
-## 7.Consumption History
+## 8.Consumption History
 ![](https://i.imgsafe.org/0cf1801.jpg).
 
