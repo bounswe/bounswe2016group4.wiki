@@ -42,3 +42,7 @@
 ![](http://s8.postimg.org/wmecuauhx/image.png)  
 ### b. Food Server
 ![](http://s27.postimg.org/63i5qgq37/image.png)
+
+## 7.Consumption History
+![](https://i.imgsafe.org/0cf1801.jpg).
+
