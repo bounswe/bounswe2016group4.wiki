@@ -34,6 +34,6 @@
 
 ## 6.Update Profile
 ### a.Registered User
-![](http://s22.postimg.org/9zk89k329/image.png)  
+![](http://s8.postimg.org/wmecuauhx/image.png)  
 ### b. Food Server
-![](http://s27.postimg.org/kmk8urcwj/image.png)
+![](http://s27.postimg.org/63i5qgq37/image.png)
