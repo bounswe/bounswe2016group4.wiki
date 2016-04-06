@@ -9,6 +9,7 @@
   
 * Alptekin Orbay   
     * https://github.com/bounswe/bounswe2016group4/issues/38   
-  
-*Güney Dündar  
-    * https://github.com/bounswe/bounswe2016group4/issues/41  
+    
+ * Güney Dündar    
+    * https://github.com/bounswe/bounswe2016group4/issues/41   
+    
