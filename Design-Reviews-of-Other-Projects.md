@@ -12,4 +12,9 @@
   
 * Güney Dündar    
     * https://github.com/bounswe/bounswe2016group4/issues/41   
+
+* Doruk Demirci
+    * https://github.com/bounswe/bounswe2016group4/issues/35
+   
+
     
