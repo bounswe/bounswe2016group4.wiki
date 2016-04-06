@@ -31,8 +31,12 @@
 
 ## 5.Food Description   
 ![] (https://i.imgsafe.org/b0d7002.png).  
-
-## 6.Update Profile
+## 6.Profile Pages  
+### a.Registered User  
+![](https://i.imgsafe.org/8366f9b.png)  
+### b.Food Server 
+![](https://i.imgsafe.org/a14e03c.png)  
+## 7.Update Profile
 ### a.Registered User
 ![](http://s15.postimg.org/m0elgbcuj/image.png)  
 ### b. Food Server
