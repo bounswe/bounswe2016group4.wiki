@@ -14,7 +14,10 @@
     * https://github.com/bounswe/bounswe2016group4/issues/41   
 
 * Doruk Demirci
-    * https://github.com/bounswe/bounswe2016group4/issues/35
+    * https://github.com/bounswe/bounswe2016group4/issues/35  
+* Gökberk Erüst  
+    * https://github.com/bounswe/bounswe2016group4/issues/39  
+
    
 
     
