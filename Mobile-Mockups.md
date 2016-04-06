@@ -37,9 +37,8 @@
 
 ![](https://i.imgsafe.org/f0a4cd6.png).
 
-## 6. Edit Profile  
-### a. Registered User
-![](http://s30.postimg.org/ac7zs7lsh/image.png)
+## 6.Update Profile
+### a.Registered User
+![](http://s8.postimg.org/wmecuauhx/image.png)  
 ### b. Food Server
-![](http://s14.postimg.org/8f4qzox1t/image.png)
-   
+![](http://s27.postimg.org/63i5qgq37/image.png)
