@@ -37,4 +37,4 @@
 | 9     | Look at one of the foods.                       | Egg McMuffin             | Redirect to the food page of 'Egg McMuffin'.              |               |        |
 | 10    | Compare values of the food and filters entered. |                          | Filters and corresponding values of the food are matched. |               |        |
 
-**Postconditions:**
+**Postconditions:** The recent page is the page of the selected food.
