@@ -13,13 +13,9 @@
 * Güney Dündar    
 
 **Meeting Objectives**  
-* Before Costumer meeting ,we discussed on the feedback.
-* Determining the way to do diagrams.  
+* Test Cases
 
 **Meeting Actions**
-* How We can improve the last tasks.
-* Developing understanding the diagrams.
-
-**Outcomes**
-* We added new milestones.
-* Give the schematic of diagrams.
+* We talked about how to design test cases.  
+* We talked which requirements we will use.  
+* We shared each test cases.
