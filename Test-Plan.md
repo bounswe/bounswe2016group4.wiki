@@ -65,8 +65,8 @@
 
 | Steps | Test Steps                                      | Test Data                | Expected Result                                           | Actual Result | Status |
 |-------|-------------------------------------------------|--------------------------|-----------------------------------------------------------|---------------|--------|
-| 1     | Edit list   | Edit list button is clicked     |  |Redirect to the edit lists page              
-| 2    | Change an existing list   | Change an existing list button is clicked       | |Redirect to the lists page
+| 1     | Edit list   | Edit list button is clicked     |  Redirect to the edit lists page              
+| 2    | Change an existing list   | Change an existing list button is clicked       | Redirect to the lists page
 | 3   | Pick a list   | My Favourite Italian Foods               |Redirected to the My Favourite Italian Foods list                 
 | 4   | Add a food   | Add a food button is clicked              |Redirect to search page.   
 | 5    | Set text of food   | Lazanya            | Redirect to the results page.
