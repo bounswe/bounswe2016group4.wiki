@@ -73,6 +73,43 @@
 | 6    | Add a food   | Add a food button is clicked     | Redirect to search page
 | 7     | Pick a food  | Lazanya(Lazanye)            | Confirmation popup appeared
 | 8     | Confirm   | Confirm button is clicked             | Food added popup appeared
-| 9     | Check list   |             | Lazanya(Lazanye) added to the My Favourite Italian Foods list 
+| 9     | Check list   |             | Lazanya(Lazanye) added to the My Favourite Italian Foods list   
+  
+  
+# Test Cases
+
+## TEST ID #7  
+**Test Case ID:**7 
+
+**Test Priority:** Low  
+
+**Module Name:** Share on Social Media  
+
+**Test Scenario:** Verify that lists,foods and food servers could be shared on social media
+
+**Description:** Test that system could be connected to social media accounts and share the contents correctly.
+
+**Test Designed by:** Alptekin Orbay 
+
+**Test Designed date:** 19.04.2016  
+
+**Test Executed by:**  
+
+**Test Execution date:**  
+
+**Related Requirements:** 1.2.6.1 , 1.2.6.2  
+
+**Preconditions:**  The food server page must be opened and the food must be in the menu or you must have the list in your account.
+
+| Steps | Test Steps                                      | Test Data                | Expected Result                                           | Actual Result | Status |
+|-------|-------------------------------------------------|--------------------------|-----------------------------------------------------------|---------------|--------|
+| 1     | Share on Twitter,Facebook                       | Fajita                  | Social Media account login page will be opened                       |               |        |
+| 2     | Enter your social media name(swetest2016@gmail.com) and password(123456)                   | Fajita              |  Fajita will be loaded on your account                    |               |        |
+| 3     | Enter your social media info wrongly             | Fajita with Image                    | The login page will be returned.                                  |               |        |
+| 4     | Share on Instagram                | T-Bone without Image                     | A error message will be seen.                                      |               |        |
+| 5     | Share on Instagram       | Frog Legs with Image                   | Social Media login page will be opened.                           |               |        |
+| 6     | Enter your social media name and password            | Frog Legs with Image                   | The Image will be loaded on your account.                                  |               |        |
+
+**Postconditions:** You must check your social media account.
                        
  
