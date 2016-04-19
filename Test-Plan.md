@@ -24,8 +24,8 @@
 
 **Preconditions:**  
 
-| Step # | Step Details | Test Data | Expected Result | Actual Result | Status |  Notes |
-|--------|---------------|-----------|-----------------|---------------|--------|--------|
+| Step # | Step Details  | Test Data | Expected Result | Actual Result | Status |  Notes |
+|:------:|---------------|-----------|-----------------|---------------|--------|--------|
 | 1      |               |           |                 |               |        |        |
 | 2      |               |           |                 |               |        |        |
 | 3      |               |           |                 |               |        |        |
