@@ -70,7 +70,7 @@
 | 3   | Pick a list   | My Favourite Italian Foods               |Redirected to the My Favourite Italian Foods list                 
 | 4   | Add a food   | Add a food button is clicked              |Redirect to search page.   
 | 5    | Set text of food   | Lazanya            | Redirect to the results page.
-| 6    | Add a food   | Add a food button is clicked     | Redirect to search page.
+| 6    | Add a food   | Add a food button is clicked     | Redirect to search page
 | 7     | Pick a food  | Lazanya(Lazanye)            | Confirmation popup appeared
 | 8     | Confirm   | Confirm button is clicked             | Food added popup appeared
 | 9     | Check list   |             | Lazanya(Lazanye) added to the My Favourite Italian Foods list 
