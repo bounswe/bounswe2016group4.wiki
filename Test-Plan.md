@@ -8,7 +8,7 @@
 
 **Module Name:** Advanced Search  
 
-**Test Title:** Verify that filtered options in advanced search works  
+**Test Scenario:** Verify that filtered options in advanced search works  
 
 **Description:** Test that changing filters in advanced search panel yields filtered results.  
 
@@ -24,13 +24,13 @@
 
 **Preconditions:**  
 
-| Steps | Test Steps | Test Data | Expected Result | Actual Result | Status |  Notes |
-|-------|------------|-----------|-----------------|---------------|--------|--------|
-| 1     |            |           |                 |               |        |        |
-| 2     |            |           |                 |               |        |        |
-| 3     |            |           |                 |               |        |        |
-| 4     |            |           |                 |               |        |        |
-| 5     |            |           |                 |               |        |        |
-| 6     |            |           |                 |               |        |        |
+| Step # | Step Details | Test Data | Expected Result | Actual Result | Status |  Notes |
+|-------|---------------|-----------|-----------------|---------------|--------|--------|
+| 1     |               |           |                 |               |        |        |
+| 2     |               |           |                 |               |        |        |
+| 3     |               |           |                 |               |        |        |
+| 4     |               |           |                 |               |        |        |
+| 5     |               |           |                 |               |        |        |
+| 6     |               |           |                 |               |        |        |
 
 **Postconditions:**
