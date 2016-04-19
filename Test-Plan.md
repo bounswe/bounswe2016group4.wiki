@@ -105,7 +105,7 @@
 |-------|-------------------------------------------------|--------------------------|-----------------------------------------------------------|---------------|--------|
 | 1     | Share on Twitter,Facebook                       | Fajita                  | Social Media account login page will be opened                       |               |        |
 | 2     | Enter your social media name(swetest2016@gmail.com) and password(123456)                   | Fajita              |  Fajita will be loaded on your account                    |               |        |
-| 3     | Enter your social media info wrongly             | Fajita with Image                    | The login page will be returned.                                  |               |        |
+| 3     | Enter your social media info wrongly             | Fajita                     | The login page will be returned.                                  |               |        |
 | 4     | Share on Instagram                | T-Bone without Image                     | A error message will be seen.                                      |               |        |
 | 5     | Share on Instagram       | Frog Legs with Image                   | Social Media login page will be opened.                           |               |        |
 | 6     | Enter your social media name and password            | Frog Legs with Image                   | The Image will be loaded on your account.                                  |               |        |
