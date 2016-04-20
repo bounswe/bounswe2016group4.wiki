@@ -1,3 +1,11 @@
+# Test Plan  
+
+* In our test plan, we will aim to validate and verify our project so that we can demonstrate that the software meets its requirements. It is also required to detect errors when software is not behaving correctly. These errors may potentially be system crashes, incorrect computations, data corruption, etc. Therefore, we need to test the system accordingly. Furthermore, we need to test all system features and ensure that the system works as intended.    
+
+* Github issues about testing shall require a label 'testing' so that we can know which issues are about testing. After a test has done and no defect has been found; it shall be shown as a comment in the issue. In other way, if a defect has been found, the developer who has found the defect shall add a new label 'defect' to the issue in order to indicate the defect to other developers. In each issue, there will be a template for us to point out testing features in an easily understandable way. We will also use that template for our test scenerios many of them given below.    
+
+* Each team member, we shared a major feature of the system, and took responsibility of creating test scenarios about that feature. We did create some test scenarios already and will be carrying out the tests after implementation phase prior to releasing.
+
 # Test Cases
 
 ## TEST ID #3
