@@ -8,6 +8,46 @@
 
 # Test Cases
 
+## TEST ID #1    
+
+**Test Case ID:** 1    
+
+**Test Priority:** Moderate    
+
+**Module Name:** Login and Register    
+
+**Test Scenario:** For login verify e-mail and password is matched. For register verify all conditions to be registered    
+
+**Description:** Tests each sign in and sign up.     
+
+**Test Designed by:** Kutay CANDAN   
+
+**Test Designed date:** 20.04.2016    
+
+**Test Executed by:**    
+
+**Test Execution date:**    
+
+**Related Requirements:** 1.1.1.2 , 1.1.1.2   
+
+**Preconditions:**  User register page should be opened.  
+
+| Steps | Test Steps                           | Test Data                  | Expected Result                      | Actual Result | Status |  
+|-------|--------------------------------------|----------------------------|--------------------------------------|---------------|--------|  
+| 1     | Enter Name and Surname               | Kutay Candan               | 'Name and Surname' is entered.       |               |        |  
+| 2     | Enter e-mail address                 | kutaycandan@gmail.com      | 'e-mail' is entered.                 |               |        |  
+| 3     | Check e-mail is registered           | kutaycandan@gmail.com      | 'e-mail' isn't used before.          |               |        |  
+| 4     | Enter password                       | 123456Candan               | 'password' is entered.               |               |        |  
+| 5     | Check password                       |                            | 'password' is appropriate.           |               |        |  
+| 6     | Enter password again                 | 123456Candan               | 'password2' is entered.              |               |        |  
+| 7     | Check password2                      |                            | 'password' is equal 'password2'.     |               |        |  
+| 8     | Select gender                        | Male                       | 'Gender' is selected.                |               |        |  
+| 9     | Enter day of birth                   | 18/11/1995                 | 'Day of birth' is entered.           |               |        |  
+| 10    | Enter city and country               | Istanbul Turkey            | 'City and Country' is entered.       |               |        |  
+| 11    | Agree terms and conditions           |                            | 'Terms and Conditions' is agreed.    |               |        |  
+
+**Postconditions:** User must verify his account via e-mail.   
+
 ## TEST ID #3
 
 **Test Case ID:** 3  
