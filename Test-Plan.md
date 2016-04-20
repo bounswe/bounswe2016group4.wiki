@@ -16,7 +16,7 @@
 
 **Module Name:** Login and Register    
 
-**Test Scenario:** For login verify e-mail and password is matched. For register verify all conditions to be registered    
+**Test Scenario:** For login verify e-mail and password is matched. For register verify all conditions to be registered.    
 
 **Description:** Tests each sign in and sign up.     
 
@@ -28,7 +28,7 @@
 
 **Test Execution date:**    
 
-**Related Requirements:** 1.1.1.2 , 1.1.1.2   
+**Related Requirements:** 1.1.1.1 , 1.1.1.2   
 
 **Preconditions:**  User register page should be opened.  
 
