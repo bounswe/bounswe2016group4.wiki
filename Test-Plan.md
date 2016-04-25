@@ -86,6 +86,47 @@
 | 10    | Compare values of the food and filters entered. |                          | Filters and corresponding values of the food are matched. |               |        |
 
 **Postconditions:** The recent page is the page of the selected food.   
+
+## TEST ID #5
+
+**Test Case ID:** 5  
+
+**Test Priority:** Moderate  
+
+**Module Name:** Rate Food  
+
+**Test Scenario:** Verify whether a user can rate a food  
+
+**Description:** Test that a user can specify his/her opinion by rating the food
+
+**Test Designed by:** Çağla Aksoy
+
+**Test Designed date:** 25.04.2016  
+
+**Test Executed by:**  
+
+**Test Execution date:**  
+
+**Related Requirements:** 1.2.3.3
+
+**Preconditions:**  
+ The tester should be a registered user
+
+
+| Steps | Test Steps                                      | Test Data                | Expected Result                                           | Actual Result | Status |
+|-------|-------------------------------------------------|--------------------------|-----------------------------------------------------------|---------------|--------|
+| 1     | Filter 'wanted ingredients'                     | Banana                   | 'wanted ingredients' filter is set.                       |               |        |
+| 2     | Filter 'unwanted ingredients'                   | Strawberry               | 'unwanted ingredients' filter is set.                     |               |        |
+| 3     | Filter nutritional value: 'Calorie'             | 0-300                    | 'Calorie' filter is set.                                  |               |        |
+| 4     | Filter nutritional value: 'Fat'                 | 0-10                     | 'Fat' filter is set.                                      |               |        |
+| 5     | Filter nutritional value: 'Carbonhydrate'       | 20-30                    | 'Carbonhydrate' filter is set.                            |               |        |
+| 6     | Filter nutritional value: 'Protein'             | 10-100                   | 'Protein' filter is set.                                  |               |        |
+| 7     | Set text of the food                            | Muffin                   | Text of the food is set.                                  |               |        |
+| 8     | Search for the filters                          | Search button is clicked | Redirect to the results page.                             |               |        |
+| 9     | Look at one of the foods.                       | Egg McMuffin             | Redirect to the food page of 'Egg McMuffin'.              |               |        |
+| 10    | Compare values of the food and filters entered. |                          | Filters and corresponding values of the food are matched. |               |        |
+
+**Postconditions:** The recent page is the page of the selected food.   
   
 ## TEST ID #6
 
