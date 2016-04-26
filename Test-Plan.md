@@ -87,6 +87,42 @@
 
 **Postconditions:** The recent page is the page of the selected food.   
 
+## TEST ID #4
+
+**Test Case ID:** 4  
+
+**Test Priority:** Moderate  
+
+**Module Name:** List Creation  
+
+**Test Scenario:** Verify that adding a food to a list works.  
+
+**Description:** A new food can be added to a specific list of user 
+
+**Test Designed by:** Güney Dündar  
+
+**Test Designed date:** 19.04.2016  
+
+**Test Executed by:**  
+
+**Test Execution date:**  
+
+**Related Requirements:** 1.2.5.1 
+
+**Preconditions:**  User should be on his home page.  
+
+| Steps | Test Steps                                      | Test Data                | Expected Result                                           | Actual Result | Status |
+|-------|-------------------------------------------------|--------------------------|-----------------------------------------------------------|---------------|--------|
+| 1     | Edit list   | Edit list button is clicked     |  Redirect to the edit lists page              
+| 2    | Change an existing list   | Change an existing list button is clicked       | Redirect to the lists page
+| 3   | Pick a list   | My Favourite Italian Foods               |Redirected to the My Favourite Italian Foods list                 
+| 4   | Add a food   | Add a food button is clicked              |Redirect to search page.   
+| 5    | Set text of food   | Lazanya            | Redirect to the results page.
+| 6    | Add a food   | Add a food button is clicked     | Redirect to search page
+| 7     | Pick a food  | Lazanya(Lazanye)            | Confirmation popup appeared
+| 8     | Confirm   | Confirm button is clicked             | Food added popup appeared
+| 9     | Check list   |             | Lazanya(Lazanye) added to the My Favourite Italian Foods list   
+  
 ## TEST ID #5
 
 **Test Case ID:** 5  
@@ -159,44 +195,7 @@
 | 4     | Click on "Add Comment" button               |                    | Comment of this food is updated                               |               |        |
 **Postconditions:** The system will show this comment in the food’s page.  
   
-## TEST ID #6
 
-**Test Case ID:** 6  
-
-**Test Priority:** Moderate  
-
-**Module Name:** List Creation  
-
-**Test Scenario:** Verify that adding a food to a list works.  
-
-**Description:** A new food can be added to a specific list of user 
-
-**Test Designed by:** Güney Dündar  
-
-**Test Designed date:** 19.04.2016  
-
-**Test Executed by:**  
-
-**Test Execution date:**  
-
-**Related Requirements:** 1.2.5.1 
-
-**Preconditions:**  User should be on his home page.  
-
-| Steps | Test Steps                                      | Test Data                | Expected Result                                           | Actual Result | Status |
-|-------|-------------------------------------------------|--------------------------|-----------------------------------------------------------|---------------|--------|
-| 1     | Edit list   | Edit list button is clicked     |  Redirect to the edit lists page              
-| 2    | Change an existing list   | Change an existing list button is clicked       | Redirect to the lists page
-| 3   | Pick a list   | My Favourite Italian Foods               |Redirected to the My Favourite Italian Foods list                 
-| 4   | Add a food   | Add a food button is clicked              |Redirect to search page.   
-| 5    | Set text of food   | Lazanya            | Redirect to the results page.
-| 6    | Add a food   | Add a food button is clicked     | Redirect to search page
-| 7     | Pick a food  | Lazanya(Lazanye)            | Confirmation popup appeared
-| 8     | Confirm   | Confirm button is clicked             | Food added popup appeared
-| 9     | Check list   |             | Lazanya(Lazanye) added to the My Favourite Italian Foods list   
-  
-  
-# Test Cases
 
 ## TEST ID #7  
 **Test Case ID:**7 
