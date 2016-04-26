@@ -121,7 +121,43 @@
 | 2     | Click the rate button                  |             | Rating scale from 1 to 5  is visible                |               |        |
 | 3     | Select the rate value             |                     | Chosen rate can be seen                                  |               |        |
 | 4     | Click on rate button               |                    | Rating of this food is updated                               |               |        |
-**Postconditions:** The system will show this rating in the food’s page.
+**Postconditions:** The system will show this rating in the food’s page.   
+
+## TEST ID #6
+
+**Test Case ID:** 6  
+
+**Test Priority:** Moderate  
+
+**Module Name:** Comment Food  
+
+**Test Scenario:** Verify if a user can comment a food  
+
+**Description:** Test that a user can point out his/her opinion by commenting the food
+
+**Test Designed by:** Doruk Demirci
+
+**Test Designed date:** 26.04.2016  
+
+**Test Executed by:**  
+
+**Test Execution date:**  
+
+**Related Requirements:** 1.2.3.2   1.3.3  1.3.6.4  
+
+**Preconditions:**  
+ * The commentator should be a registered user
+ * The commentator must be logged into the system
+ * The system shall provide a text box and "Add Comment" button.
+ * There should be at least one food in the system
+
+| Steps | Test Steps                                      | Test Data                | Expected Result                                           | Actual Result | Status |
+|-------|-------------------------------------------------|--------------------------|-----------------------------------------------------------|---------------|--------|
+| 1     | Navigate to the page of the food                                                          | URL                 | Other users’ comments are visible for this food                       |               |        |
+| 2     | Click the text box                  |           | Text box  is visible and "Add a comment" here is written by default              |               |        |
+| 3     | Select the rate value             |                     | Chosen rate can be seen                                  |               |        |
+| 4     | Click on rate button               |                    | Rating of this food is updated                               |               |        |
+**Postconditions:** The system will show this rating in the food’s page.  
   
 ## TEST ID #6
 
