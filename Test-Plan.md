@@ -46,8 +46,42 @@
 | 10    | Enter city and country               | Istanbul Turkey            | 'City and Country' is entered.       |               |        |  
 | 11    | Agree terms and conditions           |                            | 'Terms and Conditions' is agreed.    |               |        |  
 
-**Postconditions:** User must verify his account via e-mail.   
+**Postconditions:** User must verify his account via e-mail. 
+  
+## TEST ID #2
 
+**Test Case ID:** 2  
+
+**Test Priority:** Moderate  
+
+**Module Name:** Eat Preferences  
+
+**Test Scenario:** Verify that user can add an option to eat preferences and save it.  
+
+**Description:** User select his or her eating preferences.  
+
+**Test Designed by:** Gökberk Erüst  
+
+**Test Designed date:** 26.04.2016  
+
+**Test Executed by:**  
+
+**Test Execution date:**  
+
+**Related Requirements:** 1.2.1.1  
+
+**Preconditions:**  
+ * The tester should be a registered user
+ * The tester must be logged into the system  
+ * The tester must be clicked edit profile  
+
+| Steps | Test Steps                     | Test Data                                | Expected Result                      | Actual Result  | Status |
+|-------|--------------------------------|------------------------------------------|--------------------------------------|----------------|--------|
+| 1     | Edit eat preference option     | Edit eat preference button clicked       | eat preference table is shown        |                |        |
+| 2     | Add new eat preferences option | Add eat preference option button clicked | Eat preference option panel is shown |                |        |
+| 3     | Choose a new option            | vegan                                    | "vegan" is added to options          |                |        |
+| 4     | Save profile                   | Save profile button clicked              | Save and redirect to user's profile  |                |        |  
+  
 ## TEST ID #3
 
 **Test Case ID:** 3  
