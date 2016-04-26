@@ -155,7 +155,7 @@
 |-------|-------------------------------------------------|--------------------------|-----------------------------------------------------------|---------------|--------|
 | 1     | Navigate to the page of the food                                                          | URL                 | Other users’ comments are visible for this food                       |               |        |
 | 2     | Click the text box                  |           | Text box  is visible and "Add a comment" here is written by default              |               |        |
-| 3     | Type "This meal is delicious, I recommend it to everyone."             |                     | Typed text can be seen by the user.                                  |               |        |
+| 3     | Type a comment            |    "This meal is delicious, I recommend it to everyone."     | Typed text can be seen by the user.                                  |               |        |
 | 4     | Click on "Add Comment" button               |                    | Comment of this food is updated                               |               |        |
 **Postconditions:** The system will show this comment in the food’s page.  
   
