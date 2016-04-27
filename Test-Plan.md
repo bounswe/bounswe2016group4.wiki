@@ -232,7 +232,8 @@
 **Postconditions:** You must check your social media account.
              
           
- ## TEST ID #8
+## TEST ID #8  
+
 **Test Case ID:**8
 
 **Test Priority:** High
@@ -255,8 +256,9 @@
 
 **Preconditions:**
  * The user must be a food server
+ * The user should navigate to "add a food" page
 
- | Test Steps                          | Test Data             | Expected Result                                    | Actual Result | Status |
+ | Steps | Test Steps                          | Test Data             | Expected Result                                    | Actual Result | Status |
 |-------|-------------------------------------|-----------------------|----------------------------------------------------|---------------|--------|
 | 1     | enter name of food                  | hamburger             | given text is set                                  |               |        |
 | 2     | enter catagory of food              | fast food             | given text is set                                  |               |        |
@@ -266,6 +268,5 @@
 | 6     | enter new ingredient and its amount | 10 gr cheese          | 10 gr cheese is added and total calorie is 350     |               |        |
 | 8     | upload a photo of food              | a photo               | photo is accepted and a preview of it is displayed |               |        |
 | 9     | add a description of food           | hamburger with cheese | description text is displayed                      |               |        |
-| 10    | submit new food                     |                       | food server redirected to his/her foods page |               |        |
-
+| 10    | submit new food                     |                       | user redirected to his/her foods page         |               |        |
 **Postconditions:** new food is added to food server's foods page. 
