@@ -46,42 +46,8 @@
 | 10    | Enter city and country               | Istanbul Turkey            | 'City and Country' is entered.       |               |        |  
 | 11    | Agree terms and conditions           |                            | 'Terms and Conditions' is agreed.    |               |        |  
 
-**Postconditions:** User must verify his account via e-mail. 
-  
-## TEST ID #2
+**Postconditions:** User must verify his account via e-mail.   
 
-**Test Case ID:** 2  
-
-**Test Priority:** Moderate  
-
-**Module Name:** Eat Preferences  
-
-**Test Scenario:** Verify that user can add an option to eat preferences and save it.  
-
-**Description:** User select his or her eating preferences.  
-
-**Test Designed by:** Gökberk Erüst  
-
-**Test Designed date:** 26.04.2016  
-
-**Test Executed by:**  
-
-**Test Execution date:**  
-
-**Related Requirements:** 1.2.1.1  
-
-**Preconditions:**  
- * The tester should be a registered user
- * The tester must be logged into the system  
- * The tester must be clicked edit profile  
-
-| Steps | Test Steps                     | Test Data                                | Expected Result                      | Actual Result  | Status |
-|-------|--------------------------------|------------------------------------------|--------------------------------------|----------------|--------|
-| 1     | Edit eat preference option     | Edit eat preference button clicked       | eat preference table is shown        |                |        |
-| 2     | Add new eat preferences option | Add eat preference option button clicked | Eat preference option panel is shown |                |        |
-| 3     | Choose a new option            | vegan                                    | "vegan" is added to options          |                |        |
-| 4     | Save profile                   | Save profile button clicked              | Save and redirect to user's profile  |                |        |  
-  
 ## TEST ID #3
 
 **Test Case ID:** 3  
@@ -188,9 +154,9 @@
 | Steps | Test Steps                                      | Test Data                | Expected Result                                           | Actual Result | Status |
 |-------|-------------------------------------------------|--------------------------|-----------------------------------------------------------|---------------|--------|
 | 1     | Navigate to the page of the food which has not been rated before by the user                    | URL                 | Other users’ rates are visible for this food                       |               |        |
-| 2     | Find the rate button                  |             | Rating scale from 1 to 5  is visible                |               |        |
-| 3     | Select the rate value             |   rate=2                  | Chosen rate can be seen                                  |               |        |
-| 4     | Save rate value                |                    | Rating of this food is updated                               |               |        |
+| 2     | Click the rate button                  |             | Rating scale from 1 to 5  is visible                |               |        |
+| 3     | Select the rate value             |                     | Chosen rate can be seen                                  |               |        |
+| 4     | Click on rate button               |                    | Rating of this food is updated                               |               |        |
 **Postconditions:** The system will show this rating in the food’s page.   
 
 ## TEST ID #6
@@ -224,9 +190,9 @@
 | Steps | Test Steps                                      | Test Data                | Expected Result                                           | Actual Result | Status |
 |-------|-------------------------------------------------|--------------------------|-----------------------------------------------------------|---------------|--------|
 | 1     | Navigate to the page of the food                                                          | URL                 | Other users’ comments are visible for this food                       |               |        |
-| 2     | Find the text box                  |           | Text box  is visible and "Add a comment" here is written by default              |               |        |
+| 2     | Click the text box                  |           | Text box  is visible and "Add a comment" here is written by default              |               |        |
 | 3     | Type a comment            |    "This meal is delicious, I recommend it to everyone."     | Typed text can be seen by the user.                                  |               |        |
-| 4     | Add the comment              |                    | Comment of this food is updated                               |               |        |
+| 4     | Click on "Add Comment" button               |                    | Comment of this food is updated                               |               |        |
 **Postconditions:** The system will show this comment in the food’s page.  
   
 
@@ -264,5 +230,42 @@
 | 6     | Enter your social media name and password            | Frog Legs with Image                   | The Image will be loaded on your account.                                  |               |        |
 
 **Postconditions:** You must check your social media account.
-                       
- 
+             
+          
+ ## TEST ID #8
+**Test Case ID:**8
+
+**Test Priority:** High
+
+**Module Name:** Add A Food 
+
+**Test Scenario:** Verify that a food server could add a food
+
+**Description:** Test that food servers could add new foods.
+
+**Test Designed by:** Muhammed Nursoy
+
+**Test Designed date:** 27.04.2016  
+
+**Test Executed by:**  
+
+**Test Execution date:**  
+
+**Related Requirements:** 1.3.1.1 , 1.3.1.2 , 1.3.1.3 , 1.3.1.7.1 
+
+**Preconditions:**
+ * The user must be a food server
+
+ | Test Steps                          | Test Data             | Expected Result                                    | Actual Result | Status |
+|-------|-------------------------------------|-----------------------|----------------------------------------------------|---------------|--------|
+| 1     | enter name of food                  | hamburger             | given text is set                                  |               |        |
+| 2     | enter catagory of food              | fast food             | given text is set                                  |               |        |
+| 3     | enter new ingredient and its amount | 50 gr hamburger bun   | 50 gr bun is added and total calorie is 100        |               |        |
+| 4     | enter new ingredient and its amount | 30 gr tomato          | 30 gr tomato is added and total calorie is 130     |               |        |
+| 5     | enter new ingredient and its amount | 50 gr meat            | 50 gr meat is added and total calorie is 330       |               |        |
+| 6     | enter new ingredient and its amount | 10 gr cheese          | 10 gr cheese is added and total calorie is 350     |               |        |
+| 8     | upload a photo of food              | a photo               | photo is accepted and a preview of it is displayed |               |        |
+| 9     | add a description of food           | hamburger with cheese | description text is displayed                      |               |        |
+| 10    | submit new food                     |                       | food server redirected to his/her foods page |               |        |
+
+**Postconditions:** new food is added to food server's foods page. 
