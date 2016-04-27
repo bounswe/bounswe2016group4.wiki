@@ -252,7 +252,7 @@
 
 **Test Execution date:**  
 
-**Related Requirements:** 1.3.1.1 , 1.3.1.2 , 1.3.1.3 , 1.3.1.7.1 
+**Related Requirements:** 1.3.1.1 , 1.3.1.2 , 1.3.1.3 , 1.3.1.7
 
 **Preconditions:**
  * The user must be a food server
