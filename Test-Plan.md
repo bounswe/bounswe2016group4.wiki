@@ -188,9 +188,9 @@
 | Steps | Test Steps                                      | Test Data                | Expected Result                                           | Actual Result | Status |
 |-------|-------------------------------------------------|--------------------------|-----------------------------------------------------------|---------------|--------|
 | 1     | Navigate to the page of the food which has not been rated before by the user                    | URL                 | Other users’ rates are visible for this food                       |               |        |
-| 2     | Click the rate button                  |             | Rating scale from 1 to 5  is visible                |               |        |
-| 3     | Select the rate value             |                     | Chosen rate can be seen                                  |               |        |
-| 4     | Click on rate button               |                    | Rating of this food is updated                               |               |        |
+| 2     | Find the rate button                  |             | Rating scale from 1 to 5  is visible                |               |        |
+| 3     | Select the rate value             |   rate=2                  | Chosen rate can be seen                                  |               |        |
+| 4     | Save rate value                |                    | Rating of this food is updated                               |               |        |
 **Postconditions:** The system will show this rating in the food’s page.   
 
 ## TEST ID #6
