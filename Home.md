@@ -4,7 +4,7 @@ This repository will be used for a [course](https://www.cmpe.boun.edu.tr/courses
 Assignment 6 Link : [Link](http://ec2-52-39-19-69.us-west-2.compute.amazonaws.com:8080/group4project-1.0-SNAPSHOT/)
 
 ##Developers
-[Seleme Topuz](Seleme Topuz)  
+[Seleme Topuz](Seleme Topuz) (Communicator)  
 [Alptekin Orbay](Alptekin Orbay)   
 [Çağla Aksoy](Çağla Aksoy)    
 [Doruk Demirci](Doruk Demirci)   
