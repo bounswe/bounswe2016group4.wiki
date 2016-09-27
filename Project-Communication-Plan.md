@@ -21,6 +21,8 @@ Lead / Secondary Communicator: Seleme Topuz / Çağla Aksoy
  -Members:All Developers
 - Hangout  
  -https://hangouts.google.com 
+- Discord  
+ -https://discord.gg/mNAVbzJ
 - Customers  
  -Suzan ÜSKÜDARLI  
  -Ahmet Cihat BAKTIR  
