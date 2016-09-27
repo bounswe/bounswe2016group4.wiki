@@ -3,15 +3,29 @@ This repository will be used for a [course](https://www.cmpe.boun.edu.tr/courses
 
 Assignment 6 Link : [Link](http://ec2-52-39-19-69.us-west-2.compute.amazonaws.com:8080/group4project-1.0-SNAPSHOT/)
 
-##Developers
+
+##Developers during CmpE451
+[Seleme Topuz](Seleme Topuz) (Communicator)  
+[Alptekin Orbay](Alptekin Orbay)   
+[Çağla Aksoy](Çağla Aksoy)    
+[Doruk Demirci](Doruk Demirci)    
+[Gökberk Erüst](Gökberk Erüst)  
+Basri Yılmaztürk  
+Alper Ahmetoğlu  
+Akif Çördük  
+
+##Developers during CmpE352
 [Seleme Topuz](Seleme Topuz) (Communicator)  
 [Alptekin Orbay](Alptekin Orbay)   
 [Çağla Aksoy](Çağla Aksoy)    
 [Doruk Demirci](Doruk Demirci)   
-[Kutay Candan](Kutay Candan)  
 [Gökberk Erüst](Gökberk Erüst)  
-[Muhammed Nursoy](Muhammed Nursoy)  
-[Güney Dündar](Güney Dündar) 
+[Kutay Candan](Kutay Candan)  (former member)  
+[Muhammed Nursoy](Muhammed Nursoy)  (former member)  
+[Güney Dündar](Güney Dündar)  (former member)  
+
+
+
 
 [Seleme Topuz]: https://github.com/bounswe/bounswe2016group4/wiki/Seleme-Topuz
 [Alptekin Orbay]: https://github.com/bounswe/bounswe2016group4/wiki/Alptekin-Orbay 
