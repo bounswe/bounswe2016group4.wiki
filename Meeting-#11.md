@@ -14,7 +14,7 @@
 * Alper Ahmetoğlu  
 
 **Meeting Objectives**  
-* To make newcomers to get familiar with the project.  
+* To make newcomers to be get familiar with the project.  
 * Revise requirements  
 
 **Meeting Actions**
