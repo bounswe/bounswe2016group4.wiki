@@ -11,7 +11,7 @@ Assignment 6 Link : [Link](http://ec2-52-39-19-69.us-west-2.compute.amazonaws.co
 [Doruk Demirci](Doruk Demirci)    
 [Gökberk Erüst](Gökberk Erüst)  
 Basri Yılmaztürk  
-Alper Ahmetoğlu  
+[Alper Ahmetoğlu](Alper Ahmetoğlu)
 Akif Çördük  
 
 ##Developers during CmpE352
