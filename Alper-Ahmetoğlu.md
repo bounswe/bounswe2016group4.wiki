@@ -2,4 +2,4 @@ I'm studying Computer Engineering at [Boğaziçi University](http://www.boun.edu
 
 I try to give attention to things which draw my attention.
 
-![](https://i.imgsafe.org/bb0959bc68.jpg)
+![](http://s13.postimg.org/fg4jz07c7/alper_eeb47221a7.jpg)
