@@ -46,6 +46,7 @@
        * [Muhammed Nursoy](https://github.com/bounswe/bounswe2016group4/wiki/Muhammed-Nursoy)  
        * [Gökberk Erüst](https://github.com/bounswe/bounswe2016group4/wiki/G%C3%B6kberk-Er%C3%BCst)  
        * [Güney Dündar](https://github.com/bounswe/bounswe2016group4/wiki/Güney-Dündar)
+       * [Alper Ahmetoğlu](https://github.com/bounswe/bounswe2016group4/wiki/Alper-Ahmetoğlu)
 
 * **Reviews**
 
