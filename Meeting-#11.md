@@ -23,4 +23,4 @@
 
 **Outcomes**
 * We have changed the some of requirements.  
-* We have decided to ask and take an opinion of the customer.  
+* We have decided to ask and take an opinion of the customer for some requirements.  
