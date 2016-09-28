@@ -6,12 +6,11 @@
 * Alptekin Orbay
 * Çağla Aksoy
 * Seleme Topuz
-* Muhammed Nursoy
-* Kutay Candan
-* Gökberk Erüst
-* Doruk Demirci
-* Güney Dündar  
+* Gökberk Erüst  
+* Doruk Demirci 
 * Alper Ahmetoğlu  
+* Basri Yılmaztürk
+* Mehmet Akif Çördük 
 
 **Meeting Objectives**  
 * To make newcomers to be get familiar with the project.  
