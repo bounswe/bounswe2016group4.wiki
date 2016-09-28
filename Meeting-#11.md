@@ -10,7 +10,7 @@
 * Doruk Demirci 
 * Alper Ahmetoğlu  
 * Basri Yılmaztürk
-* Mehmet Akif Çördük 
+* Akif Çördük 
 
 **Meeting Objectives**  
 * To make newcomers to be get familiar with the project.  
