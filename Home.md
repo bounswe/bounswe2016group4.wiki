@@ -12,7 +12,7 @@ Assignment 6 Link : [Link](http://ec2-52-39-19-69.us-west-2.compute.amazonaws.co
 [Gökberk Erüst](Gökberk Erüst)  
 Basri Yılmaztürk  
 [Alper Ahmetoğlu](Alper Ahmetoğlu)  
-Akif Çördük  
+[Mehmet Akif Çördük](Mehmet Akif Çördük)  
 
 ##Developers during CmpE352
 [Seleme Topuz](Seleme Topuz) (Communicator)  
@@ -35,3 +35,4 @@ Akif Çördük
 [Gökberk Erüst]: https://github.com/bounswe/bounswe2016group4/wiki/G%C3%B6kberk-Er%C3%BCst
 [Muhammed Nursoy]: https://github.com/bounswe/bounswe2016group4/wiki/Muhammed-Nursoy
 [Güney Dündar]: https://github.com/bounswe/bounswe2016group4/wiki/Guney-Dundar
+[Mehmet Akif Çördük]: https://github.com/bounswe/bounswe2016group4/wiki/Mehmet-Akif-%C3%87%C3%96RD%C3%9CK
