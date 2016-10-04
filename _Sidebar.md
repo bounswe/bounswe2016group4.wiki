@@ -5,7 +5,7 @@
        * [Themes and User Stories](https://github.com/bounswe/bounswe2016group4/wiki/Themes-and-Related-User-Stories)  
        * [Personas](https://github.com/bounswe/bounswe2016group4/wiki/Personas)  
        * [Domain Analysis](https://github.com/bounswe/bounswe2016group4/wiki/Domain-Analysis)  
-       * [Requirements](https://github.com/bounswe/bounswe2016group4/wiki/Requirements) (04.10)   
+       * [Requirements](https://github.com/bounswe/bounswe2016group4/wiki/Requirements) (04.10.2016)   
 
 * **Project Plans**
        * [Project Communication Plan](https://github.com/bounswe/bounswe2016group4/wiki/Project Communication Plan)  
