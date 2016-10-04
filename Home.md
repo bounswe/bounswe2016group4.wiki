@@ -10,7 +10,7 @@ Assignment 6 Link : [Link](http://ec2-52-39-19-69.us-west-2.compute.amazonaws.co
 [Çağla Aksoy](Çağla Aksoy)    
 [Doruk Demirci](Doruk Demirci)    
 [Gökberk Erüst](Gökberk Erüst)  
-[Basri Yılmaztürk](Basri Yılmaztürk)
+[Basri Yılmaztürk](Basri Yılmaztürk)  
 [Alper Ahmetoğlu](Alper Ahmetoğlu)  
 [Mehmet Akif Çördük](Mehmet Akif Çördük)  
 
