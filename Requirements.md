@@ -35,6 +35,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
       * 1.1.1 Guest users shall be able to register to the system.  
          * 1.1.1.1 Guest users shall provide a unique username and e-mail.
          * 1.1.1.2 Guest users shall verify their e-mail confirmation sent by the system.  
+         * 1.1.1.3 Guest users shall be able to register as a food server or registered user.
       * 1.1.2 Guest users shall be able to search foods and food servers.
          * 1.1.2.1 Guest users shall be able to use limited semantic search.
          * 1.1.2.2 Guest users shall be able to search foods by advanced search by setting filters (ingredients, nutritional values, eating preferences, rate etc.).
@@ -53,7 +54,8 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 1.2.2.1 Found food and servers should be able to be listed in a sorted order in terms of rating and alphabetic.
           * 1.2.2.2 Registered users shall be able to use semantic search.
           * 1.2.2.3 Registered users shall be able to search foods by advanced search by setting filters (ingredients, nutritional values, eating preferences, etc.). 
-          * 1.2.2.4 Registered users shall be able to search food servers according to their voting rates, number of votes, or locations.
+          * 1.2.2.4 Registered users shall be able to search food servers according to their voting rates, number of votes, or locations.  
+          * 1.2.2.5 Registered users shall be able to disable the system considering the users eating preferences via a ignore button.  
       * 1.2.3 Registered users shall be able to evaluate the foods and food servers.  
           * 1.2.3.1 Registered users shall be able to mark a food as 'eaten'.  
           * 1.2.3.2 Registered users shall be able to comment about the satisfactory or complaints.  
@@ -72,10 +74,10 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 1.2.7.1 Registered users shall be able to show others list.
           * 1.2.7.2 Registered users shall be able to write a message to others which are followed.
       * 1.2.8 Registered users shall be able to change the language of the system.
-          * 1.2.9.1 The option to change the language shall be available from everywhere (all pages).
+          * 1.2.8.1 The option to change the language shall be available from everywhere (all pages).
   * 1.3 Food Servers         
       * 1.3.1 Food servers shall be able to add their food.
-          * 1.3.1.1 Food servers must add the all contents of the foods.             
+          * 1.3.1.1 Food servers shall be able to add a description for a food.           
           * 1.3.1.2 Food servers shall be able to show the pictures of foods.  
           * 1.3.1.3 Food servers shall be able to show foods ingredients.  
           * 1.3.1.4 Food servers shall be able to show nutritional value of their foods.    
@@ -95,7 +97,6 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 1.3.3.1 Food servers shall be able to give information about the choices of their customers.        
           * 1.3.3.2 Top rated, much demanded foods shall be able to be shown on their restaurant pages.   
       * 1.3.4 Food servers shall be able to update their location.
-          * 1.3.4.1 Food servers shall present their location information on a map presented by Google Maps.
       * 1.3.5 Food servers shall be able to add relevant information (gsm, web-site, link to social media, etc.
       * 1.3.6 Food servers shall be able to create a menu of foods and food servers.
          * 1.3.6.1 The server shall be able to add a specific food the server serves to the menu.
@@ -117,10 +118,10 @@ Know what you eat is a web platform where its users can explore micro and macro 
       * 2.1.3 Searching
          * 2.1.3.1 The system shall have a filtering system according to user choices.
          * 2.1.3.2 The system shall warn the users about their restricted food preferences by warning the user which this meal can be dangerous for you.
-         * 2.1.3.3 The system shall warn the user if s/he exceeds thresholds(about calorie,price) which are specified by the user.
+         * 2.1.3.3 The system shall warn the user if s/he exceeds thresholds(about calorie) which are specified by the user.
       * 2.1.4 Sorting
          * 2.1.4.1 The system shall be able to sort top rated / most eaten foods of a food server.
-         * 2.1.4.2 The system shall be able to sort foods according to their price, ingredients, calories.
+         * 2.1.4.2 The system shall be able to sort foods according to their ingredients, calories.
          * 2.1.4.3 The system shall remember eating preferences of a user and sort the foods according to it.
          * 2.1.4.4 The system shall be able to sort food servers according to their average ratings.
          * 2.1.4.5 The system shall provide 'popular' section of sorting to users, using a mixed algorithm of view count and rate popularity.
@@ -128,22 +129,27 @@ Know what you eat is a web platform where its users can explore micro and macro 
          * 2.1.5.1 The system shall permit users to rate a food and a food servers once.
       * 2.1.6 Comment
          * 2.1.6.1 The system shall disable food servers to remove comments which consist of unsatisfied remarks about their foods. 
-         * 2.1.6.2 Comments shall be visible to everyone.
+         * 2.1.6.2 Comments shall be visible to everyone.  
+         * 2.1.6.3 Comments shall be be reported via a button.  
+         * 2.1.6.4 Comments shall be set to hidden if the number of reports surpass a threshold.  
+         * 2.1.6.5 Images shall be able to be added to comments.
       * 2.1.7 Sharing
          * 2.1.7.1 The system shall transfer the users to selected social media accounts while the users want to share on social media.
       * 2.1.8 History
-         * 2.1.8.1 The system shall collect data if the user gives permission to see weekly food consumption.
-         * 2.1.8.2 The system shall calculate the average spending for foods.
-         * 2.1.8.3 The system shall provide foods according to the user's consumption history.
+         * 2.1.8.1 The system shall collect data from history of the registered users.
+         * 2.1.8.2 The system shall present statistics to the users according to their consumptions history. (ex. calorie taken last week)   
       * 2.1.9 Recommendation
          * 2.1.9.1 The system shall provide recommended foods to the registered users on their home page.
          * 2.1.9.2 Recommended foods shall depend on the user's eating preferences.
          * 2.1.9.3 Recommended foods shall depend on the user's location.
-         * 2.1.9.3 Recommended foods shall depend on overall ratings of the foods.
+         * 2.1.9.4 Recommended foods shall depend on overall ratings of the foods.  
+         * 2.1.9.5 The system shall recommend foods according to the user's consumption history.
       * 2.1.10 Analysis Report
          * 2.1.10.1 The system shall provide and present an analysis of user feedback (overall rate of a food or food server, most rated comments to a food or food server) to the food servers.
-         * 2.1.10.2 The system shall allow the food servers to answer back to the analysis report.
-
+         * 2.1.10.2 The system shall allow the food servers to answer back to the analysis report.  
+         * 2.1.10.3 The system shall select most popular, most commented, etc. foods.
+      * 2.1.11 Food  
+         * 2.1.11.1 The system shall automatically calculate nutritional values of a food, taking ingredients from food servers as parameters.
    * 2.2 Non-Functional Requirements
        * 2.2.1 Portability
           * 2.2.1.1 The system shall have both Android application and Web version.
@@ -151,7 +157,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
        * 2.2.2 Performance
           * 2.2.2.1 The system shall respond to users at most 5 seconds.
        * 2.2.3 Language
-          * 2.2.3.1 Language shall depend on the location of user by default.
+          * 2.2.3.1 Language is English by default.
             * 2.2.3.1.1 Language shall be Turkish by default if the user is in Turkey.
             * 2.2.3.1.2 Language shall be English by default if the user is out of Turkey.
           * 2.2.3.2 Language shall be changable by user.
@@ -161,6 +167,5 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 2.2.5.1. The system shall assure the safety of the credentials of the users by using a hashing algorithm.
        * 2.2.6 General Restrictions
           * 2.2.6.1 The system shall only allows images with size of maximum of 2 mb.
-          * 2.2.6.2 The system shall only allows users to enter viable locations and data to the system.
-          * 2.2.6.3 The system shall not permit registered users without e-mail verification to use functionalities of registered users.
+          * 2.2.6.2 The system shall not permit registered users without e-mail verification to use functionalities of registered users.
           * 2.2.6.4 Web annotation model [https://www.w3.org/TR/annotation-model/](https://www.w3.org/TR/annotation-model/) must to be used for annotation for tagging.
