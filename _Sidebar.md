@@ -37,7 +37,8 @@
        * [Meeting #9, 30.03.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%239)  
        * [Meeting #10, 19.04.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%2310)  
        = = =  
-       * [Meeting #11, 27.09.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%2311)  
+       * [Meeting #11, 27.09.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%2311) 
+       * [Meeting #12, 04.10.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%2312)
 * **Group Members**  
     
        * [Seleme Topuz](https://github.com/bounswe/bounswe2016group4/wiki/Seleme-Topuz)  
