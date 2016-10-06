@@ -1,8 +1,6 @@
 #**Boğaziçi University SWE Group 4, 2016**
 This repository will be used for a [course](https://www.cmpe.boun.edu.tr/courses/cmpe352) project of a group of students who study computer engineering in Boğaziçi University.
 
-Assignment 6 Link : [Link](http://ec2-52-39-19-69.us-west-2.compute.amazonaws.com:8080/group4project-1.0-SNAPSHOT/)
-
 
 ##Developers during CmpE451
 [Seleme Topuz](Seleme Topuz) (Communicator)  
