@@ -8,9 +8,9 @@
        * [Requirements](https://github.com/bounswe/bounswe2016group4/wiki/Requirements) (04.10.2016)   
 
 * **Project Plans**
-       * [Project Communication Plan](https://github.com/bounswe/bounswe2016group4/wiki/Project Communication Plan)  
+       * [Project Communication Plan](https://github.com/bounswe/bounswe2016group4/wiki/Project Communication Plan)  (04.10.2016)
        * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2016group4/wiki/RAM)  
-       * [Project Plan](https://github.com/bounswe/bounswe2016group4/wiki/Project-Plan)
+       * [Project Plan](https://github.com/bounswe/bounswe2016group4/wiki/Project-Plan) (04.10.2016)
        * [Test Plan](https://github.com/bounswe/bounswe2016group4/wiki/Test-Plan)
 
 * **Project Design**
