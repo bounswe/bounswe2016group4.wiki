@@ -1,4 +1,4 @@
-**Date / Time:** 27.09.2016, Thursday / 20:00 - 22.00
+**Date / Time:** 06.10.2016, Thursday / 20:00 - 22.00
 
 **Via:**Face to Face  
 
