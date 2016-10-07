@@ -52,6 +52,8 @@
        * [Güney Dündar](https://github.com/bounswe/bounswe2016group4/wiki/Güney-Dündar)
        * [Alper Ahmetoğlu](https://github.com/bounswe/bounswe2016group4/wiki/Alper-Ahmetoğlu)
        * [Basri Yılmaztürk](https://github.com/bounswe/bounswe2016group4/wiki/Basri-Yılmaztürk)  
+       * [Mehmet Akif ÇÖRDÜK](https://github.com/bounswe/bounswe2016group4/wiki/Mehmet%20Akif%20%C3%87%C3%B6rd%C3%BCk)
+
 
 * **Reviews**
 
