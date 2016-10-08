@@ -54,7 +54,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 1.2.2.2 Registered users shall be able to use semantic search.
           * 1.2.2.3 Registered users shall be able to search foods by advanced search by setting filters (ingredients, nutritional values, eating preferences, etc.). 
           * 1.2.2.4 Registered users shall be able to search food servers according to their voting rates, number of votes, or locations.  
-          * 1.2.2.5 Registered users shall be able to disable the system considering the users eating preferences via a ignore button.  
+          * 1.2.2.5 Registered users shall be able to use advanced search with a different eating preference.  
       * 1.2.3 Registered users shall be able to evaluate the foods and food servers.  
           * 1.2.3.1 Registered users shall be able to mark a food as 'eaten'.  
           * 1.2.3.2 Registered users shall be able to comment about the satisfactory or complaints.  
