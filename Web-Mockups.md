@@ -26,8 +26,7 @@
 ### a. Search Results Page  
 ![](https://i.imgsafe.org/21db214.png).    
 
-### b. Advance Search Page
-![] (https://i.imgsafe.org/aa98a4f.png).     
+### b. Advance Search Page 
 ![] (https://i.imgsafe.org/9249852289.png).  
 
 ## 5.Food Description   
