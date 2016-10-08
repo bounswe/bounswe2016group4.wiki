@@ -48,8 +48,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
              * 1.2.1.1.1 Registered users shall be able to select nutritional value options.  (calorie, carbonhydrate, ..)
              * 1.2.1.1.2 Registered users shall be able to select eating preferences options. (vegan, vegetarian , ..)
              * 1.2.1.1.3 Registered users shall be able to select preferred food.
-          * 1.2.1.2 Registered users shall be able to change their password.
-             * 1.2.1.2.1 Registered users shall confirm their password change by e-mail.
+          * 1.2.1.2 Registered users shall be able to change their password. 
       * 1.2.2 Registered users shall be able to search foods and food servers.
           * 1.2.2.1 Found food and servers should be able to be listed in a sorted order in terms of rating and alphabetic.
           * 1.2.2.2 Registered users shall be able to use semantic search.
