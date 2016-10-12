@@ -1,1 +1,1 @@
-Our project plan is available in [pdf](https://drive.google.com/open?id=0Byg-mK37WzjUbVZzNUJSUXNmMzQ) and [pod](https://drive.google.com/open?id=0Byg-mK37WzjUYkFqeTVzYUJBdHM) format. Update date is 04.10.2016.
+Our project plan is available in [pdf](https://drive.google.com/open?id=0Byg-mK37WzjUbVZzNUJSUXNmMzQ) and [pod](https://drive.google.com/open?id=0Byg-mK37WzjUYkFqeTVzYUJBdHM) format. Update date is 12.10.2016.
