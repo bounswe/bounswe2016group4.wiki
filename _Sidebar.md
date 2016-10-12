@@ -21,7 +21,7 @@
        * [Sequence Diagram](https://github.com/bounswe/bounswe2016group4/wiki/Sequence-Diagrams)
 * **Mockups**
 
-       * [Web Mockups](https://github.com/bounswe/bounswe2016group4/wiki/Web-Mockups)(12.10.2016)
+       * [Web Mockups](https://github.com/bounswe/bounswe2016group4/wiki/Web-Mockups) (12.10.2016)
        * [Mobile Mockups](https://github.com/bounswe/bounswe2016group4/wiki/Mobile-Mockups)
 * **Meetings**  
 
