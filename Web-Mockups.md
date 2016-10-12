@@ -30,7 +30,7 @@
 ![] (https://i.imgsafe.org/9249852289.png).  
 
 ## 5.Food Description   
-![] (https://s18.postimg.org/xrnoez33d/food_desc.png).  
+![] (https://s16.postimg.org/idt0ooiut/food_desc.png).  
 ## 6.Profile Pages  
 ### a.Registered User  
 ![](https://i.imgsafe.org/8366f9b.png)  
