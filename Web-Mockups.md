@@ -20,7 +20,7 @@
 
 ## 3. Add A Food
 
-![](https://i.imgsafe.org/91d9a1e3dc.png).  
+![](https://s13.postimg.org/i8ceii4g7/addfood.png).  
 
 ## 4. Search  
 ### a. Search Results Page  
