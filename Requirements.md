@@ -27,7 +27,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
 
 * **List**: Lists are created by registered users. Users can add food, menu or food servers to their lists.
 
-
+* **Semantic Tag**: Tags that have specific meanings for the object that is defined.
 
 
 **1.User Requirements**  
@@ -79,10 +79,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 1.3.1.2 Food servers shall be able to show the pictures of foods.  
           * 1.3.1.3 Food servers shall be able to show foods ingredients.  
           * 1.3.1.4 Food servers shall be able to show nutritional value of their foods.    
-          * 1.3.1.5 Food servers shall be able to add semantic tags for food or restaurant.  
-             * 1.3.1.5.1 Semantic tags for food shall have ingredients information.  
-             * 1.3.1.5.2 Semantic tags for food shall have calorie information.  
-             * 1.3.1.5.3 Semantic tags for restaurants shall have cuisine information. 
+          * 1.3.1.5 Food servers shall be able to add semantic tags for food or restaurant.
           * 1.3.1.6 Food servers shall be able to add suggestions about the food.
              * 1.3.1.6.1 The suggestions should be related extra ingredients that make food much more delicious.
              * 1.3.1.6.2 The suggestions should be related with matching drinks with foods.
