@@ -71,7 +71,6 @@ Know what you eat is a web platform where its users can explore micro and macro 
           * 1.2.6.2 Registered users shall be able to upload photos to Instagram and label this application's official accounts.  
       * 1.2.7 Registered users shall be able to follow other registered users.  
           * 1.2.7.1 Registered users shall be able to show others list.
-          * 1.2.7.2 Registered users shall be able to write a message to others which are followed.
       * 1.2.8 Registered users shall be able to change the language of the system.
           * 1.2.8.1 The option to change the language shall be available from everywhere (all pages).
   * 1.3 Food Servers         
