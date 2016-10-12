@@ -12,7 +12,7 @@
 
 ### a. Home Page of a Registered User
 
-![](https://i.imgsafe.org/6439211.png).
+![](https://s9.postimg.org/k2m9ief2n/main.png).
 
 ### b. Home Page of a Food Server
 
