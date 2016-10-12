@@ -50,7 +50,6 @@
        * [Alptekin Orbay](https://github.com/bounswe/bounswe2016group4/wiki/Alptekin-Orbay)  
        * [Çağla Aksoy](https://github.com/bounswe/bounswe2016group4/wiki/%C3%87a%C4%9Fla-Aksoy)       
        * [Doruk Demirci](https://github.com/bounswe/bounswe2016group4/wiki/Doruk-Demirci)   
-       * [Muhammed Nursoy](https://github.com/bounswe/bounswe2016group4/wiki/Muhammed-Nursoy)  
        * [Gökberk Erüst](https://github.com/bounswe/bounswe2016group4/wiki/G%C3%B6kberk-Er%C3%BCst)  
        * [Alper Ahmetoğlu](https://github.com/bounswe/bounswe2016group4/wiki/Alper-Ahmetoğlu)
        * [Basri Yılmaztürk](https://github.com/bounswe/bounswe2016group4/wiki/Basri-Yılmaztürk)  
