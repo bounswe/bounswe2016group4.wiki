@@ -1,4 +1,4 @@
-**Date / Time:** 12.10.2016, Tuesday / 19:30 - 22.50
+**Date / Time:** 12.10.2016, Tuesday / 19:30 - 23.10
 
 **Via:** Face to face
 
