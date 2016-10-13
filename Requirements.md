@@ -72,7 +72,10 @@ Know what you eat is a web platform where its users can explore micro and macro 
       * 1.2.7 Registered users shall be able to follow other registered users.  
           * 1.2.7.1 Registered users shall be able to show others list.
       * 1.2.8 Registered users shall be able to change the language of the system.
-          * 1.2.8.1 The option to change the language shall be available from everywhere (all pages).
+          * 1.2.8.1 The option to change the language shall be available from everywhere (all pages).  
+      * 1.2.9 Registered users shall be able to add their food to the system.  
+          * 1.2.9.1 These foods shall be tagged as user food by the system.  
+          * 1.2.9.2 There shall be an option only to calculate nutriotional values but not add the food to the system.  
   * 1.3 Food Servers         
       * 1.3.1 Food servers shall be able to add their food.
           * 1.3.1.1 Food servers shall be able to add a description for a food.           
@@ -133,6 +136,7 @@ Know what you eat is a web platform where its users can explore micro and macro 
       * 2.1.8 History
          * 2.1.8.1 The system shall collect data from history of the registered users.
          * 2.1.8.2 The system shall present statistics to the users according to their consumptions history. (ex. calorie taken last week)   
+            * 2.1.8.2.1 These statistics, those are on daily basis, shall be presented to the user more actively (ex. in the home page) to take the users attention.
       * 2.1.9 Recommendation
          * 2.1.9.1 The system shall provide recommended foods to the registered users on their home page.
          * 2.1.9.2 Recommended foods shall depend on the user's eating preferences.
