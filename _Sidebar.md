@@ -41,7 +41,10 @@
        * [Meeting #12, 04.10.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%2312)
        * [Meeting #13, 06.10.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%2313)
        * [Meeting #14, 07.10.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%2314)
-       * [Meeting #15, 12.10.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%2315)
+       * [Meeting #15, 12.10.2016](https://github.com/bounswe/bounswe2016group4/wiki/Meeting-%2315)  
+
+* **Milestone Reports**
+       * [Milestone #1, 13.10.2016](https://github.com/bounswe/bounswe2016group4/wiki/milestone-1)  
 
 * **Group Members**  
        
