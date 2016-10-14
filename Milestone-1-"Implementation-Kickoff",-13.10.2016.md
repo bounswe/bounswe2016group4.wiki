@@ -1,7 +1,7 @@
 **Participants:** All team members, Suzan Üsküdarlı, Can Tunca
 
 **Objectives:**
--  Selecting subgroups and it# 8s members
+-  Selecting subgroups and its members
 -  Choosing IDEs and languages
 -  Having a running local server
 -  Finalizing requirements  
