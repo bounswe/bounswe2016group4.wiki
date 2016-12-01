@@ -45,7 +45,7 @@
 
 * **Milestone Reports**
        * [Milestone #1, 13.10.2016](https://github.com/bounswe/bounswe2016group4/wiki/Milestone-1-%22Implementation-Kickoff%22%2C-13.10.2016) 
-       * [Milestone #2, 24.11.2016](https://github.com/bounswe/bounswe2016group4/wiki/Milestone-2-%22Initial-Demo%22%2C-24.11.2016)
+       * [Milestone #2, 10.11.2016](https://github.com/bounswe/bounswe2016group4/wiki/Milestone-2-%22addFood()Function-Demo%22%2C-10.11.2016)
  
 
 * **Group Members**  
