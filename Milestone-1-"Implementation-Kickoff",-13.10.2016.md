@@ -56,5 +56,5 @@ Until the customer presentation, we were thinking all our design was fine. Howev
 
 ###Brief description of next milestone (name, date, objective)###
 
--  Milestone 2 - "Initial Demo", 24.11.2016     
+-  Milestone 2 - "addFood() Function Demo", 10.11.2016     
 Objectives: To implement main functionalities of the system
