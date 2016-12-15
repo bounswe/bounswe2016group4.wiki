@@ -33,11 +33,11 @@ While our communicator [Seleme] (https://github.com/bounswe/bounswe2016group4/wi
 ###Brief description of actions planned based on your assessments. This should include any changes you plan to implement based on your experience:###
 
 -  We have changed some functionalities according to the customer feedback.
--  The food can be addded.
+-  The food can be added.
 
 ###Brief description of next milestone (name, date, objective)###
 
 -  Milestone 3 - "TheLastExitBeforetheBridge Demo", 24.11.2016     
 Objectives: 
 - Login and logout functionalities have to be implemented.
-- System should work as how it is planned. Visiualization is not fatal.
+- System should work as how it is planned. Visualization is not fatal.
