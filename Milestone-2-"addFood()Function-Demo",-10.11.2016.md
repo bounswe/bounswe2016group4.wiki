@@ -13,7 +13,7 @@
 
 **How well the objectives were met:**
 
-All objectives of the milestone is met. However, after customer presentation, we will add some features and chang some of them according to recommendation of our instructor.
+All objectives of the milestone is met. However, after customer presentation, we will add some features and change some of them according to recommendation of our instructor.
 
 **Tools and technologies:**
 -  Android Studio for Android Dev.
