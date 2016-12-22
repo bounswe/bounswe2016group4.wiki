@@ -99,9 +99,9 @@
 
 **Test Designed date:** 19.04.2016  
 
-**Test Executed by:**  
+**Test Executed by:** Ekrem Öztürk 
 
-**Test Execution date:**  
+**Test Execution date:**  22.12.2016
 
 **Related Requirements:** 1.1.2.2 , 1.2.2.3 , 2.1.3.1
 
@@ -109,15 +109,15 @@
 
 | Steps | Test Steps                                      | Test Data                | Expected Result                                           | Actual Result | Status |
 |-------|-------------------------------------------------|--------------------------|-----------------------------------------------------------|---------------|--------|
-| 1     | Filter 'wanted ingredients'                     | Banana                   | 'wanted ingredients' filter is set.                       |               |        |
-| 2     | Filter 'unwanted ingredients'                   | Strawberry               | 'unwanted ingredients' filter is set.                     |               |        |
-| 3     | Filter nutritional value: 'Calorie'             | 0-300                    | 'Calorie' filter is set.                                  |               |        |
-| 4     | Filter nutritional value: 'Fat'                 | 0-10                     | 'Fat' filter is set.                                      |               |        |
-| 5     | Filter nutritional value: 'Carbonhydrate'       | 20-30                    | 'Carbonhydrate' filter is set.                            |               |        |
-| 6     | Filter nutritional value: 'Protein'             | 10-100                   | 'Protein' filter is set.                                  |               |        |
-| 7     | Set text of the food                            | Muffin                   | Text of the food is set.                                  |               |        |
-| 8     | Search for the filters                          | Search button is clicked | Redirect to the results page.                             |               |        |
-| 9     | Look at one of the foods.                       | Egg McMuffin             | Redirect to the food page of 'Egg McMuffin'.              |               |        |
+| 1     | Filter 'wanted ingredients'                     | Garlic                   | 'wanted ingredients' filter is set.                       |     Set.          |   PASS     |
+| 2     | Filter 'unwanted ingredients'                   | Eggplant               | 'unwanted ingredients' filter is set.                     |        Set.        |   PASS     |
+| 3     | Filter nutritional value: 'Calorie'             | 0-700                    | 'Calorie' filter is set.                                  |      Set.          |   PASS     |
+| 4     | Filter nutritional value: 'Fat'                 | 0-25                     | 'Fat' filter is set.                                      |     Set.           |     PASS   |
+| 5     | Filter nutritional value: 'Carbonhydrate'       | 20-175                    | 'Carbonhydrate' filter is set.                            |        Set.        |    PASS    |
+| 6     | Filter nutritional value: 'Protein'             | 10-110                   | 'Protein' filter is set.                                  |       Set.         |   PASS     |
+| 7     | Set text of the food                            | Falafel                   | Text of the food is set.                                  |      Set.          |   PASS     |
+| 8     | Search for the filters                          | Search button is clicked | Redirect to the results page.                             |        Results shown on the same page       |    PASS    |
+| 9     | Look at one of the foods.                       | Falafel             | Redirect to the food page of 'Falafel'.              |     Redirected.          |    PASS    |
 | 10    | Compare values of the food and filters entered. |                          | Filters and corresponding values of the food are matched. |               |        |
 
 **Postconditions:** The recent page is the page of the selected food.   
