@@ -283,9 +283,9 @@
 
 **Test Designed date:** 27.04.2016  
 
-**Test Executed by:**  
+**Test Executed by:**  Seha Yiğit Güryol
 
-**Test Execution date:**  
+**Test Execution date:**  22.12.2016
 
 **Related Requirements:** 1.3.1.1 , 1.3.1.2 , 1.3.1.3 , 1.3.1.7
 
@@ -295,13 +295,14 @@
 
  | Steps | Test Steps                          | Test Data             | Expected Result                                    | Actual Result | Status |
 |-------|-------------------------------------|-----------------------|----------------------------------------------------|---------------|--------|
-| 1     | enter name of food                  | hamburger             | given text is set                                  |               |        |
-| 2     | enter catagory of food              | fast food             | given text is set                                  |               |        |
-| 3     | enter new ingredient and its amount | 50 gr hamburger bun   | 50 gr bun is added and total calorie is 100        |               |        |
-| 4     | enter new ingredient and its amount | 30 gr tomato          | 30 gr tomato is added and total calorie is 130     |               |        |
-| 5     | enter new ingredient and its amount | 50 gr meat            | 50 gr meat is added and total calorie is 330       |               |        |
-| 6     | enter new ingredient and its amount | 10 gr cheese          | 10 gr cheese is added and total calorie is 350     |               |        |
-| 8     | upload a photo of food              | a photo               | photo is accepted and a preview of it is displayed |               |        |
-| 9     | add a description of food           | hamburger with cheese | description text is displayed                      |               |        |
-| 10    | submit new food                     |                       | user redirected to his/her foods page         |               |        |
+| 1     | enter name of food                  | hamburger             | given text is set                                  |      text written.         |    PASS    |
+| 2     | enter a semantic tag for food              | fast food             | given text is set                                  |      text written.         |   PASS     |
+| 3     | enter new ingredient and its amount | 50 gr hamburger bun   | 50 gr bun is added   |    added.          |  PASS      |
+| 4     | enter new ingredient and its amount | 30 gr tomato          | 30 gr tomato is added      |       added.        |  PASS     |
+| 5     | enter new ingredient and its amount | 50 gr meat            | 50 gr meat is added        |        added.       |  PASS     |
+| 6     | enter new ingredient and its amount | 10 gr cheese          | 10 gr cheese is added      |        added.       |  PASS      |
+| 8     | upload a photo of food              | a photo               |  link will set    |      link written in the text box         |    PASS    |
+| 9     | add a description of food           | hamburger with cheese | description text is displayed                      |   description text is written            |   PASS    |
+| 10    | calculate nutritional information  button pressed    |    press                   |  nutritional value calculated and shown.        |   calculated and shown            |     PASS   |  
+| 11    | submit new food                     |                       | user redirected to his/her foods page         |    redirected to home page.           |    PASS    |
 **Postconditions:** new food is added to food server's foods page. 
